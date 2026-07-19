@@ -1,4 +1,3 @@
-#!/usr/bin/env sys.executable
 """
 WikiPathways GPML ChEBI Identifier Normalizer
 =============================================
@@ -10,22 +9,23 @@ It targets ONLY ChEBI database entries to avoid breaking gene/protein databases
 
 Usage:
   1. Test mode (safely dry-runs or runs against a single pathway like WP4900):
-     python normalize_pathways.py --mode test --target WP4900
+     python scripts/normalize_chebi_ids.py --mode test --target WP4900
 
   2. Run against ALL pathways in the database repository:
-     python normalize_pathways.py --mode all
+     python scripts/normalize_chebi_ids.py --mode all
 
   3. Custom repository path if your relative layout differs:
-     python normalize_pathways.py --mode all --repo-path /path/to/wikipathways-database
+     python scripts/normalize_chebi_ids.py --mode all --repo-path /path/to/wikipathways-database/pathways
 """
 
-import os
-import sys
 import argparse
+from pathlib import Path
+import sys
 import xml.etree.ElementTree as ET
 
-# Default relative path from scripts directory to pathways directory
-DEFAULT_REPO_PATH = "../pathways"
+# Default relative path to pathways directory from working directory or script directory
+DEFAULT_REPO_PATH = "./pathways" if Path("./pathways").exists() else "../pathways"
+
 
 def setup_arg_parser():
     """Defines command-line interface arguments."""
@@ -61,6 +61,7 @@ def setup_arg_parser():
     
     return parser
 
+
 def register_gpml_namespaces(file_path):
     """
     Parses XML namespaces from the source file and registers them globally.
@@ -81,23 +82,25 @@ def register_gpml_namespaces(file_path):
         ET.register_namespace('', 'http://pathvisio.org/GPML/2013a')
         return False
 
+
 def normalize_gpml_file(gpml_path, dry_run=False):
     """
     Parses a single GPML file, identifies naked/improper ChEBI IDs,
     normalizes them, and writes back the XML if changes were made.
     """
-    if not os.path.exists(gpml_path):
-        print(f"[-] Error: GPML file not found: {gpml_path}")
+    gpml_p = Path(gpml_path)
+    if not gpml_p.exists():
+        print(f"[-] Error: GPML file not found: {gpml_p}")
         return False, 0
         
     # Ensure XML writer preserves namespace formats
-    register_gpml_namespaces(gpml_path)
+    register_gpml_namespaces(gpml_p)
     
     try:
-        tree = ET.parse(gpml_path)
+        tree = ET.parse(gpml_p)
         root = tree.getroot()
     except ET.ParseError as e:
-        print(f"[-] XML Parse Error in file {gpml_path}: {e}")
+        print(f"[-] XML Parse Error in file {gpml_p}: {e}")
         return False, 0
 
     # Auto-detect the namespace URI
@@ -144,34 +147,36 @@ def normalize_gpml_file(gpml_path, dry_run=False):
     # If changes were made, serialize back to the original file
     if file_modified:
         if dry_run:
-            print(f"    [Dry-Run] Would write changes to: {os.path.basename(gpml_path)}")
+            print(f"    [Dry-Run] Would write changes to: {gpml_p.name}")
         else:
             try:
                 # GPML standard requires UTF-8 declaration on output
-                tree.write(gpml_path, encoding='utf-8', xml_declaration=True)
-                print(f"    [!] Saved changes to: {os.path.basename(gpml_path)}")
+                tree.write(gpml_p, encoding='utf-8', xml_declaration=True)
+                print(f"    [!] Saved changes to: {gpml_p.name}")
             except Exception as e:
-                print(f"    [-] Write Error saving {gpml_path}: {e}")
+                print(f"    [-] Write Error saving {gpml_p}: {e}")
                 return False, 0
                 
     return file_modified, nodes_fixed
+
 
 def run_normalization(repo_path, mode, target_id, dry_run):
     """
     Traverses directories, manages files in test or database wide mode,
     and reports clean summary analytics of completed transformations.
     """
+    repo_p = Path(repo_path).resolve()
     print("=" * 65)
     print("        WikiPathways ChEBI GPML Identifier Normalizer        ")
     print("=" * 65)
-    print(f"Target Path: {os.path.abspath(repo_path)}")
+    print(f"Target Path: {repo_p}")
     print(f"Run Mode:    {mode.upper()}")
     if dry_run:
         print("Dry Run:     ENABLED (No files will be modified)")
     print("-" * 65)
     
-    if not os.path.exists(repo_path):
-        print(f"[-] Error: Could not locate database directories at {repo_path}")
+    if not repo_p.exists():
+        print(f"[-] Error: Could not locate database directories at {repo_p}")
         print("    Please confirm your path is correct or override using --repo-path.")
         sys.exit(1)
         
@@ -181,11 +186,10 @@ def run_normalization(repo_path, mode, target_id, dry_run):
     
     if mode == 'test':
         # Limit processing scope strictly to the test target folder
-        test_dir = os.path.join(repo_path, target_id)
-        test_file = os.path.join(test_dir, f"{target_id}.gpml")
+        test_file = repo_p / target_id / f"{target_id}.gpml"
         
         print(f"[*] Scanning test target: {target_id}...")
-        if os.path.exists(test_file):
+        if test_file.exists():
             files_scanned += 1
             modified, fixed = normalize_gpml_file(test_file, dry_run)
             if modified:
@@ -195,24 +199,18 @@ def run_normalization(repo_path, mode, target_id, dry_run):
             print(f"[-] Target file {test_file} not found. Testing lookup aborting.")
             
     elif mode == 'all':
-        # Walk through all WP subdirectory folders under /pathways
+        # Walk through all WP subdirectory folders under pathways
         print("[*] Crawling repository subdirectories...")
-        for root_dir, subdirs, files in os.walk(repo_path):
-            for file in files:
-                if file.endswith('.gpml') and file.startswith('WP'):
-                    gpml_path = os.path.join(root_dir, file)
-                    files_scanned += 1
-                    
-                    # Log pathway ID processing status update
-                    pw_id = file.split('.')[0]
-                    print(f"[*] Scanning {pw_id}...", end='\r')
-                    
-                    modified, fixed = normalize_gpml_file(gpml_path, dry_run)
-                    if modified:
-                        # Print newline to keep inline logging clean
-                        print(f"[*] Scanned {pw_id}: Updates applied!")
-                        files_modified += 1
-                        total_nodes_fixed += fixed
+        for gpml_file in sorted(repo_p.glob("WP*/WP*.gpml")):
+            files_scanned += 1
+            pw_id = gpml_file.stem
+            print(f"[*] Scanning {pw_id}...", end='\r')
+            
+            modified, fixed = normalize_gpml_file(gpml_file, dry_run)
+            if modified:
+                print(f"[*] Scanned {pw_id}: Updates applied!")
+                files_modified += 1
+                total_nodes_fixed += fixed
                         
         print("\n[*] Traversal finished!")
         
@@ -229,6 +227,7 @@ def run_normalization(repo_path, mode, target_id, dry_run):
     else:
         print("[+] Everything is clean! No files were updated.")
 
+
 if __name__ == "__main__":
     parser = setup_arg_parser()
     args = parser.parse_args()
@@ -239,3 +238,4 @@ if __name__ == "__main__":
         target_id=args.target,
         dry_run=args.dry_run
     )
+
