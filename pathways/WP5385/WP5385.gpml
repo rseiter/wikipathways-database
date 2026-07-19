@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Growth factors and hormones in beta cell proliferation" Data-Source="WikiPathways" Version="WP5385_r139857" Author="[Leyla &amp;Ouml;nder, Cereno98, Tesic petra, Egonw, Khanspers, Eweitz, Ddigles]" Last-Modified="20250708121506" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Growth factors and hormones in beta cell proliferation" Data-Source="WikiPathways" Version="WP5385_r139857" Author="[Leyla &amp;Ouml;nder, Cereno98, Tesic petra, Egonw, Khanspers, Eweitz, Ddigles]" Last-Modified="20250708121506" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Several growth factors and hormones interact with particular beta-cell receptors to start intracellular signaling pathways that encourage cell division and growth. Hormones including prolactin (PRL), thyroid hormone (TH), growth hormone (GH), glucagon-like peptide-1 (GLP-1), insulin-like growth factor-1 (IGF-1), and others have been closely linked. The modulation of B-cell proliferation has been linked to growth factors such as IGF-1, members of the epidermal growth factor (EGF) family, nerve growth factor (NGF), members of the transforming growth factor (TGF)-superfamily, placental growth factor (PLGF), and their corresponding receptors. This pathway provides information on how these various factors are realized. The figure is based on Jiang et al. (2018, doi: 10.3892/etm.2018.6603).</Comment>
   <BiopaxRef>b5f</BiopaxRef>
   <Graphics BoardWidth="903.0" BoardHeight="440.0" />
@@ -39,11 +39,11 @@
   <DataNode TextLabel="T3" GraphId="c2c05" Type="Metabolite">
     <BiopaxRef>ac6</BiopaxRef>
     <Graphics CenterX="585.7120718124397" CenterY="143.01775706244763" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18258" />
+    <Xref Database="ChEBI" ID="CHEBI:18258" />
   </DataNode>
   <DataNode TextLabel="T4" GraphId="c3469" Type="Metabolite" GroupRef="cfab6">
     <Graphics CenterX="585.7120718124397" CenterY="41.543123256093594" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18332" />
+    <Xref Database="ChEBI" ID="CHEBI:18332" />
   </DataNode>
   <DataNode TextLabel="AKT1" GraphId="c57fe" Type="GeneProduct" GroupRef="bbbf7">
     <Graphics CenterX="278.9116973982101" CenterY="148.4887166403944" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -114,7 +114,7 @@
   </DataNode>
   <DataNode TextLabel="Ca²⁺" GraphId="e1323" Type="Metabolite">
     <Graphics CenterX="70.54439311743204" CenterY="26.687561211244088" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29108" />
+    <Xref Database="ChEBI" ID="CHEBI:29108" />
   </DataNode>
   <DataNode TextLabel="SMAD7" GraphId="e23e5" Type="GeneProduct">
     <Comment>"Smad7" originally</Comment>
@@ -197,7 +197,7 @@
   </DataNode>
   <DataNode TextLabel="T3" GraphId="f9233" Type="Metabolite" GroupRef="cfab6">
     <Graphics CenterX="585.7120718124397" CenterY="21.543123256093594" Width="60.0" Height="20.0" ZOrder="32775" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18258" />
+    <Xref Database="ChEBI" ID="CHEBI:18258" />
   </DataNode>
   <DataNode TextLabel="AKT2" GraphId="f690b" Type="GeneProduct" GroupRef="bbbf7">
     <Graphics CenterX="278.9116973982101" CenterY="168.4887166403944" Width="60.0" Height="20.0" ZOrder="32776" FontSize="12" Valign="Middle" />
@@ -519,17 +519,17 @@
   <Group GroupId="cbe79" GraphId="e12b0" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">calcium/calcium-mediated signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001140</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">calcium/calcium-mediated signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001140</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type B pancreatic cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000169</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type B pancreatic cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000169</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b23">
+    <bp:PublicationXref rdf:id="b23">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17414058</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Compromised beta-cell development and beta-cell dysfunction in weanling offspring from dams maintained on a high-fat diet during gestation.</bp:TITLE>
@@ -540,7 +540,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapman CS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Louw J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc9">
+    <bp:PublicationXref rdf:id="dc9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22814600</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neonatal β cell development in mice and humans is regulated by calcineurin/NFAT.</bp:TITLE>
@@ -553,17 +553,17 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crabtree GR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kim SK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">insulin signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000143</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">insulin signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000143</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">transforming growth factor-beta superfamily mediated signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000329</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">transforming growth factor-beta superfamily mediated signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000329</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ae8">
+    <bp:PublicationXref rdf:id="ae8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25133424</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Menin determines K-RAS proliferative outputs in endocrine cells.</bp:TITLE>
@@ -585,7 +585,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Martin GR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">German MS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac6">
+    <bp:PublicationXref rdf:id="ac6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24623499</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Triiodothyronine induces proliferation of pancreatic β-cells through the MAPK/ERK pathway.</bp:TITLE>
@@ -605,7 +605,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rhee BD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Park JH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a64">
+    <bp:PublicationXref rdf:id="a64">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21993628</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PDGF signalling controls age-dependent proliferation in pancreatic β-cells</bp:TITLE>
@@ -626,7 +626,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sage J.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kim SK.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a96">
+    <bp:PublicationXref rdf:id="a96">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21940781</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specific glucose-induced control of insulin receptor substrate-2 expression is mediated via Ca2+-dependent calcineurin/NFAT signaling in primary pancreatic islet β-cells.</bp:TITLE>
@@ -638,7 +638,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shah R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rhodes CJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="de2">
+    <bp:PublicationXref rdf:id="de2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25924650</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pre-Eclampsia-Associated Reduction in Placental Growth Factor Impaired Beta Cell Proliferation Through PI3k Signalling.</bp:TITLE>
@@ -650,12 +650,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo Q</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">phosphatidylinositol 3-kinase-Akt signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000232</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">phosphatidylinositol 3-kinase-Akt signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000232</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d4c">
+    <bp:PublicationXref rdf:id="d4c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21109194</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Class IA phosphatidylinositol 3-kinase in pancreatic β cells controls insulin secretion by multiple mechanisms.</bp:TITLE>
@@ -681,7 +681,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cantley LC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kadowaki T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f89">
+    <bp:PublicationXref rdf:id="f89">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26616456</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Effects of phycocyanin on INS-1 pancreatic β-cell mediated by PI3K/Akt/FoxO1 signaling pathway.</bp:TITLE>
@@ -694,7 +694,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheng X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ou Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a77">
+    <bp:PublicationXref rdf:id="a77">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24639504</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">M2 macrophages promote beta-cell proliferation by up-regulation of SMAD7.</bp:TITLE>
@@ -712,7 +712,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shiota C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gittes GK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b5f">
+    <bp:PublicationXref rdf:id="b5f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30233674</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cellular signaling pathways regulating β-cell proliferation as a promising therapeutic target in the treatment of diabetes.</bp:TITLE>
@@ -722,7 +722,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peng YC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yang KM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a51">
+    <bp:PublicationXref rdf:id="a51">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25233132</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reversal of β cell de-differentiation by a small molecule inhibitor of the TGFβ pathway.</bp:TITLE>
@@ -739,7 +739,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rubin LL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Melton DA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="be1">
+    <bp:PublicationXref rdf:id="be1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27044861</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Preadipocyte factor 1 induces pancreatic ductal cell differentiation into insulin-producing cells.</bp:TITLE>
@@ -758,7 +758,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sul HS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yoon KH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f43">
+    <bp:PublicationXref rdf:id="f43">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20807437</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">EGF regulates survivin stability through the Raf-1/ERK pathway in insulin-secreting pancreatic β-cells.</bp:TITLE>
@@ -774,12 +774,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Boney CM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Altura RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ras family mediated signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000158</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ras family mediated signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000158</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd5">
+    <bp:PublicationXref rdf:id="cd5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25895469</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Exendin-4 Promotes Beta Cell Proliferation via PI3k/Akt Signalling Pathway.</bp:TITLE>
@@ -792,7 +792,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gu C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="db5">
+    <bp:PublicationXref rdf:id="db5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32210952</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Role of Calcium-Calcineurin-NFAT Signaling Pathway in Health and Autoimmune Diseases.</bp:TITLE>
@@ -805,4 +805,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

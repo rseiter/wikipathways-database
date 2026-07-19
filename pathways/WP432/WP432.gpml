@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Asparagine degradation" Data-Source="WikiPathways" Version="WP432_r140696" Author="[J.Heckman, MaintBot, Mkutmon, Christine Chichester, Khanspers, Egonw]" Last-Modified="20251008065313" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Asparagine degradation" Data-Source="WikiPathways" Version="WP432_r140696" Author="[J.Heckman, MaintBot, Mkutmon, Christine Chichester, Khanspers, Egonw]" Last-Modified="20251008065313" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Like many other amino acids, asparagine may be utilized by S. cerevisiae as a sole source of nitrogen. Catabolism of asparagine for nitrogen involves the action of asparaginases, which hydrolyze the amide group in the side chain of asparagine. This converts asparagine to aspartate and releases an assimilable molecule of ammonia (NH₃). Further nitrogen can be derived from the newly generated aspartate molecule via its reversible conversion to glutamate by aspartate aminotransferases. Glutamate, whose amino group can be hydrolyzed to release ammonia, represents one of the major sources of nitrogen for biosynthetic reactions in S. cerevisiae.
 
 SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
@@ -8,7 +8,7 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   <Graphics BoardWidth="853.0000000000001" BoardHeight="283.0" />
   <DataNode TextLabel="NH₃" GraphId="a27e8" Type="Metabolite">
     <Graphics CenterX="310.0" CenterY="243.0" Width="62.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28938" />
+    <Xref Database="ChEBI" ID="CHEBI:28938" />
   </DataNode>
   <DataNode TextLabel="ASP1" GraphId="b18" Type="GeneProduct" GroupRef="a6e9e">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="L-asparaginase I" />
@@ -27,11 +27,11 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="bd976" Type="Metabolite">
     <Graphics CenterX="222.0" CenterY="241.0" Width="54.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="oxaloacetic acid" GraphId="bd97d" Type="Metabolite">
     <Graphics CenterX="660.0" CenterY="239.0" Width="90.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16452" />
+    <Xref Database="ChEBI" ID="CHEBI:16452" />
   </DataNode>
   <DataNode TextLabel="ASP3-3" GraphId="be1" Type="GeneProduct" GroupRef="a6e9e">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="asparaginase" />
@@ -40,7 +40,7 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   </DataNode>
   <DataNode TextLabel="L-aspartate" GraphId="c4e23" Type="Metabolite">
     <Graphics CenterX="454.75" CenterY="184.75" Width="90.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29991" />
+    <Xref Database="ChEBI" ID="CHEBI:29991" />
   </DataNode>
   <DataNode TextLabel="ASP3-4" GraphId="c62" Type="GeneProduct" GroupRef="a6e9e">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="asparaginase" />
@@ -49,7 +49,7 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   </DataNode>
   <DataNode TextLabel="2-oxoglutarate" GraphId="c9992" Type="Metabolite">
     <Graphics CenterX="544.0" CenterY="237.0" Width="90.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16810" />
+    <Xref Database="ChEBI" ID="CHEBI:16810" />
   </DataNode>
   <DataNode TextLabel="ASP3-2" GraphId="d49" Type="GeneProduct" GroupRef="a6e9e">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="aspariginase II" />
@@ -131,7 +131,7 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   <Group GroupId="a6e9e" GraphId="fcacb" Style="Group" />
   <InfoBox CenterX="601.6666666666666" CenterY="221.66666666666666" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="djh">
+    <bp:PublicationXref rdf:id="djh">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10640599</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The role of ammonia metabolism in nitrogen catabolite repression in Saccharomyces cerevisiae.</bp:TITLE>
@@ -141,18 +141,17 @@ SOURCE: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">van Riel NA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Verrips CT</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f5d">
+    <bp:PublicationXref rdf:id="f5d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=ASPARAGINE-DEG2-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">asparagine degradation</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yeast Pathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">asparagine metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001083</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">asparagine metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001083</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

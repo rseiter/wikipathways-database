@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Dravet syndrome: Scn1a-A1783V point mutation model" Data-Source="WikiPathways" Version="WP5298_r142442" Author="[Pepinmarshall, Egonw, Ddigles, DeSl]" Last-Modified="20260211191507" Organism="Mus musculus">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Dravet syndrome: Scn1a-A1783V point mutation model" Data-Source="WikiPathways" Version="WP5298_r142442" Author="[Pepinmarshall, Egonw, Ddigles, DeSl]" Last-Modified="20260211191507" Organism="Mus musculus">
   <Comment Source="WikiPathways-description">Dravet syndrome is a rare form of epilepsy. Between 70% and 80% of patients carry sodium channel α1 subunit gene (SCN1A) loss of function mutations. Truncating mutations (early stop codon) account for about 40% and have a significant correlation with an earlier age of seizures onset. The mutations lead to haploinsufficiency of the voltage-gated sodium channel α subunit NaV1.1 in the of GABAergic inhibitory interneurons in the brain. 
 Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dravet syndrome. 
 </Comment>
@@ -24,7 +24,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     <Graphics CenterX="2108.622652970887" CenterY="1073.5244938398987" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P43006" />
   </DataNode>
-  <DataNode TextLabel="Pyrimidine&#xA;metabolism" GraphId="afadf" Type="Pathway">
+  <DataNode TextLabel="Pyrimidine&#10;metabolism" GraphId="afadf" Type="Pathway">
     <Graphics CenterX="1892.298396954664" CenterY="652.8840674523665" Width="190.7064075661101" Height="46.19512331015761" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4225" />
   </DataNode>
@@ -72,7 +72,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     <Graphics CenterX="1725.1059261797427" CenterY="551.1680647521596" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP434" />
   </DataNode>
-  <DataNode TextLabel="Cacng8&#x9;" GraphId="e795c" Type="Protein">
+  <DataNode TextLabel="Cacng8&#09;" GraphId="e795c" Type="Protein">
     <Graphics CenterX="2243.1694286984753" CenterY="620.0005869491125" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q8VHW2" />
   </DataNode>
@@ -84,7 +84,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     <Graphics CenterX="1465.0506537942806" CenterY="211.99032147594235" Width="101.85115742038786" Height="28.52474551584322" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P35918" />
   </DataNode>
-  <DataNode TextLabel="Dopamine&#xA;signalling" GraphId="ef5b0" Type="Pathway">
+  <DataNode TextLabel="Dopamine&#10;signalling" GraphId="ef5b0" Type="Pathway">
     <Graphics CenterX="1602.590749675811" CenterY="211.2329267259861" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -260,7 +260,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     <Graphics CenterX="1115.588142215602" CenterY="424.0472001402891" Width="85.12371556879543" Height="25.505599719422133" ZOrder="32850" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P63141" />
   </DataNode>
-  <DataNode TextLabel="Protein kinase C&#xA;beta type" GraphId="a8a18" Type="GeneProduct">
+  <DataNode TextLabel="Protein kinase C&#10;beta type" GraphId="a8a18" Type="GeneProduct">
     <Graphics CenterX="843.7561279791624" CenterY="497.8281366344098" Width="171.64297063074667" Height="25.0" ZOrder="32852" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="p68404" />
   </DataNode>
@@ -282,11 +282,11 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
   </DataNode>
   <DataNode TextLabel="Na⁺" GraphId="ddfdb" Type="Metabolite">
     <Graphics CenterX="578.87591477899" CenterY="497.23059205100094" Width="90.0" Height="25.0" ZOrder="32860" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29101" />
+    <Xref Database="ChEBI" ID="CHEBI:29101" />
   </DataNode>
   <DataNode TextLabel="Na⁺" GraphId="f2249" Type="Metabolite">
     <Graphics CenterX="578.3176068957918" CenterY="206.48205931668264" Width="90.0" Height="25.0" ZOrder="32860" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29101" />
+    <Xref Database="ChEBI" ID="CHEBI:29101" />
   </DataNode>
   <DataNode TextLabel="K⁺" GraphId="d45f8" Type="Metabolite">
     <Graphics CenterX="1249.7409503525487" CenterY="357.6912012105029" Width="90.0" Height="25.0" ZOrder="32862" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -492,7 +492,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     <Graphics CenterX="1948.076457869883" CenterY="464.0173996155471" Width="90.0" Height="25.0" ZOrder="33101" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P11798" />
   </DataNode>
-  <DataNode TextLabel="Dopamine&#xA;signalling" GraphId="cda8e" Type="Pathway">
+  <DataNode TextLabel="Dopamine&#10;signalling" GraphId="cda8e" Type="Pathway">
     <Graphics CenterX="1076.8089489316837" CenterY="1288.8272571939588" Width="90.0" Height="25.0" ZOrder="33112" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -1294,13 +1294,13 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <Anchor Position="0.49416897008201166" Shape="None" GraphId="dbf62" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="influences gene expression&#xA;by chromatin modelling" GraphId="ef66c">
+  <Label TextLabel="influences gene expression&#10;by chromatin modelling" GraphId="ef66c">
     <Graphics CenterX="358.56221920723567" CenterY="865.722031876178" Width="161.64641555285536" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="mTORC2" GraphId="e794d">
     <Graphics CenterX="170.77477929845412" CenterY="323.1581912822136" Width="115.0" Height="44.5" ZOrder="28674" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="NMDA receptor&#xA;subunits" GraphId="c34b0">
+  <Label TextLabel="NMDA receptor&#10;subunits" GraphId="c34b0">
     <Graphics CenterX="2232.689216001195" CenterY="338.88298693892506" Width="90.0" Height="25.0" ZOrder="28676" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Nav1.1 Sodium channel" GraphId="f1a83">
@@ -1318,55 +1318,55 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
   <Label TextLabel="Glial cell" GraphId="dea14">
     <Graphics CenterX="1225.8698927148105" CenterY="1229.0220106147158" Width="90.0" Height="23.975231301768915" ZOrder="28686" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="α subunit binds &#xA;only two different &#xA;β subunits, either &#xA;a β1 or β3 and &#xA;a β2 or β4." GraphId="b7b13">
+  <Label TextLabel="α subunit binds &#10;only two different &#10;β subunits, either &#10;a β1 or β3 and &#10;a β2 or β4." GraphId="b7b13">
     <Graphics CenterX="710.3462078698827" CenterY="367.9639967439769" Width="151.0" Height="79.0" ZOrder="28688" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="depolarization &#xA;action potential" GraphId="a598f">
+  <Label TextLabel="depolarization &#10;action potential" GraphId="a598f">
     <Graphics CenterX="665.851453158373" CenterY="458.45229011130635" Width="112.43422388231465" Height="23.040224712358395" ZOrder="32872" FillColor="ffffff" FontSize="12" Valign="Middle" Color="666666" />
   </Label>
-  <Label TextLabel="repolarization after&#xA;action potential" GraphId="c9ead">
+  <Label TextLabel="repolarization after&#10;action potential" GraphId="c9ead">
     <Graphics CenterX="965.7858224360066" CenterY="452.31757171587924" Width="125.52049362715074" Height="23.040224712358395" ZOrder="32878" FillColor="ffffff" FontSize="12" Valign="Middle" Color="666666" />
   </Label>
-  <Label TextLabel="cell-cell&#xA;adhesion and &#xA;recognition" GraphId="cdc66">
+  <Label TextLabel="cell-cell&#10;adhesion and &#10;recognition" GraphId="cdc66">
     <Graphics CenterX="118.74331221062049" CenterY="741.8423265633111" Width="127.67116191390753" Height="58.93329883143479" ZOrder="32880" FillColor="ffffff" FontSize="12" Valign="Middle" Color="666666" />
   </Label>
   <Label TextLabel="Glutamatergic excitatory neuron" GraphId="be30b">
     <Graphics CenterX="1520.6322365294625" CenterY="865.8739512762596" Width="185.88065843621382" Height="25.0" ZOrder="32884" FillColor="ffffff" FontSize="12" Valign="Middle" Color="666666" />
   </Label>
-  <Label TextLabel="AMPA receptor&#xA;subunits" GraphId="d661e">
+  <Label TextLabel="AMPA receptor&#10;subunits" GraphId="d661e">
     <Graphics CenterX="2239.6930990738365" CenterY="495.79423178815" Width="90.0" Height="26.967007420007526" ZOrder="32900" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Impaired GABA release leads to&#xA;impaired inhibition of pyramidal cells" GraphId="e1e81">
+  <Label TextLabel="Impaired GABA release leads to&#10;impaired inhibition of pyramidal cells" GraphId="e1e81">
     <Graphics CenterX="1217.9177826322566" CenterY="835.2251597959257" Width="244.29098399923362" Height="70.10036408929825" ZOrder="32936" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="GABA-A receptor&#xA;subunits" GraphId="b2be0">
+  <Label TextLabel="GABA-A receptor&#10;subunits" GraphId="b2be0">
     <Graphics CenterX="1479.0439970933267" CenterY="784.4938955116947" Width="90.0" Height="25.0" ZOrder="32952" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Potassium-chloride&#xA;co-transporters,&#xA;EGABA more depolarised" GraphId="ce45b">
+  <Label TextLabel="Potassium-chloride&#10;co-transporters,&#10;EGABA more depolarised" GraphId="ce45b">
     <Graphics CenterX="1491.798014200642" CenterY="582.1679966305109" Width="141.05531886231543" Height="62.55883943008388" ZOrder="32954" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="GABA-B receptor&#xA;heterodimer complex" GraphId="cceba">
+  <Label TextLabel="GABA-B receptor&#10;heterodimer complex" GraphId="cceba">
     <Graphics CenterX="1498.8539429274515" CenterY="463.6048050162521" Width="147.48422916023497" Height="25.0" ZOrder="32974" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="G-protein coupled inward-&#xA;rectifying potassium channels" GraphId="ba65c">
+  <Label TextLabel="G-protein coupled inward-&#10;rectifying potassium channels" GraphId="ba65c">
     <Graphics CenterX="1513.30745183544" CenterY="387.9264235653996" Width="180.60401636071038" Height="25.0" ZOrder="33000" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="ATP-sensitive inward-&#xA;rectifying potassium channel" GraphId="a91b3">
+  <Label TextLabel="ATP-sensitive inward-&#10;rectifying potassium channel" GraphId="a91b3">
     <Graphics CenterX="1385.7006757457677" CenterY="257.6879518711502" Width="180.60401636071038" Height="25.0" ZOrder="33002" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Na-K-Cl&#xA;co-transporter" GraphId="f49f9">
+  <Label TextLabel="Na-K-Cl&#10;co-transporter" GraphId="f49f9">
     <Graphics CenterX="1471.4949838976088" CenterY="519.161149530546" Width="141.05531886231543" Height="62.55883943008388" ZOrder="33049" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="R-type calcium&#xA;channel subunits" GraphId="d8ed9">
+  <Label TextLabel="R-type calcium&#10;channel subunits" GraphId="d8ed9">
     <Graphics CenterX="2031.5814923781754" CenterY="181.06313977116508" Width="118.09811605699542" Height="25.0" ZOrder="33082" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="N-type calcium&#xA;channel subunits" GraphId="a621d">
+  <Label TextLabel="N-type calcium&#10;channel subunits" GraphId="a621d">
     <Graphics CenterX="1898.676710259581" CenterY="171.586994237962" Width="90.0" Height="25.0" ZOrder="33083" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="L-type calcium&#xA;channel subunits" GraphId="f313d">
+  <Label TextLabel="L-type calcium&#10;channel subunits" GraphId="f313d">
     <Graphics CenterX="1770.4613754465927" CenterY="167.87486507856656" Width="90.0" Height="25.0" ZOrder="33084" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Voltage-gated calcium&#xA;channel subunits" GraphId="bc7c0">
+  <Label TextLabel="Voltage-gated calcium&#10;channel subunits" GraphId="bc7c0">
     <Graphics CenterX="2163.6333853319775" CenterY="180.47416275690819" Width="118.09811605699542" Height="25.0" ZOrder="33088" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Shape GraphId="c0e7b">
@@ -1514,7 +1514,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
   <Group GroupId="a809c" GraphId="fe2de" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb7">
+    <bp:PublicationXref rdf:id="eb7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31904125</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dravet syndrome as part of the clinical and genetic spectrum of sodium channel epilepsies and encephalopathies.</bp:TITLE>
@@ -1525,7 +1525,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marini C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guerrini R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d3e">
+    <bp:PublicationXref rdf:id="d3e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17442248</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interdependence of PKC-dependent and PKC-independent pathways for presynaptic plasticity.</bp:TITLE>
@@ -1537,12 +1537,12 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brussaard AB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Verhage M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dravet syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080422</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dravet syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080422</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f43">
+    <bp:PublicationXref rdf:id="f43">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15077147</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitogen-activated protein kinases in apoptosis regulation.</bp:TITLE>
@@ -1551,12 +1551,12 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wada T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Penninger JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GABAergic interneuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0011005</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GABAergic interneuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0011005</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c8d">
+    <bp:PublicationXref rdf:id="c8d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30425336</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mTOR signalling and cellular metabolism are mutual determinants in cancer.</bp:TITLE>
@@ -1566,17 +1566,17 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Park S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hall MN</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f19">
+    <bp:PublicationXref rdf:id="f19">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28965169</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Voltage-Gated Sodium Channel β Subunits and Their Related Diseases.</bp:TITLE>
@@ -1585,7 +1585,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bouza AA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isom LL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b23">
+    <bp:PublicationXref rdf:id="b23">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15102918</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mice lacking sodium channel beta1 subunits display defects in neuronal excitability, sodium channel expression, and nodal architecture.</bp:TITLE>
@@ -1610,14 +1610,14 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catterall WA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isom LL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b1d">
+    <bp:PublicationXref rdf:id="b1d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34375627</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb8">
+    <bp:PublicationXref rdf:id="eb8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21726526</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calmodulin and calcium differentially regulate the neuronal Nav1.1 voltage-dependent sodium channel.</bp:TITLE>
@@ -1630,7 +1630,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Debanne D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alcaraz G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b9c">
+    <bp:PublicationXref rdf:id="b9c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26112872</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tumor necrosis factor-α enhances voltage-gated Na⁺ currents in primary culture of mouse cortical neurons.</bp:TITLE>
@@ -1645,7 +1645,7 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Li K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b41">
+    <bp:PublicationXref rdf:id="b41">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21566136</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of novel interaction sites that determine specificity between fibroblast growth factor homologous factors and voltage-gated sodium channels.</bp:TITLE>
@@ -1657,4 +1657,3 @@ Mutations in other genes like KCNA1, CHD2, PCDH19 and STXBP1 can also lead to Dr
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

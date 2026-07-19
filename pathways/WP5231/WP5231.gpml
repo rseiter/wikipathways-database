@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Hippocampal synaptogenesis and neurogenesis" Data-Source="WikiPathways" Version="WP5231_r140112" Author="[CMalyar, Egonw, AlexanderPico, Eweitz]" Last-Modified="20250729054616" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Hippocampal synaptogenesis and neurogenesis" Data-Source="WikiPathways" Version="WP5231_r140112" Author="[CMalyar, Egonw, AlexanderPico, Eweitz]" Last-Modified="20250729054616" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Cognitive function and the consolidation of memory through hippocampal synaptogenesis and neurogenesis and the role of thyroxine.</Comment>
   <BiopaxRef>b99</BiopaxRef>
   <Graphics BoardWidth="1890.7935884922958" BoardHeight="1054.1740692129279" />
@@ -9,7 +9,7 @@
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="a9a55" Type="Metabolite">
     <Graphics CenterX="726.6788528977676" CenterY="237.48177755505407" Width="51.09879369599366" Height="26.447272191673164" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="30616" />
+    <Xref Database="ChEBI" ID="CHEBI:30616" />
   </DataNode>
   <DataNode TextLabel="Ca²⁺" GraphId="af1be" Type="Metabolite">
     <Graphics CenterX="351.5473808963548" CenterY="268.48283629155037" Width="53.19785447761194" Height="36.78376865671635" ZOrder="32768" FontSize="12" Valign="Middle" Color="dd8800" />
@@ -37,7 +37,7 @@
   </DataNode>
   <DataNode TextLabel="cAMP" GraphId="a0929" Type="Metabolite">
     <Graphics CenterX="789.5513546584808" CenterY="299.24531168228077" Width="51.09879369599366" Height="26.447272191673164" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17489" />
+    <Xref Database="ChEBI" ID="CHEBI:17489" />
   </DataNode>
   <DataNode TextLabel="CREB1" GraphId="fcf59" Type="Protein">
     <Graphics CenterX="868.3048067199699" CenterY="799.7993976751006" Width="66.17164179104475" Height="33.33582089552251" ZOrder="32774" FontSize="12" Valign="Middle" />
@@ -479,35 +479,35 @@
     </Graphics>
     <Xref Database="" ID="" />
   </Interaction>
-  <Label TextLabel="Regulation of multiple&#xA;postsynaptic and presynaptic &#xA;proteins through phosphorylation&#xA;(e.g. neurotransmitter synthesis, &#xA;cytoskeletal regulation, calcium channel&#xA;regulation) " GraphId="d4785">
+  <Label TextLabel="Regulation of multiple&#10;postsynaptic and presynaptic &#10;proteins through phosphorylation&#10;(e.g. neurotransmitter synthesis, &#10;cytoskeletal regulation, calcium channel&#10;regulation) " GraphId="d4785">
     <Graphics CenterX="266.697529139261" CenterY="926.771263603723" Width="391.0196250000002" Height="164.97575000000097" ZOrder="28672" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" Color="33cc00" />
   </Label>
-  <Label TextLabel="Cytokines&#xA;Growth factors " GraphId="fb7fc">
+  <Label TextLabel="Cytokines&#10;Growth factors " GraphId="fb7fc">
     <Graphics CenterX="1223.9748654374994" CenterY="101.49585231249993" Width="183.85901912500077" Height="54.316295375000124" ZOrder="28672" FillColor="ffffff" FontSize="18" Valign="Middle" />
   </Label>
-  <Label TextLabel="CaMKII &#xA;" GraphId="fe308">
+  <Label TextLabel="CaMKII &#10;" GraphId="fe308">
     <Graphics CenterX="291.24733129119085" CenterY="723.4822525582745" Width="68.86919680152764" Height="20.456398933842593" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="CaMKK&#xA;&#xA;" GraphId="a0615">
+  <Label TextLabel="CaMKK&#10;&#10;" GraphId="a0615">
     <Graphics CenterX="553.1412706851291" CenterY="475.24343717639374" Width="68.86919680152764" Height="20.456398933842593" ZOrder="32791" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adult hippocampal neurogenesis &#xA;" GraphId="d057e">
+  <Label TextLabel="Adult hippocampal neurogenesis &#10;" GraphId="d057e">
     <Graphics CenterX="1680.9763966203122" CenterY="791.3527835054688" Width="323.3390836875001" Height="103.21375201093765" ZOrder="32803" FillColor="ffffff" FontSize="18" Valign="Middle" Color="33cc00" />
   </Label>
-  <Label TextLabel="Memory cognition(spatial memory, &#xA;recognition memory, fear memory,&#xA;pattern discrimination)" GraphId="ca2ad">
+  <Label TextLabel="Memory cognition(spatial memory, &#10;recognition memory, fear memory,&#10;pattern discrimination)" GraphId="ca2ad">
     <Graphics CenterX="1699.1240466485458" CenterY="914.3156344847112" Width="323.3390836875001" Height="103.21375201093765" ZOrder="32804" FillColor="ffffff" FontSize="18" Valign="Middle" Color="33cc00" />
   </Label>
   <Label TextLabel="Ca²⁺ dependent synaptic remodeling" GraphId="d7d2e">
     <BiopaxRef>fa5</BiopaxRef>
     <Graphics CenterX="234.75316585684078" CenterY="647.463871721214" Width="320.85138416060556" Height="43.43612752530716" ZOrder="32813" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" Color="33cc00" />
   </Label>
-  <Label TextLabel="Ca²⁺ dependent expression &#xA;of neurogenic genes &#xA;" GraphId="f60df">
+  <Label TextLabel="Ca²⁺ dependent expression &#10;of neurogenic genes &#10;" GraphId="f60df">
     <Graphics CenterX="943.959756514294" CenterY="840.35408751763" Width="168.04657303995924" Height="27.697622303450085" ZOrder="32820" FillColor="ffffff" FontSize="11" Valign="Middle" />
   </Label>
   <Label TextLabel="Hippocampal neuron" GraphId="dea44">
     <Graphics CenterX="1379.8140156953873" CenterY="997.0159215254279" Width="183.85901912500077" Height="54.316295375000124" ZOrder="32822" FillColor="ffffff" FontSize="18" Valign="Middle" />
   </Label>
-  <Label TextLabel="Regulation of calcium homeostasis&#xA;in neuronal cells. Influences brain &#xA;development&#xA;" GraphId="c2c05">
+  <Label TextLabel="Regulation of calcium homeostasis&#10;in neuronal cells. Influences brain &#10;development&#10;" GraphId="c2c05">
     <BiopaxRef>f83</BiopaxRef>
     <Graphics CenterX="931.0594058966833" CenterY="74.91086826057246" Width="323.3214716593841" Height="69.10740252632587" ZOrder="32824" FillColor="ffffff" FontSize="18" Valign="Middle" Color="33cc00" />
   </Label>
@@ -526,12 +526,12 @@
   <Group GroupId="eeedb" GraphId="f73f8" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b99">
+    <bp:PublicationXref rdf:id="b99">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26379491</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A new perspective on the role of the CREB family of transcription factors in memory consolidation via adult hippocampal neurogenesis.</bp:TITLE>
@@ -539,7 +539,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2015</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ortega-Martínez S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fa5">
+    <bp:PublicationXref rdf:id="fa5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34082683</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Influence of Thyroid Hormone on Ca&lt;sup&gt;2+&lt;/sup&gt;Signaling Pathways During Embryonal Development.</bp:TITLE>
@@ -547,12 +547,12 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Krebs J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hippocampal neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0002608</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hippocampal neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0002608</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f83">
+    <bp:PublicationXref rdf:id="f83">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27939430</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Implications of the thyroid hormone on neuronal development with special emphasis on the calmodulin-kinase IV pathway.</bp:TITLE>
@@ -560,21 +560,20 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2017</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Krebs J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to development</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000650</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to development</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000650</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">regulatory pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000004</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">regulatory pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000004</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">synaptic differentiation pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002422</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">synaptic differentiation pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002422</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

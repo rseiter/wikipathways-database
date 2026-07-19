@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Sulfate assimilation pathway" Data-Source="WikiPathways" Version="WP579_r140592" Author="[J.Heckman, MaintBot, Khanspers, Ddigles, Egonw]" Last-Modified="20250916172913" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Sulfate assimilation pathway" Data-Source="WikiPathways" Version="WP579_r140592" Author="[J.Heckman, MaintBot, Khanspers, Ddigles, Egonw]" Last-Modified="20250916172913" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">In yeast, the sulfate assimilation pathway consists of sulfates uptake via Sul1p and Sul2p, activation to adenylate compounds, reduction to sulfide, and subsequent incorporation into carbon chains. The importance of activating sulfate to adenylyl sulfate (APS) and phosphoadenylyl sulfate (PAPS) stems from the fact that physiological reducing agents (e.g. NADPH, NADH) are not large enough in E0' to reduce sulfate directly. Adenylation lowers sulfate's electropotential, enabling cells to circumvent what would otherwise be an endergonic reaction. After its conversion to PAPS, sulfate is reduced to sulfite by PAPS reductase (Met16p) and again to sulfide by sulfite reductase (Met5p and Met10p). The subsequent incorporation of sulfide into a carbon chain varies by organism; in S. cerevisiae, sulfide can react with O-acetylhomoserine via Met17p to form homocysteine, the major intermediate in the biosynthesis and interconversion of methionine and cysteine.
 
 Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
@@ -19,7 +19,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="sulfate" GraphId="b00f9" Type="Metabolite">
     <Graphics CenterX="48.54166666666674" CenterY="130.27777777777789" Width="69.30555555555556" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16189" />
+    <Xref Database="ChEBI" ID="CHEBI:16189" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="b86" Type="Metabolite" GroupRef="b9ce1">
     <Graphics CenterX="93.93518518518522" CenterY="175.04629629629633" Width="37.333333333333336" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -36,7 +36,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="c5e" Type="Metabolite">
     <Graphics CenterX="174.19444444444431" CenterY="177.50000000000009" Width="86.81481481481484" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29888" />
+    <Xref Database="ChEBI" ID="CHEBI:29888" />
   </DataNode>
   <DataNode TextLabel="MET3" GraphId="cfc" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="sulfate adenylyltransferase" />
@@ -50,7 +50,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="NADP+" GraphId="e2b" Type="Metabolite" GroupRef="d427c">
     <Graphics CenterX="1004.8611111111118" CenterY="299.027777777778" Width="63.333333333333336" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="MET10" GraphId="e36" Type="GeneProduct" GroupRef="f5b19">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="sulfite reductase [NADPH]" />
@@ -63,35 +63,35 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="sulfite" GraphId="b4664" Type="Metabolite">
     <Graphics CenterX="926.1805555555562" CenterY="130.27777777777789" Width="69.30555555555556" Height="20.0" ZOrder="32770" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17359" />
+    <Xref Database="ChEBI" ID="CHEBI:17359" />
   </DataNode>
   <DataNode TextLabel="3'-phosphoadenylyl-sulfate" GraphId="dadd9" Type="Metabolite">
     <Graphics CenterX="565.2777777777774" CenterY="130.27777777777789" Width="128.24074074074056" Height="20.0" ZOrder="32771" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58339" />
+    <Xref Database="ChEBI" ID="CHEBI:58339" />
   </DataNode>
   <DataNode TextLabel="adenosine 5'-phosphosulfate" GraphId="a4502" Type="Metabolite">
     <Graphics CenterX="286.20370370370404" CenterY="130.27777777777789" Width="154.44444444444446" Height="20.0" ZOrder="32772" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58243" />
+    <Xref Database="ChEBI" ID="CHEBI:58243" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="a16fc" Type="Metabolite" GroupRef="b9ce1">
     <Graphics CenterX="93.93518518518523" CenterY="194.5462962962963" Width="29.1666666666668" Height="20.0" ZOrder="32773" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="fdb21" Type="Metabolite" GroupRef="f2a20">
     <Graphics CenterX="453.28703703703786" CenterY="194.54629629629642" Width="29.1666666666668" Height="20.0" ZOrder="32774" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="d72e5" Type="Metabolite" GroupRef="b1608">
     <Graphics CenterX="777.6851851851864" CenterY="175.19444444444403" Width="29.1666666666668" Height="20.0" ZOrder="32776" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="hydrogen sulfide" GraphId="f358d" Type="Metabolite">
     <Graphics CenterX="927.0370370370375" CenterY="372.1759259259254" Width="87.87037037037038" Height="20.0" ZOrder="32779" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16136" />
+    <Xref Database="ChEBI" ID="CHEBI:16136" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="c79ca" Type="Metabolite" GroupRef="d427c">
     <Graphics CenterX="1004.9537037037069" CenterY="320.8333333333342" Width="53.88888888889052" Height="20.0" ZOrder="32780" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="MET5" GraphId="ec6ce" Type="GeneProduct" GroupRef="f5b19">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="sulfite reductase [NADPH]" />
@@ -100,7 +100,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e4709" Type="Metabolite" GroupRef="b5e3a">
     <Graphics CenterX="997.1759259259275" CenterY="256.95370370370347" Width="29.1666666666668" Height="20.0" ZOrder="32783" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id20d4bd3">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -239,23 +239,22 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   <Group GroupId="f5b19" GraphId="f00e5" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b9f">
+    <bp:PublicationXref rdf:id="b9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=NIL&amp;object=PWY-781</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sulfate assimilation pathway </bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sulfate assimilation pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001311</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sulfate assimilation pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001311</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

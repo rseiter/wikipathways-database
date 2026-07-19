@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Glyoxylate metabolism" Data-Source="WikiPathways" Version="WP5166_r141961" Author="[EmiliaAgasi, Alexandrabosch, Egonw, DeSl, Eweitz]" Last-Modified="20251128161830" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Glyoxylate metabolism" Data-Source="WikiPathways" Version="WP5166_r141961" Author="[EmiliaAgasi, Alexandrabosch, Egonw, DeSl, Eweitz]" Last-Modified="20251128161830" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The glyoxylate metabolism in hepatocytes is affected by primary hyperoxaluria (PH) types 1-3, leading to glyoxylate accumulation and hence, increased oxalate production, which is transported out of the hepatocytes by SLC26a1 transporters on the basolateral membrane into the blood and consequently, the kidneys, where it causes the occurrence of CaOx (calcium + oxalate) crystal deposition and hence, kidney stones. PH1 is caused due to a mutation of the AGT (glyoxylate aminotransferase) trimer, responsible for the conversion of glyoxylate into pyruvate in the peroxisome. PH2 is caused by mutations of glyoxylate reductase (GR), that converts 3-hydroxypyruvate into D-glycerate in the cytosol. It also catalyses the conversion of glyoxylate into glycolate. PH3 is linked to mutations on the HOGA1 gene, yielding the tetramer 4‐hydroxy‐2‐oxoglutarate aldolase, which acts in the mitochondrion to convert 4-hydroxy-2-oxoglutarate to glyoxylate.
 Secondary hyperoxaluria is caused by (1) increased absorption of dietary oxalate through the GI tract or (2) increased consumption of dietary oxalate.
 There is an abundance of knowledge gaps in this pathway, specifically regarding the peroxisomal and mitochondrial transporters for several metabolites.
@@ -9,7 +9,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <DataNode TextLabel="C5H6NO3" GraphId="bb887" Type="Metabolite">
     <Comment>(3R,5S)-1-pyrroline-3-hydroxy-5-carboxylate</Comment>
     <Graphics CenterX="209.77592912705282" CenterY="497.1570872947278" Width="69.64433880726018" Height="16.92178046672428" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="62612" />
+    <Xref Database="ChEBI" ID="CHEBI:62612" />
   </DataNode>
   <DataNode TextLabel="SLC26A1" GraphId="ee886" Type="Protein">
     <BiopaxRef>afd</BiopaxRef>
@@ -75,7 +75,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   </DataNode>
   <DataNode TextLabel="Glyoxylate" GraphId="f92ed" Type="Metabolite">
     <Graphics CenterX="1281.3791020445738" CenterY="618.6703388110385" Width="97.5" Height="38.31355427087679" ZOrder="33191" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="36655" />
+    <Xref Database="ChEBI" ID="CHEBI:36655" />
   </DataNode>
   <DataNode TextLabel="Oxalate" GraphId="cc1b6" Type="Metabolite">
     <Graphics CenterX="1151.3198277793251" CenterY="824.7832787307104" Width="97.5" Height="37.369169331111465" ZOrder="33192" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -83,15 +83,15 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   </DataNode>
   <DataNode TextLabel="Pyruvate" GraphId="f708e" Type="Metabolite">
     <Graphics CenterX="1589.3026327193884" CenterY="618.6703388110386" Width="97.5" Height="36.16315514263163" ZOrder="33193" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15361" />
+    <Xref Database="ChEBI" ID="CHEBI:15361" />
   </DataNode>
   <DataNode TextLabel="L-Alanine" GraphId="aa879" Type="Metabolite">
     <Graphics CenterX="1375.290496302458" CenterY="685.5336228028841" Width="97.5" Height="36.19347114746285" ZOrder="33194" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57972" />
+    <Xref Database="ChEBI" ID="CHEBI:57972" />
   </DataNode>
   <DataNode TextLabel="Glycine" GraphId="abb1e" Type="Metabolite">
     <Graphics CenterX="1527.6410070555166" CenterY="683.5666664733507" Width="97.5" Height="33.87665832871724" ZOrder="33195" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57305" />
+    <Xref Database="ChEBI" ID="CHEBI:57305" />
   </DataNode>
   <DataNode TextLabel="3-hydroxypyruvate" GraphId="da246" Type="Metabolite">
     <Graphics CenterX="1917.5029946085078" CenterY="618.6703388110386" Width="127.78736117562451" Height="34.91640210877223" ZOrder="33196" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -103,7 +103,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   </DataNode>
   <DataNode TextLabel="L-Alanine" GraphId="f9dc7" Type="Metabolite">
     <Graphics CenterX="1862.1715839401304" CenterY="719.4120598763651" Width="97.5" Height="38.79692261917104" ZOrder="33198" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57972" />
+    <Xref Database="ChEBI" ID="CHEBI:57972" />
   </DataNode>
   <DataNode TextLabel="3-hydroxypyruvate" GraphId="c8b68" Type="Metabolite">
     <Graphics CenterX="2121.663921440893" CenterY="618.6703388110386" Width="149.8437295870316" Height="40.604562021745515" ZOrder="33199" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -246,18 +246,18 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
     <Graphics CenterX="1075.9901126961593" CenterY="433.14773536320047" Width="97.5" Height="31.176800550654292" ZOrder="33233" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:30623" />
   </DataNode>
-  <DataNode TextLabel="Unknown peroxisomal&#xA;glyoxylate carrier" GraphId="b5f6c" Type="Protein">
+  <DataNode TextLabel="Unknown peroxisomal&#10;glyoxylate carrier" GraphId="b5f6c" Type="Protein">
     <Comment>Cytosolic glyoxylate can enter the peroxisome but the carrier that mediates its entry has not been identified (Wanders et al. 2016).</Comment>
     <BiopaxRef>b08</BiopaxRef>
     <Graphics CenterX="970.415842752929" CenterY="568.2660916819335" Width="140.8910914464518" Height="46.0" ZOrder="33235" FontSize="12" Valign="Middle" />
     <Xref Database="Reactome" ID="R-HSA-6784434" />
   </DataNode>
-  <DataNode TextLabel="Unknown&#xA;glyoxylate&#xA;carrier" GraphId="fae00" Type="Protein">
+  <DataNode TextLabel="Unknown&#10;glyoxylate&#10;carrier" GraphId="fae00" Type="Protein">
     <BiopaxRef>b08</BiopaxRef>
     <Graphics CenterX="583.3553886624667" CenterY="568.7393329692866" Width="72.77018326552684" Height="51.89450752273092" ZOrder="33236" FontSize="12" Valign="Middle" />
     <Xref Database="Reactome" ID="R-HSA-6784436" />
   </DataNode>
-  <DataNode TextLabel="Unknown mitochondrial&#xA;HPRO carrier" GraphId="f82bc" Type="Protein">
+  <DataNode TextLabel="Unknown mitochondrial&#10;HPRO carrier" GraphId="f82bc" Type="Protein">
     <Comment>Id: R-HSA-8953316.2 (found on Reactome)</Comment>
     <BiopaxRef>ef0</BiopaxRef>
     <Graphics CenterX="117.50582156289786" CenterY="379.51563127988356" Width="143.07104906638983" Height="44.55289585607443" ZOrder="33237" FontSize="12" Valign="Middle" />
@@ -311,7 +311,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <DataNode TextLabel="C5H8NO5" GraphId="e0427" Type="Metabolite">
     <Comment>erythro-4-hydroxy-L-glutamate(1−)</Comment>
     <Graphics CenterX="209.4042783059639" CenterY="552.9652117545395" Width="69.64433880726018" Height="16.92178046672428" ZOrder="33269" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="6331" />
+    <Xref Database="ChEBI" ID="CHEBI:6331" />
   </DataNode>
   <DataNode TextLabel="1P5CDH" GraphId="c5f36" Type="Protein" GroupRef="cbf31">
     <Comment>Delta-1-pyrroline-5-carboxylate dehydrogenase, mitochondrial</Comment>
@@ -821,7 +821,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <Label TextLabel="Tissue deposition and CaOx kidney stones" GraphId="f0675">
     <Graphics CenterX="1744.8216122264025" CenterY="136.9444154500072" Width="320.6350590700323" Height="46.05704697986581" ZOrder="33137" FillColor="c1ddf9" FontWeight="Bold" FontStyle="Italic" FontSize="12" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="D-amino acid oxidase-&#xA;FAD complex" GraphId="b69e6">
+  <Label TextLabel="D-amino acid oxidase-&#10;FAD complex" GraphId="b69e6">
     <Graphics CenterX="1453.2161492723683" CenterY="836.593881547382" Width="136.80790960451762" Height="25.21186440677866" ZOrder="33138" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Kidney" GraphId="ea841">
@@ -836,7 +836,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <Label TextLabel="Translocation" GraphId="dcd79">
     <Graphics CenterX="2358.509349526519" CenterY="204.71683693008654" Width="119.70874131789844" Height="24.999999999999996" ZOrder="33142" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Excessive dietary oxalate&#xA;intake or increased intestinal&#xA;oxalate absorption" GraphId="ebe26">
+  <Label TextLabel="Excessive dietary oxalate&#10;intake or increased intestinal&#10;oxalate absorption" GraphId="ebe26">
     <Graphics CenterX="693.8253458896378" CenterY="96.34745044959327" Width="178.5504885993489" Height="40.1872964169381" ZOrder="33143" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Primary hyperoxaluria I" GraphId="b66bd" Href="https://www.omim.org/entry/259900">
@@ -860,7 +860,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <Label TextLabel="Primary hyperoxaluria II" GraphId="eb383" Href="https://www.omim.org/entry/260000">
     <Graphics CenterX="2353.0770923005407" CenterY="859.2768435522524" Width="226.29988597491445" Height="30.0" ZOrder="33215" FillColor="ffdddd" FontSize="14" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Mitochondrial matrix&#xA;" GraphId="fb2d6">
+  <Label TextLabel="Mitochondrial matrix&#10;" GraphId="fb2d6">
     <Graphics CenterX="440.01496834009254" CenterY="801.2149770678102" Width="257.1879341700731" Height="25.0" ZOrder="33216" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Right" />
   </Label>
   <Label TextLabel="Hepatocyte" GraphId="b97c9">
@@ -897,7 +897,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <Label TextLabel="Conversion" GraphId="b5262">
     <Graphics CenterX="2358.509349526519" CenterY="57.03210377152369" Width="119.70874131789844" Height="25.00000000000001" ZOrder="33251" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Connection &#xA;to disease or&#xA;Multistep process" GraphId="b8923">
+  <Label TextLabel="Connection &#10;to disease or&#10;Multistep process" GraphId="b8923">
     <Graphics CenterX="2358.5093495265196" CenterY="165.49501846457733" Width="119.7087413178986" Height="39.973925578491915" ZOrder="33252" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Legend" GraphId="cae9e">
@@ -975,12 +975,12 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
   <Group GroupId="cbf31" GraphId="faa0e" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">native cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">native cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d0c">
+    <bp:PublicationXref rdf:id="d0c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26655602</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolism of (13)C5-hydroxyproline in mouse models of Primary Hyperoxaluria and its inhibition by RNAi therapeutics targeting liver glycolate oxidase and hydroxyproline dehydrogenase.</bp:TITLE>
@@ -998,7 +998,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Todd Lowther</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Holmes RP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef0">
+    <bp:PublicationXref rdf:id="ef0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8915003</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carrier-mediated transport controls hydroxyproline catabolism in heart mitochondria from spontaneously hypertensive rat.</bp:TITLE>
@@ -1012,27 +1012,27 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pirrelli A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Passarella S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001781</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001781</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2977</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2977</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 2</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111671</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 2</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111671</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b15">
+    <bp:PublicationXref rdf:id="b15">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30405874</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Downregulated Expression of Solute Carrier Family 26 Member 6 in NRK-52E Cells Attenuates Oxalate-Induced Intracellular Oxidative Stress.</bp:TITLE>
@@ -1049,27 +1049,27 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">inherited metabolic disorder</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:655</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">inherited metabolic disorder</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:655</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 2 pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001783</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 2 pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001783</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperoxaluria pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001780</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperoxaluria pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001780</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="afd">
+    <bp:PublicationXref rdf:id="afd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31107247</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lactate dehydrogenase 5: identification of a druggable target to reduce oxaluria</bp:TITLE>
@@ -1088,7 +1088,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stevens JS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Al-Awqati Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d0a">
+    <bp:PublicationXref rdf:id="d0a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33917320</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dimerization Drives Proper Folding of Human Alanine:Glyoxylate Aminotransferase But Is Dispensable for Peroxisomal Targeting.</bp:TITLE>
@@ -1106,7 +1106,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Costantini C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cellini B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d72">
+    <bp:PublicationXref rdf:id="d72">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19352492</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pxmp2 is a channel-forming protein in Mammalian peroxisomal membrane.</bp:TITLE>
@@ -1123,12 +1123,12 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benz R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hiltunen JK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b08">
+    <bp:PublicationXref rdf:id="b08">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26858947</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolic Interplay between Peroxisomes and Other Subcellular Organelles Including Mitochondria and the Endoplasmic Reticulum.</bp:TITLE>
@@ -1138,17 +1138,17 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Waterham HR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ferdinandusse S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 3</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111672</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 3</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111672</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D-alanine metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000083</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">D-alanine metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000083</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eab">
+    <bp:PublicationXref rdf:id="eab">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28271480</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dihydrodipicolinate Synthase: Structure, Dynamics, Function, and Evolution</bp:TITLE>
@@ -1174,7 +1174,7 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loomes K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dobson RCJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e1c">
+    <bp:PublicationXref rdf:id="e1c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29914758</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specific Inhibition of Hepatic Lactate Dehydrogenase Reduces Oxalate Production in Mouse Models of Primary Hyperoxaluria.</bp:TITLE>
@@ -1199,12 +1199,12 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dudek H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brown BD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 1 pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001782</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 1 pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001782</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dba">
+    <bp:PublicationXref rdf:id="dba">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31696211</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of human 4-hydroxy-2-oxoglutarate aldolase by pyruvate and α-ketoglutarate: implications for primary hyperoxaluria type-3</bp:TITLE>
@@ -1228,11 +1228,10 @@ This pathway is based on Physicians Guide to the Diagnosis, Treatment, and Follo
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baker EN</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loomes KM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 1</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111670</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">primary hyperoxaluria type 1</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111670</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

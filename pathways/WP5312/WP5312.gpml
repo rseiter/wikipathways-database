@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Metabolic pathways of fibroblasts" Data-Source="WikiPathways" Version="WP5312_r138098" Author="[AliHbdl, Jgumbaragyte, Ecenazertan, Eweitz, Mariamierzejewska, Alippifed, MatejKrivulka, Egonw, Andra, AlexanderPico, DeSl]" Last-Modified="20250314222807" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Metabolic pathways of fibroblasts" Data-Source="WikiPathways" Version="WP5312_r138098" Author="[AliHbdl, Jgumbaragyte, Ecenazertan, Eweitz, Mariamierzejewska, Alippifed, MatejKrivulka, Egonw, Andra, AlexanderPico, DeSl]" Last-Modified="20250314222807" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Fibroblasts are known to contribute to tissue and organ connectivity by producing and secreting extracellular matrix (ECM) proteins. Although several diseases, such as fibrosis and cancer, have been linked to changes in fibroblast metabolism, the resting metabolic conditions that are present in healthy cells generally go unreported. Because fibroblasts are known to display heterogeneity, the metabolic processes of different tissues may vary. The aim was to identify and map out the general metabolic pathways present in fibroblasts. The pathways for collagen, serine, and proline, as well as glycosaminoglycan synthesis, are nearly complete. Nonetheless, dashed arrows indicate missing process steps that should be identified and included. There is a lack of data on fibroblasts' metabolic activities, and further research is required to understand the complete metabolic pathways of fibroblasts.</Comment>
   <BiopaxRef>e45</BiopaxRef>
   <BiopaxRef>a4b</BiopaxRef>
@@ -59,7 +59,7 @@ Gene: PYCR1</Comment>
   </DataNode>
   <DataNode TextLabel="Glycine" GraphId="bacc2" Type="Metabolite">
     <Graphics CenterX="799.0421940928273" CenterY="544.9718706047821" Width="90.0" Height="25.0" ZOrder="32776" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15428" />
+    <Xref Database="ChEBI" ID="CHEBI:15428" />
   </DataNode>
   <DataNode TextLabel="GLUT1" GraphId="a1b56" Type="Protein">
     <Comment>Full name: Solute carrier family 2, facilitated glucose transporter member 1
@@ -335,7 +335,7 @@ Gene: PGM1</Comment>
     <Graphics CenterX="305.5720766198133" CenterY="280.00000000000017" Width="40.24999999999977" Height="25.0" ZOrder="32900" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P36871" />
   </DataNode>
-  <DataNode TextLabel=" Signaling by FGFR1&#xA;" GraphId="b8bdf" Type="Pathway" GroupRef="aaabd">
+  <DataNode TextLabel=" Signaling by FGFR1&#10;" GraphId="b8bdf" Type="Pathway" GroupRef="aaabd">
     <Graphics CenterX="1677.9691639818118" CenterY="697.0826888897191" Width="206.6649899396368" Height="25.0" ZOrder="32902" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="009933" />
     <Xref Database="Reactome" ID="R-HSA-5654736" />
   </DataNode>
@@ -1012,7 +1012,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
   <Label TextLabel="Fibroblast" GraphId="fb606">
     <Graphics CenterX="1732.6737421805246" CenterY="951.5257279704665" Width="156.21830863818377" Height="33.645169275128865" ZOrder="28680" FillColor="ffffff" FontWeight="Bold" FontSize="23" Valign="Middle" Color="4bb6e8" />
   </Label>
-  <Label TextLabel="Cell proliferation,&#xA;survival, migration" GraphId="be27b">
+  <Label TextLabel="Cell proliferation,&#10;survival, migration" GraphId="be27b">
     <Graphics CenterX="1406.1068526064046" CenterY="780.6734289739584" Width="190.0000000000009" Height="53.33333333333326" ZOrder="28682" FillColor="ffffff" FontWeight="Bold" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Mitochondrion" GraphId="f47ec">
@@ -1152,7 +1152,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
   <Group GroupId="cbf7b" GraphId="f3818" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dd1">
+    <bp:PublicationXref rdf:id="dd1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Biochemistry, Glycosaminoglycans </bp:TITLE>
@@ -1161,7 +1161,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jarett Casale</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jonathan S. Crane</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e7a">
+    <bp:PublicationXref rdf:id="e7a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35782977</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting UDP-α-d-glucose 6-dehydrogenase alters the CNS tumor immune microenvironment and inhibits glioblastoma growth.</bp:TITLE>
@@ -1180,7 +1180,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lopez-Bertoni H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xia S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f5a">
+    <bp:PublicationXref rdf:id="f5a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21683254</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hsp47 as a collagen-specific molecular chaperone.</bp:TITLE>
@@ -1189,7 +1189,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ishida Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nagata K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e0b">
+    <bp:PublicationXref rdf:id="e0b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32943735</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glutamine reliance in cell metabolism.</bp:TITLE>
@@ -1200,14 +1200,14 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sung Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Han JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c0f">
+    <bp:PublicationXref rdf:id="c0f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI: 10.1016/B978-0-12-416687-5.00014-2</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e45">
+    <bp:PublicationXref rdf:id="e45">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolic Reprogramming as a Driver of Fibroblast Activation in PulmonaryFibrosis </bp:TITLE>
@@ -1218,7 +1218,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gautam George</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ross Summer</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e32">
+    <bp:PublicationXref rdf:id="e32">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liver Physiology: Metabolism and Detoxification </bp:TITLE>
@@ -1226,7 +1226,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2014</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J.Chiang</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ea4">
+    <bp:PublicationXref rdf:id="ea4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Metabolic Reprogramming of Glycolysis and Glutamine Metabolism Is a Requisite for Renal Fibrogenesis—Why and How? </bp:TITLE>
@@ -1235,7 +1235,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Timothy D. Hewitson</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Edward R. Smith</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b8e">
+    <bp:PublicationXref rdf:id="b8e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting UDP-α-D-glucose 6-dehydrogenase inhibits glioblastoma growth and migration</bp:TITLE>
@@ -1252,7 +1252,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jun Wan</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shuli Xia</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd0">
+    <bp:PublicationXref rdf:id="bd0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liver Physiology: Metabolism and Detoxification</bp:TITLE>
@@ -1260,7 +1260,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2014</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J. Chiang</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fef">
+    <bp:PublicationXref rdf:id="fef">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Biotechnological production of hyaluronic acid: a mini review</bp:TITLE>
@@ -1270,7 +1270,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brownlie, J.C.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Love, C.A.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e0e">
+    <bp:PublicationXref rdf:id="e0e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chapter 14 - Carbohydrate Metabolism II: Gluconeogenesis, Glycogen Synthesis and Breakdown, and Alternative Pathways </bp:TITLE>
@@ -1279,7 +1279,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">N.V.Bhagavan</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chung-EunHa</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e11">
+    <bp:PublicationXref rdf:id="e11">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Prevention and Treatment of Aging Skin with Topical Antioxidants</bp:TITLE>
@@ -1287,12 +1287,12 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2009</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karen E.Burke</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pulmonary fibrosis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3770</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pulmonary fibrosis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3770</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a00">
+    <bp:PublicationXref rdf:id="a00">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mutations That Alter the Carboxy-Terminal-Propeptide Cleavage Site of the Chains of Type I Procollagen Are Associated With a Unique Osteogenesis Imperfecta Phenotype </bp:TITLE>
@@ -1316,7 +1316,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ulrike Schwarze</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peter H Byers</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b04">
+    <bp:PublicationXref rdf:id="b04">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Serine and glycine metabolism in cancer</bp:TITLE>
@@ -1328,7 +1328,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Massimiliano Agostini</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gerry Melino</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f18">
+    <bp:PublicationXref rdf:id="f18">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The human lysyl oxidase-like 2 protein functions as an amine oxidase toward collagen and elastin </bp:TITLE>
@@ -1338,7 +1338,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eun-Cheol Kim</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Youngho Kim</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba6">
+    <bp:PublicationXref rdf:id="ba6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The FGF family: biology, pathophysiology and therapy </bp:TITLE>
@@ -1347,7 +1347,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Andrew Beenken</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Moosa Mohammadi</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aca">
+    <bp:PublicationXref rdf:id="aca">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33526777</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of lysophosphatidic acid and its receptors in health and disease: novel therapeutic strategies.</bp:TITLE>
@@ -1363,7 +1363,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">dosSantos MF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lima FRS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc9">
+    <bp:PublicationXref rdf:id="dc9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11276087</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis for altered activity of M- and H-isozyme forms of human lactate dehydrogenase.</bp:TITLE>
@@ -1375,7 +1375,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sessions RB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brady RL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb2">
+    <bp:PublicationXref rdf:id="eb2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17322528</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The molecular architecture of glucose-1-phosphate uridylyltransferase.</bp:TITLE>
@@ -1384,7 +1384,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thoden JB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Holden HM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c42">
+    <bp:PublicationXref rdf:id="c42">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30879738</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolic Reprogramming as a Driver of Fibroblast Activation in Pulmonary Fibrosis.</bp:TITLE>
@@ -1395,7 +1395,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">George G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Summer R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="edf">
+    <bp:PublicationXref rdf:id="edf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12946269</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The loop between helix 4 and helix 5 in the monocarboxylate transporter MCT1 is important for substrate selection and protein stability.</bp:TITLE>
@@ -1407,7 +1407,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deitmer JW</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bröer S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e5b">
+    <bp:PublicationXref rdf:id="e5b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28803808</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Two novel mutations (p.(Ser160Pro) and p.(Arg472Cys)) causing glucose-6-phosphate isomerase deficiency are associated with erythroid dysplasia and inappropriately suppressed hepcidin.</bp:TITLE>
@@ -1423,12 +1423,12 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Horvathova M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Divoky V</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a22">
+    <bp:PublicationXref rdf:id="a22">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29479058</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting UDP-α-D-glucose 6-dehydrogenase inhibits glioblastoma growth and migration.</bp:TITLE>
@@ -1445,7 +1445,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wan J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xia S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf9">
+    <bp:PublicationXref rdf:id="cf9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7742312</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sugar specificity of human beta-cell glucokinase: correlation of molecular models with kinetic measurements.</bp:TITLE>
@@ -1457,7 +1457,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gidh-Jain M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pilkis SJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d52">
+    <bp:PublicationXref rdf:id="d52">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Procollagen C-Endopeptidase</bp:TITLE>
@@ -1465,7 +1465,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Efrat Kessler</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a5d">
+    <bp:PublicationXref rdf:id="a5d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32221390</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis for substrate and product recognition in human phosphoglucomutase-1 (PGM1) isoform 2, a member of the α-D-phosphohexomutase superfamily.</bp:TITLE>
@@ -1478,7 +1478,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mørkrid L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bjørås M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f1b">
+    <bp:PublicationXref rdf:id="f1b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Metabolic Reprogramming of Glycolysis and Glutamine Metabolism Is a Requisite for Renal Fibrogenesis—Why and How? </bp:TITLE>
@@ -1487,12 +1487,12 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Timothy D. Hewitson</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Edward R. Smith</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fibroblast</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000057</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fibroblast</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000057</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bfa">
+    <bp:PublicationXref rdf:id="bfa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32694811</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A metabolic strategy to reverse fibrosis?</bp:TITLE>
@@ -1501,7 +1501,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rabinowitz JD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mutlu GM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d15">
+    <bp:PublicationXref rdf:id="d15">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Design strategy for serine hydroxymethyltransferase probes based on retro-aldol-type reaction </bp:TITLE>
@@ -1520,7 +1520,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kouhei Tsumoto</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shinsuke Sando</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a4b">
+    <bp:PublicationXref rdf:id="a4b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35527985</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolic Regulation of Fibroblast Activation and Proliferation during Organ Fibrosis.</bp:TITLE>
@@ -1530,7 +1530,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liang Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dai C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b3c">
+    <bp:PublicationXref rdf:id="b3c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emerging Translatable Safety Biomarkers </bp:TITLE>
@@ -1538,7 +1538,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2017</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J. Tarrant</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bf5">
+    <bp:PublicationXref rdf:id="bf5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35456051</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Role of Amino Acids in Endothelial Biology and Function.</bp:TITLE>
@@ -1548,7 +1548,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ye L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f0d">
+    <bp:PublicationXref rdf:id="f0d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29694413</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Proline oxidase controls proline, glutamate, and glutamine cellular concentrations in a U87 glioblastoma cell line.</bp:TITLE>
@@ -1561,7 +1561,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sacchi S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pollegioni L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fdb">
+    <bp:PublicationXref rdf:id="fdb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21502315</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure and mechanism of human UDP-glucose 6-dehydrogenase.</bp:TITLE>
@@ -1573,7 +1573,7 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oppermann U</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nidetzky B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c5b">
+    <bp:PublicationXref rdf:id="c5b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NA</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Metabolic Reprogramming of Glycolysis and Glutamine Metabolism Is a Requisite for Renal Fibrogenesis—Why and How?</bp:TITLE>
@@ -1584,5 +1584,3 @@ Complexes: pyruvate dehydrogenase (E1), dihydrolipoyl transacetylase (E2) &amp; 
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-
-

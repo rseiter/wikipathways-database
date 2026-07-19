@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Acute viral myocarditis" Data-Source="WikiPathways" Version="WP4298_r140087" Author="[Olivier.traets, Fehrhart, Egonw, Khanspers, MaintBot, Marvin M2, Eweitz, Finterly]" Last-Modified="20250724202442" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Acute viral myocarditis" Data-Source="WikiPathways" Version="WP4298_r140087" Author="[Olivier.traets, Fehrhart, Egonw, Khanspers, MaintBot, Marvin M2, Eweitz, Finterly]" Last-Modified="20250724202442" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Viral myocarditis is a rare cardiac disease associated with the inflammation and injury of the myocardium. The downstream effects are a product of cooperation between viral processes and both the adaptive as innate host's immune response. Acute appearance of myocarditis is mostly idiopathic, i.e. of unknown origin. Primarily established on clinical observation and limited epidemiologic studies. Most studied cases are coxsackie, adeno and human immunodeficiency virus. Grey compartments describe extracellular matrix. Direct lines indicate downstream effects and dashed lines indicate speculative research. </Comment>
   <Graphics BoardWidth="2892.5171940824193" BoardHeight="1754.8550811456707" />
   <DataNode TextLabel="SOCS1" GraphId="a3cd5" Type="GeneProduct">
@@ -35,7 +35,7 @@
     <Graphics CenterX="429.7177970705583" CenterY="1287.8309975947159" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000136634" />
   </DataNode>
-  <DataNode TextLabel="IL6&#xA;" GraphId="cc705" Type="GeneProduct">
+  <DataNode TextLabel="IL6&#10;" GraphId="cc705" Type="GeneProduct">
     <Graphics CenterX="429.7177970705583" CenterY="1269.0243807619363" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000136244" />
   </DataNode>
@@ -194,7 +194,7 @@
     <Graphics CenterX="1363.2795081519125" CenterY="952.6144017886022" Width="60.478020733211906" Height="26.895470243871387" ZOrder="32840" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="A8ASI8" />
   </DataNode>
-  <DataNode TextLabel="peptidoglycan muramyl &#xA;dipeptide" GraphId="e6b96" Type="GeneProduct">
+  <DataNode TextLabel="peptidoglycan muramyl &#10;dipeptide" GraphId="e6b96" Type="GeneProduct">
     <BiopaxRef>cb7</BiopaxRef>
     <Graphics CenterX="419.6099761525496" CenterY="522.0197010971435" Width="146.78004769490076" Height="30.245916515426522" ZOrder="32842" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
@@ -215,7 +215,7 @@
     <BiopaxRef>da6</BiopaxRef>
     <BiopaxRef>f61</BiopaxRef>
     <Graphics CenterX="426.70437344285835" CenterY="445.03890381549616" Width="140.67965090433628" Height="22.744894528726206" ZOrder="32850" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="63419" />
+    <Xref Database="ChEBI" ID="CHEBI:63419" />
   </DataNode>
   <DataNode TextLabel="Pro-IL-18" GraphId="e8d23" Type="GeneProduct" GroupRef="f9a03">
     <Graphics CenterX="684.9691419994867" CenterY="1128.3181631214857" Width="80.0" Height="20.0" ZOrder="32856" FontSize="12" Valign="Middle" />
@@ -247,7 +247,7 @@
     <Graphics CenterX="1147.9913512652067" CenterY="812.944418394474" Width="56.91989482390042" Height="31.06619539480524" ZOrder="32872" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000110092" />
   </DataNode>
-  <DataNode TextLabel="JNK1&#xA;" GraphId="e6b65" Type="Protein">
+  <DataNode TextLabel="JNK1&#10;" GraphId="e6b65" Type="Protein">
     <BiopaxRef>f61</BiopaxRef>
     <Graphics CenterX="914.9421321160057" CenterY="279.8235434316981" Width="69.32626208377982" Height="25.0" ZOrder="32874" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="A0A087WVY6" />
@@ -283,7 +283,7 @@
     <Graphics CenterX="222.17768930681598" CenterY="815.8947289421603" Width="61.69265206177204" Height="16.122520092836528" ZOrder="32892" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P27512" />
   </DataNode>
-  <DataNode TextLabel="DFFB-45&#xA;" GraphId="f8687" Type="GeneProduct" GroupRef="dff1d">
+  <DataNode TextLabel="DFFB-45&#10;" GraphId="f8687" Type="GeneProduct" GroupRef="dff1d">
     <Graphics CenterX="2056.0953936751503" CenterY="1175.5303647750006" Width="71.10114192495928" Height="25.968136957407765" ZOrder="32894" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000169598" />
   </DataNode>
@@ -295,11 +295,11 @@
     <Graphics CenterX="1251.096938775512" CenterY="202.89162760316526" Width="48.826530612245016" Height="25.255102040816155" ZOrder="32898" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000142208" />
   </DataNode>
-  <DataNode TextLabel="MHCII&#xA;" GraphId="d9564" Type="Protein">
+  <DataNode TextLabel="MHCII&#10;" GraphId="d9564" Type="Protein">
     <Graphics CenterX="212.8271515921964" CenterY="1048.0633292834425" Width="40.53151252922005" Height="16.88201978899644" ZOrder="32902" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="MHC-1&#xA;" GraphId="d8759" Type="Protein">
+  <DataNode TextLabel="MHC-1&#10;" GraphId="d8759" Type="Protein">
     <Graphics CenterX="584.7658691379041" CenterY="1187.4307581837977" Width="80.0" Height="20.0" ZOrder="32904" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="A0A024RCL3" />
   </DataNode>
@@ -307,11 +307,11 @@
     <Graphics CenterX="416.53567958996973" CenterY="571.2308250582963" Width="60.9981060616243" Height="29.782373222075222" ZOrder="32906" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000196352" />
   </DataNode>
-  <DataNode TextLabel="CAR&#xA;CXADR" GraphId="ca027" Type="Protein">
+  <DataNode TextLabel="CAR&#10;CXADR" GraphId="ca027" Type="Protein">
     <Graphics CenterX="582.6528792041114" CenterY="460.1916785157164" Width="72.48240358554663" Height="53.2494006451414" ZOrder="32910" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000154639" />
   </DataNode>
-  <DataNode TextLabel="Viral entry&#xA;CVB3" GraphId="a4ca8" Type="GeneProduct">
+  <DataNode TextLabel="Viral entry&#10;CVB3" GraphId="a4ca8" Type="GeneProduct">
     <BiopaxRef>df3</BiopaxRef>
     <BiopaxRef>bbd</BiopaxRef>
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
@@ -476,7 +476,7 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
     <Graphics CenterX="251.55064097472405" CenterY="989.0817151985364" Width="195.84337349397657" Height="24.99999999999995" ZOrder="32996" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="Striated muscle &#xA;contraction" GraphId="d742e" Type="Pathway">
+  <DataNode TextLabel="Striated muscle &#10;contraction" GraphId="d742e" Type="Pathway">
     <Graphics CenterX="2166.485052566536" CenterY="585.0495442967383" Width="125.02989486692786" Height="25.0" ZOrder="32998" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP383" />
   </DataNode>
@@ -504,7 +504,7 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
     <Graphics CenterX="1970.1340680699716" CenterY="102.07422546619091" Width="51.94801254036321" Height="21.76669591778068" ZOrder="33016" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000173402" />
   </DataNode>
-  <DataNode TextLabel="Macrophage&#xA;" GraphId="f3e5d" Type="GeneProduct">
+  <DataNode TextLabel="Macrophage&#10;" GraphId="f3e5d" Type="GeneProduct">
     <BiopaxRef>b00</BiopaxRef>
     <Graphics CenterX="586.7240779581655" CenterY="1628.7094909614066" Width="99.5476190476191" Height="57.64285714285688" ZOrder="33018" FontSize="12" Valign="Middle" Color="00cc00" />
     <Xref Database="" ID="" />
@@ -531,7 +531,7 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
     <Graphics CenterX="1844.118591835469" CenterY="1128.3471801050227" Width="40.92948299572754" Height="24.194360210045062" ZOrder="33030" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="Myocarditis&#xA;" GraphId="e9ba4" Type="Pathway">
+  <DataNode TextLabel="Myocarditis&#10;" GraphId="e9ba4" Type="Pathway">
     <Graphics CenterX="830.8934081067615" CenterY="93.20361952027014" Width="205.433100798927" Height="61.35209705904539" ZOrder="33032" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="KEGG Pathway" ID="map05416" />
   </DataNode>
@@ -564,14 +564,14 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
     <Graphics CenterX="430.1472977618391" CenterY="1506.5747058595048" Width="80.0" Height="20.0" ZOrder="33048" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="cd86&#xA;" GraphId="a3ebf" Type="Protein">
+  <DataNode TextLabel="cd86&#10;" GraphId="a3ebf" Type="Protein">
     <Graphics CenterX="584.7658691379042" CenterY="1241.4302860303292" Width="80.0" Height="20.0" ZOrder="33050" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="D3Z363" />
   </DataNode>
   <DataNode TextLabel="glycophosphatidylinositol" GraphId="bdf24" Type="Metabolite">
     <BiopaxRef>da6</BiopaxRef>
     <Graphics CenterX="480.70477586376865" CenterY="644.519265615583" Width="143.11166820160477" Height="21.521663472740997" ZOrder="33052" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="63419" />
+    <Xref Database="ChEBI" ID="CHEBI:63419" />
   </DataNode>
   <DataNode TextLabel="BH3 Bid" GraphId="efe21" Type="Protein">
     <BiopaxRef>c9d</BiopaxRef>
@@ -2112,7 +2112,7 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
   <Label TextLabel="Apoptosis type I &amp; II" GraphId="a20ac">
     <Graphics CenterX="1421.132567849687" CenterY="1096.221294363257" Width="201.5762004175366" Height="25.0" ZOrder="28672" FillColor="ffffff" FontName="Arial Black" FontSize="16" Valign="Middle" />
   </Label>
-  <Label TextLabel="Dystrophin deficiency leads to &#xA;loss of the sarcoglycan complex&#xA;pre-cursor to DCM" GraphId="a213f">
+  <Label TextLabel="Dystrophin deficiency leads to &#10;loss of the sarcoglycan complex&#10;pre-cursor to DCM" GraphId="a213f">
     <BiopaxRef>f97</BiopaxRef>
     <Graphics CenterX="2091.7284569138283" CenterY="287.52755511022053" Width="187.28456913827682" Height="47.57014028056096" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
@@ -2146,11 +2146,11 @@ type 1 genotypes. Virology 1987;160:311-322.</Comment>
     <BiopaxRef>e3b</BiopaxRef>
     <Graphics CenterX="280.90704591710755" CenterY="573.2076621771404" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="Oval" />
   </Label>
-  <Label TextLabel="Primary &#xA;profibrotic &#xA;cytokine" GraphId="d1f14">
+  <Label TextLabel="Primary &#10;profibrotic &#10;cytokine" GraphId="d1f14">
     <BiopaxRef>d8f</BiopaxRef>
     <Graphics CenterX="575.697443746315" CenterY="1396.2174637498003" Width="167.92358803986713" Height="48.23173916706588" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Phosphorylated dimers&#xA;move to nucleus&#xA;stimulate gene expression" GraphId="d65f2">
+  <Label TextLabel="Phosphorylated dimers&#10;move to nucleus&#10;stimulate gene expression" GraphId="d65f2">
     <Graphics CenterX="933.4471942143746" CenterY="1221.373562101573" Width="154.0513847523191" Height="52.25671265390929" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Mature secreted forms" GraphId="dfd16">
@@ -2182,32 +2182,32 @@ Lancet 1986;1:1120-1123.</Comment>
     <BiopaxRef>c10</BiopaxRef>
     <Graphics CenterX="839.8774198007332" CenterY="449.4370836440937" Width="136.28261737924424" Height="25.0" ZOrder="28678" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Max. release of&#xA;progeny virion" GraphId="dce91" GroupRef="a8c3e">
+  <Label TextLabel="Max. release of&#10;progeny virion" GraphId="dce91" GroupRef="a8c3e">
     <Graphics CenterX="2450.9231737117407" CenterY="785.754655740838" Width="90.0" Height="26.15707780469438" ZOrder="28680" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Myocyte necrosis&#xA;Fibrosis&#xA;Myocyte atrophy" GraphId="cad70">
+  <Label TextLabel="Myocyte necrosis&#10;Fibrosis&#10;Myocyte atrophy" GraphId="cad70">
     <Graphics CenterX="1284.7086432159172" CenterY="1398.0737424660886" Width="122.85972207024871" Height="54.271587673893464" ZOrder="28682" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" Color="66cc00" />
   </Label>
   <Label TextLabel="Type I induced apoptosis" GraphId="c4083">
     <Graphics CenterX="2060.7915045802415" CenterY="945.7114588260265" Width="152.66721044045852" Height="25.0" ZOrder="28684" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Overproduction of fibrofatty&#xA; tissue in myocardium" GraphId="a9e28" GroupRef="a8c3e">
+  <Label TextLabel="Overproduction of fibrofatty&#10; tissue in myocardium" GraphId="a9e28" GroupRef="a8c3e">
     <Graphics CenterX="2428.1784416603778" CenterY="837.1889457488476" Width="159.3511450381676" Height="57.433447053252166" ZOrder="28686" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="DNA&#xA;fragmentation&#xA;" GraphId="da713">
+  <Label TextLabel="DNA&#10;fragmentation&#10;" GraphId="da713">
     <Graphics CenterX="2263.4012590851357" CenterY="1071.010557672045" Width="101.50684931506808" Height="41.60958904109569" ZOrder="28688" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="CD8*T cell" GraphId="fed5e">
     <Graphics CenterX="220.3231460878668" CenterY="1182.1358639223588" Width="90.0" Height="25.0" ZOrder="28690" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Viral replication, &#xA;inactivation of p21ras" GraphId="ad0e2">
+  <Label TextLabel="Viral replication, &#10;inactivation of p21ras" GraphId="ad0e2">
     <BiopaxRef>c23</BiopaxRef>
     <Graphics CenterX="1342.5" CenterY="375.9890366638625" Width="119.0" Height="25.0" ZOrder="28692" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="CVB 1 3 5 can all bind to both CAR and DAF" GraphId="ee995">
     <Graphics CenterX="335.4404462157882" CenterY="422.7206134471122" Width="245.85943906013688" Height="36.877690982622426" ZOrder="28694" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Viral progeny &#xA;release" GraphId="ad04a">
+  <Label TextLabel="Viral progeny &#10;release" GraphId="ad04a">
     <Graphics CenterX="1222.8157894736842" CenterY="282.5010900031141" Width="89.63157894736833" Height="25.0" ZOrder="28696" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Nucleus" GraphId="d3b89">
@@ -2226,14 +2226,14 @@ Lancet 1986;1:1120-1123.</Comment>
   <Label TextLabel="Sarcoplasm" GraphId="f2bf4">
     <Graphics CenterX="682.5113057937003" CenterY="178.01936950643938" Width="214.0607734806629" Height="67.74861878453024" ZOrder="28708" FillColor="ffffff" FontName="Arial Black" FontSize="18" Valign="Middle" />
   </Label>
-  <Label TextLabel="HIV-1&#xA;" GraphId="ea662">
+  <Label TextLabel="HIV-1&#10;" GraphId="ea662">
     <BiopaxRef>a34</BiopaxRef>
     <Graphics CenterX="808.9805168640722" CenterY="1708.0545466354902" Width="46.67546409823099" Height="32.001768965905285" ZOrder="28710" FillColor="ffffff" FontSize="12" Valign="Middle" Color="00cc00" />
   </Label>
-  <Label TextLabel="Autoreactive&#xA;antibodies" GraphId="af1dc">
+  <Label TextLabel="Autoreactive&#10;antibodies" GraphId="af1dc">
     <Graphics CenterX="388.7661407923242" CenterY="1457.4339012649348" Width="90.0" Height="25.0" ZOrder="28712" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Host protein synthesis shutoff&#xA;induction of CPE" GraphId="f09b0">
+  <Label TextLabel="Host protein synthesis shutoff&#10;induction of CPE" GraphId="f09b0">
     <BiopaxRef>b49</BiopaxRef>
     <BiopaxRef>ae4</BiopaxRef>
     <Graphics CenterX="1659.5236573300701" CenterY="755.1767981620599" Width="180.06493506493422" Height="28.950216450216267" ZOrder="28714" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
@@ -2244,17 +2244,17 @@ Lancet 1986;1:1120-1123.</Comment>
   <Label TextLabel="ER" GraphId="cfa4e">
     <Graphics CenterX="1704.5524557396122" CenterY="351.72669997689184" Width="90.0" Height="25.0" ZOrder="28718" FillColor="ffffff" FontName="Arial Black" FontSize="18" Valign="Middle" />
   </Label>
-  <Label TextLabel="Sarcolemma&#xA;" GraphId="d355f">
+  <Label TextLabel="Sarcolemma&#10;" GraphId="d355f">
     <Graphics CenterX="1367.7157627242352" CenterY="157.20410994165826" Width="172.35739798307273" Height="15.31670387723644" ZOrder="28722" FillColor="ffffff" FontName="Arial Black" FontSize="18" Valign="Middle" />
   </Label>
-  <Label TextLabel="Enterovirus-induced &#xA;cardiomyopathy" GraphId="b5d55">
+  <Label TextLabel="Enterovirus-induced &#10;cardiomyopathy" GraphId="b5d55">
     <BiopaxRef>d8f</BiopaxRef>
     <Graphics CenterX="2314.721297937447" CenterY="573.9943545698653" Width="106.97294020298402" Height="51.70574803592035" ZOrder="28724" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Type II induced apoptosis" GraphId="db714">
     <Graphics CenterX="1947.6717418886938" CenterY="1149.624070964517" Width="149.40456769983712" Height="25.0" ZOrder="28726" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Virus-specific &#xA;antibodies" GraphId="d8910">
+  <Label TextLabel="Virus-specific &#10;antibodies" GraphId="d8910">
     <Graphics CenterX="444.28229087312104" CenterY="1576.6074121719253" Width="90.0" Height="25.0" ZOrder="28728" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Myocyte dysfunction" GraphId="e7ae3">
@@ -2263,41 +2263,41 @@ Lancet 1986;1:1120-1123.</Comment>
   <Label TextLabel="Dystrophin" GraphId="ce5b4">
     <Graphics CenterX="1921.8332245589233" CenterY="437.86668875201383" Width="90.0" Height="25.0" ZOrder="28732" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Decreased force transmission&#xA;Increased cell permeability" GraphId="a000e">
+  <Label TextLabel="Decreased force transmission&#10;Increased cell permeability" GraphId="a000e">
     <Graphics CenterX="2127.071841067469" CenterY="463.4393413678049" Width="165.05574684374446" Height="42.200360714870385" ZOrder="28734" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Sarcoglycan complex&#xA;" GraphId="acef3">
+  <Label TextLabel="Sarcoglycan complex&#10;" GraphId="acef3">
     <Graphics CenterX="2258.074234198319" CenterY="185.74584348062183" Width="168.25657132366177" Height="46.9387755102042" ZOrder="28736" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adenovirus&#xA;" GraphId="e1a6f">
+  <Label TextLabel="Adenovirus&#10;" GraphId="e1a6f">
     <Graphics CenterX="109.21764657373387" CenterY="632.9682839818349" Width="85.17463426376762" Height="42.289585407753606" ZOrder="28738" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Cell cycle arrest" GraphId="d6817">
     <Graphics CenterX="1656.3764745306958" CenterY="803.7925368189683" Width="90.0" Height="25.0" ZOrder="28740" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cellular&#xA;activation" GraphId="ad96f">
+  <Label TextLabel="Cellular&#10;activation" GraphId="ad96f">
     <Graphics CenterX="50.37455825190713" CenterY="1099.8954308879493" Width="70.0" Height="30.0" ZOrder="28742" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Suppresses &#xA;cytopathic &#xA;effects" GraphId="cdc0a">
+  <Label TextLabel="Suppresses &#10;cytopathic &#10;effects" GraphId="cdc0a">
     <Graphics CenterX="1483.9038114394657" CenterY="568.2727733383712" Width="76.50713332382853" Height="46.784497168699346" ZOrder="28744" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Loss of mechanical&#xA;stability of the cell" GraphId="d9500">
+  <Label TextLabel="Loss of mechanical&#10;stability of the cell" GraphId="d9500">
     <BiopaxRef>ba3</BiopaxRef>
     <Graphics CenterX="1658.79222398201" CenterY="702.5925135281494" Width="118.08584686774932" Height="40.34222737819021" ZOrder="28746" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Chaotic&#xA;apoptosis and/or necrosis" GraphId="d1968" GroupRef="a8c3e">
+  <Label TextLabel="Chaotic&#10;apoptosis and/or necrosis" GraphId="d1968" GroupRef="a8c3e">
     <Graphics CenterX="2427.3950711100474" CenterY="1045.5698436089956" Width="157.4427480916031" Height="41.32487240317778" ZOrder="28748" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Myosin" GraphId="f3e2f">
     <Graphics CenterX="2398.6217884864545" CenterY="268.7655857013182" Width="90.0" Height="32.23684210526306" ZOrder="28750" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Actin &#xA;reorganization" GraphId="c24c8">
+  <Label TextLabel="Actin &#10;reorganization" GraphId="c24c8">
     <Graphics CenterX="917.8314917127072" CenterY="642.675037795103" Width="83.6629834254145" Height="25.0" ZOrder="28752" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Viral replication" GraphId="f0317">
     <Graphics CenterX="1387.7955559255504" CenterY="201.18877083204234" Width="90.0" Height="25.0" ZOrder="28754" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="DNA fragmentation&#xA;within nucleus" GraphId="fbb95" GroupRef="a8c3e">
+  <Label TextLabel="DNA fragmentation&#10;within nucleus" GraphId="fbb95" GroupRef="a8c3e">
     <Graphics CenterX="2428.1570908937997" CenterY="1135.3031652892525" Width="157.44274809160288" Height="68.06332827095437" ZOrder="28756" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Mitochondrion" GraphId="a9a73">
@@ -2321,13 +2321,13 @@ Lancet 1986;1:1120-1123.</Comment>
   <Label TextLabel="AD2 and 5 solely bind the CAR" GraphId="bc698">
     <Graphics CenterX="359.9714297403232" CenterY="683.9634731345587" Width="180.5623352061741" Height="31.207866848889356" ZOrder="28770" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="HIV-2&#xA;" GraphId="ed8a7">
+  <Label TextLabel="HIV-2&#10;" GraphId="ed8a7">
     <Graphics CenterX="853.48967199112" CenterY="1709.2061715092373" Width="45.93626246390113" Height="24.223892441876153" ZOrder="28774" FillColor="ffffff" FontSize="12" Valign="Middle" Color="00cc00" />
   </Label>
-  <Label TextLabel="T cell receptor&#xA;signaling pathway" GraphId="cf195">
+  <Label TextLabel="T cell receptor&#10;signaling pathway" GraphId="cf195">
     <Graphics CenterX="255.90630763532272" CenterY="955.5475285467107" Width="112.55260243632326" Height="25.0" ZOrder="28776" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Immune-mediated&#xA;myocyte damage" GraphId="bab8d">
+  <Label TextLabel="Immune-mediated&#10;myocyte damage" GraphId="bab8d">
     <BiopaxRef>d9b</BiopaxRef>
     <Graphics CenterX="2314.5011859686133" CenterY="1180.951802543" Width="110.78947368421052" Height="38.81578947368461" ZOrder="28778" FillColor="ffffff" FontStyle="Italic" FontSize="12" Valign="Middle" />
   </Label>
@@ -2344,7 +2344,7 @@ Lancet 1986;1:1120-1123.</Comment>
   <Label TextLabel="Decreased expr." GraphId="abbf8">
     <Graphics CenterX="551.7598996235079" CenterY="863.5" Width="95.9080841638987" Height="25.0" ZOrder="33078" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Increased expr.&#xA;? Promotes tissue fibrosis ?&#xA;" GraphId="e8594">
+  <Label TextLabel="Increased expr.&#10;? Promotes tissue fibrosis ?&#10;" GraphId="e8594">
     <Graphics CenterX="707.9021837102197" CenterY="1295.3848874337805" Width="160.13842746400996" Height="35.72259136212665" ZOrder="33083" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Cardiac antigens" GraphId="cfcfa">
@@ -2378,7 +2378,7 @@ Lancet 1986;1:1120-1123.</Comment>
   <Shape GraphId="c02e4">
     <Graphics CenterX="2120.3088888744023" CenterY="216.7670337849902" Width="190.2197855182028" Height="54.48753317631167" ZOrder="16384" FontSize="12" Valign="Middle" ShapeType="Brace" Rotation="3.2232716440351705" />
   </Shape>
-  <Shape TextLabel="Formation of&#xA;caveosomes&#xA;for CVB3 uptake" GraphId="d5ac9">
+  <Shape TextLabel="Formation of&#10;caveosomes&#10;for CVB3 uptake" GraphId="d5ac9">
     <Graphics CenterX="962.1478873239437" CenterY="757.0246478873241" Width="96.69014084507056" Height="61.478873239437235" ZOrder="16384" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
   <Shape GraphId="f2789">
@@ -2422,7 +2422,7 @@ Lancet 1986;1:1120-1123.</Comment>
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Endoplasmic Reticulum" />
     <Graphics CenterX="1699.6293570360372" CenterY="343.9241683638146" Width="138.98920863309377" Height="100.48161419770562" ZOrder="16406" FontSize="12" Valign="Middle" ShapeType="Endoplasmic Reticulum" LineThickness="3.0" Color="c0c0c0" Rotation="3.1577266332956104" />
   </Shape>
-  <Shape TextLabel="CAR/DAF &#xA;complex" GraphId="c5312">
+  <Shape TextLabel="CAR/DAF &#10;complex" GraphId="c5312">
     <Graphics CenterX="571.5059087436402" CenterY="516.679812586236" Width="121.03019530593886" Height="117.29184742416629" ZOrder="16410" FontName="Arial Black" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="3.132901148059553" />
   </Shape>
   <Shape GraphId="a3910">
@@ -2457,7 +2457,7 @@ Lancet 1986;1:1120-1123.</Comment>
   <Group GroupId="ebd20" GraphId="f5e9a" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f4c">
+    <bp:PublicationXref rdf:id="f4c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15371627</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIV-1 induces cardiomyopathyby cardiomyocyte invasion and gp120, Tat, and cytokine apoptotic signaling.</bp:TITLE>
@@ -2473,14 +2473,14 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Roos KP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arthos J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c10">
+    <bp:PublicationXref rdf:id="c10">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2871380</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Detection of Coxsackie-B-virus-specific RNA sequences in myocardial biopsy samples from patients with myocarditis and dilated cardiomyopathy.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lancet</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1986</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="df3">
+    <bp:PublicationXref rdf:id="df3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17195095</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coxsackievirus B3 proteases 2A and 3C induce apoptotic cell death through mitochondrial injury and cleavage of eIF4GI but not DAP5/p97/NAT1.</bp:TITLE>
@@ -2495,7 +2495,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sall A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yang D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ae6">
+    <bp:PublicationXref rdf:id="ae6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19762681</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Myeloid differentiation factor-88/interleukin-1 signaling controls cardiac fibrosis and heart failure progression in inflammatory dilated cardiomyopathy.</bp:TITLE>
@@ -2515,7 +2515,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lüscher TF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eriksson U</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f7b">
+    <bp:PublicationXref rdf:id="f7b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17116881</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apoptosis-inducing factor mediates poly(ADP-ribose) (PAR) polymer-induced cell death.</bp:TITLE>
@@ -2529,7 +2529,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dawson TM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dawson VL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a5b">
+    <bp:PublicationXref rdf:id="a5b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8985388</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tyrosine phosphorylation events during coxsackievirus B3 replication.</bp:TITLE>
@@ -2539,12 +2539,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Selinka HC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kandolf R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CD4-positive, alpha-beta T cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000624</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CD4-positive, alpha-beta T cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000624</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d8f">
+    <bp:PublicationXref rdf:id="d8f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20447565</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mechanisms of cardiac fibrosis in inflammatory heart disease.</bp:TITLE>
@@ -2554,12 +2554,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blyszczuk P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eriksson U</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">myocarditis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001037</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">myocarditis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001037</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b00">
+    <bp:PublicationXref rdf:id="b00">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9770555</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Incidence of dilated cardiomyopathy and detection of HIV in myocardial cells of HIV-positive patients. Gruppo Italiano per lo Studio Cardiologico dei Pazienti Affetti da AIDS.</bp:TITLE>
@@ -2570,7 +2570,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grisorio B</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbarini G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb7">
+    <bp:PublicationXref rdf:id="cb7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19701189</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activation of innate immune antiviral responses by Nod2.</bp:TITLE>
@@ -2585,13 +2585,13 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xiang Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bose S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a29">
+    <bp:PublicationXref rdf:id="a29">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15177891</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2004</bp:YEAR>
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Individual expression of poliovirus 2Apro and 3Cpro induces activation of caspase-3 and PARP cleavage in HeLa cells. </bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Virus Res 104:39-49</bp:SOURCE>
@@ -2601,12 +2601,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barco, A.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carrasco, L.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">myocarditis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:820</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">myocarditis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:820</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f4d">
+    <bp:PublicationXref rdf:id="f4d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15546794</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Autoimmune myocarditis: cellular mediators of cardiac dysfunction.</bp:TITLE>
@@ -2616,7 +2616,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Georgakopoulos D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rose NR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d9b">
+    <bp:PublicationXref rdf:id="d9b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8181167</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mechanisms of immune-mediated myocyte injury.</bp:TITLE>
@@ -2624,23 +2624,23 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1994</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barry WH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d17">
+    <bp:PublicationXref rdf:id="d17">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17195095</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2007</bp:YEAR>
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coxsackievirus B3 proteases 2A and 3c induce apoptotix cell death through mitochondrial injury and cleavage of eIF4GI but not DAP5/p97/NAT1.</bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2007</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chau, D.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yuan, J.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang, H.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">et al.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f91">
+    <bp:PublicationXref rdf:id="f91">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11573093</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interaction of coxsackievirus B3 with the full length coxsackievirus-adenovirus receptor.</bp:TITLE>
@@ -2657,7 +2657,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Freimuth P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rossmann MG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e79">
+    <bp:PublicationXref rdf:id="e79">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11779719</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bax and BH3-domain-only proteins in p53-mediated apoptosis.</bp:TITLE>
@@ -2666,7 +2666,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deng Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da6">
+    <bp:PublicationXref rdf:id="da6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9971843</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coxsackievirus and adenovirus receptor cytoplasmic and transmembrane domains are not essential for coxsackievirus and adenovirus infection.</bp:TITLE>
@@ -2675,12 +2675,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang, X.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bergelson, J.M.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">viral infectious disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:934</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">viral infectious disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:934</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc4">
+    <bp:PublicationXref rdf:id="cc4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18039131</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular Biology and Pathogenesis of Viral Myocarditis; Annual Review of Pathology </bp:TITLE>
@@ -2689,7 +2689,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Esfandiarei, M.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McManus, B.M.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ee1">
+    <bp:PublicationXref rdf:id="ee1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28912259</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NOD2 (Nucleotide-Binding Oligomerization Domain 2) Is a Major Pathogenic Mediator of Coxsackievirus B3-Induced Myocarditis.</bp:TITLE>
@@ -2712,7 +2712,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kühl U</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Van Linthout S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a9a">
+    <bp:PublicationXref rdf:id="a9a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11679155</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Essential role of HIV type 1-infected and cyclooxygenase 2-activated macrophages and T cells in HIV type 1 myocarditis.</bp:TITLE>
@@ -2725,7 +2725,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graves MC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fiala M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ebc">
+    <bp:PublicationXref rdf:id="ebc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12089062</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nip21 gene expression reduces coxsackievirus B3 replication by promoting apoptotic cell death via a mitochondria-dependent pathway.</bp:TITLE>
@@ -2743,7 +2743,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McManus BM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yang D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e3b">
+    <bp:PublicationXref rdf:id="e3b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3027969</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complete nucleotide sequence of the genome of coxsackievirus B1.</bp:TITLE>
@@ -2753,7 +2753,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kuge S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nomoto A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c1c">
+    <bp:PublicationXref rdf:id="c1c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10867028</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2A proteinase of human rhinovirus cleaves cytokeratin 8 in infected HeLa cells.</bp:TITLE>
@@ -2765,12 +2765,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gerner C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kuechler E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiac muscle cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000746</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiac muscle cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000746</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c9d">
+    <bp:PublicationXref rdf:id="c9d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9727492</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cleavage of BID by caspase 8 mediates the mitochondrial damage in the Fas pathway of apoptosis.</bp:TITLE>
@@ -2781,7 +2781,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xu CJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yuan J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a34">
+    <bp:PublicationXref rdf:id="a34">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16170679</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIV-associated cardiomyopathy etiopathogenesis and clinical aspects.</bp:TITLE>
@@ -2789,12 +2789,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2005</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbaro G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b49">
+    <bp:PublicationXref rdf:id="b49">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10904843</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Enteroviral cardiomyopathy: bad news for the dystrophin-glycoprotein complex.</bp:TITLE>
@@ -2804,12 +2804,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lee GH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Knowlton KU</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000236</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">B cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000236</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b1e">
+    <bp:PublicationXref rdf:id="b1e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10567268</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural analysis of the mechanism of adenovirus binding to its human cellular receptor, CAR.</bp:TITLE>
@@ -2821,7 +2821,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Freimuth P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Flanagan JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c35">
+    <bp:PublicationXref rdf:id="c35">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22160858</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Endonuclease G interacts with histone H2B and DNA topoisomerase II alpha during apoptosis.</bp:TITLE>
@@ -2832,7 +2832,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matula P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kozubek M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba3">
+    <bp:PublicationXref rdf:id="ba3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7511174</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adenovirus inhibition of cell translation facilitates release of virus particles and enhances degradation of the cytokeratin network.</bp:TITLE>
@@ -2841,7 +2841,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schneider RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f61">
+    <bp:PublicationXref rdf:id="f61">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18039131</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular biology and pathogenesis of viral myocarditis.</bp:TITLE>
@@ -2850,7 +2850,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Esfandiarei M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McManus BM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd5">
+    <bp:PublicationXref rdf:id="fd5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15818401</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DAP5 and IRES-mediated translation during programmed cell death.</bp:TITLE>
@@ -2859,12 +2859,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marash L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kimchi A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiomyopathy pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000022</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiomyopathy pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000022</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e9f">
+    <bp:PublicationXref rdf:id="e9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1016/j.yjmcc.2012.01.010</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Myocardial edema: A translational view</bp:TITLE>
@@ -2876,7 +2876,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inserte, J.</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barba, I.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b4b">
+    <bp:PublicationXref rdf:id="b4b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24840700</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mechanism of NLRP3 inflammasome activation.</bp:TITLE>
@@ -2886,7 +2886,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Haasken S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cassel SL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fae">
+    <bp:PublicationXref rdf:id="fae">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8591043</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The structure of coxsackievirus B3 at 3.5 A resolution.</bp:TITLE>
@@ -2901,7 +2901,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pevear DC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rossmann MG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d5e">
+    <bp:PublicationXref rdf:id="d5e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9108473</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DFF, a heterodimeric protein that functions downstream of caspase-3 to trigger DNA fragmentation during apoptosis.</bp:TITLE>
@@ -2912,7 +2912,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Slaughter C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f97">
+    <bp:PublicationXref rdf:id="f97">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18357777</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CVB infection and mechanisms of viral cardiomyopathy.</bp:TITLE>
@@ -2920,7 +2920,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2008</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Knowlton KU</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb4">
+    <bp:PublicationXref rdf:id="eb4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9036860</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isolation of a common receptor for Coxsackie B viruses and adenoviruses 2 and 5.</bp:TITLE>
@@ -2936,7 +2936,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crowell RL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finberg RW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd8">
+    <bp:PublicationXref rdf:id="cd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9616213</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dilated cardiomyopathy in transgenic mice expressing a dominant-negative CREB transcription factor in the heart.</bp:TITLE>
@@ -2948,12 +2948,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lin H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leiden JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">professional antigen presenting cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000145</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">professional antigen presenting cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000145</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="de6">
+    <bp:PublicationXref rdf:id="de6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11762996</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathogenesis of HIV-associated cardiomyopathy.</bp:TITLE>
@@ -2962,7 +2962,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barbaro G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lipshultz SE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e7e">
+    <bp:PublicationXref rdf:id="e7e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12379743</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cardiomyocytes undergo apoptosis in human immunodeficiency virus cardiomyopathy through mitochondrion- and death receptor-controlled pathways.</bp:TITLE>
@@ -2980,7 +2980,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MacLellan WR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fiala M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c23">
+    <bp:PublicationXref rdf:id="c23">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10196249</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cleavage of RasGAP and phosphorylation of mitogen-activated protein kinase in the course of coxsackievirus B3 replication.</bp:TITLE>
@@ -2994,7 +2994,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McManus BM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kandolf R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aa1">
+    <bp:PublicationXref rdf:id="aa1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9321539</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The genetics of dilated cardiomyopathy--emerging clues to the puzzle.</bp:TITLE>
@@ -3002,7 +3002,7 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1997</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leiden JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ae4">
+    <bp:PublicationXref rdf:id="ae4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15803138</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Translational control in stress and apoptosis.</bp:TITLE>
@@ -3011,12 +3011,12 @@ Lancet 1986;1:1120-1123.</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Holcik M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sonenberg N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CD8-positive, alpha-beta T cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000625</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CD8-positive, alpha-beta T cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000625</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bbd">
+    <bp:PublicationXref rdf:id="bbd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10756043</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apoptosis in coxsackievirus B3-caused diseases: interaction between the capsid protein VP2 and the proapoptotic protein siva.</bp:TITLE>
@@ -3031,4 +3031,3 @@ Lancet 1986;1:1120-1123.</Comment>
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

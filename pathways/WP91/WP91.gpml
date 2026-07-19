@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Fatty acid oxidation" Data-Source="WikiPathways" Version="WP91_r142293" Author="[J.Heckman, MaintBot, MartijnVanIersel, Egonw, Christine Chichester, Khanspers]" Last-Modified="20251227123531" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Fatty acid oxidation" Data-Source="WikiPathways" Version="WP91_r142293" Author="[J.Heckman, MaintBot, MartijnVanIersel, Egonw, Christine Chichester, Khanspers]" Last-Modified="20251227123531" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">In most organisms, the primary mode of fatty acid catabolism is oxidation. The oxidation cycle catalyzes the complete oxidation of a fatty acid molecule, removing two carbon atoms (in the form of acetyl-CoA) with each turn of the cycle. The subcellular location in which oxidation occurs varies by organism; in bacteria, oxidation occurs in the cytoplasm, whereas in mammalian cells it occurs in both the mitochondria and the peroxisome. In contrast, oxidation in S. cerevisiae, plants, and most other fungi occurs exclusively in the peroxisome.
 
 Description from [YeastPathways](https://pathway.yeastgenome.org/)</Comment>
@@ -16,7 +16,7 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="(3S)-3-hydroxyacyl-CoA" GraphId="ca4" Type="Metabolite">
     <Graphics CenterX="172.5609243697478" CenterY="416.8326330532209" Width="140.0" Height="20.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15455" />
+    <Xref Database="ChEBI" ID="CHEBI:15455" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="cc9" Type="Metabolite" GroupRef="c14c2">
     <Graphics CenterX="602.8942577030813" CenterY="270.9159663865547" Width="80.0" Height="19.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -40,7 +40,7 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="f82" Type="Metabolite">
     <Graphics CenterX="518.9775910364145" CenterY="303.58263305322146" Width="26.333333333333332" Height="19.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="trans-delta-2-enoyl-CoA" GraphId="ff6" Type="Metabolite">
     <Graphics CenterX="410.97759103641397" CenterY="421.2492997198881" Width="140.0" Height="19.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -327,19 +327,19 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/)</Comment>
   <Group GroupId="be28e" GraphId="e62c6" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd4">
+    <bp:PublicationXref rdf:id="fd4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=NIL&amp;object=YEAST-FAO-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fatty acid oxidation pathway</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da6">
+    <bp:PublicationXref rdf:id="da6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14523547</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fatty acid metabolism in Saccharomyces cerevisiae.</bp:TITLE>
@@ -350,11 +350,10 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ijlst L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wanders RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid degradation pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000642</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid degradation pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000642</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

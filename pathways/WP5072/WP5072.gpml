@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Modulators of TCR signaling and T cell activation" Data-Source="WikiPathways" Version="WP5072_r137799" Author="[Khanspers, Eweitz, Egonw]" Last-Modified="20250308062923" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Modulators of TCR signaling and T cell activation" Data-Source="WikiPathways" Version="WP5072_r137799" Author="[Khanspers, Eweitz, Egonw]" Last-Modified="20250308062923" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Modulators of TCR signaling and T cell activation from a genome-wide screen, with positive regulators on the left and negative regulators on the right (known and unknown). 
 Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/30449619/), and originally adapted from [NetPath](http://www.ncbi.nlm.nih.gov/pubmed/20067622).</Comment>
   <BiopaxRef>e59</BiopaxRef>
@@ -11,7 +11,7 @@ Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/304
   </DataNode>
   <DataNode TextLabel="DAG" GraphId="c903d" Type="Metabolite">
     <Graphics CenterX="471.0" CenterY="478.0" Width="60.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18035" />
+    <Xref Database="ChEBI" ID="CHEBI:18035" />
   </DataNode>
   <DataNode TextLabel="CD5" GraphId="fe94d" Type="GeneProduct" GroupRef="bbc96">
     <Graphics CenterX="840.5" CenterY="101.0" Width="63.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -712,7 +712,7 @@ Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/304
   <Label TextLabel="Cytokine receptor" GraphId="b46d9" GroupRef="dcd46">
     <Graphics CenterX="1105.5" CenterY="53.827460510328095" Width="107.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Negative regulators &#xA;of T cell stimulation" GraphId="b79d8">
+  <Label TextLabel="Negative regulators &#10;of T cell stimulation" GraphId="b79d8">
     <Graphics CenterX="952.166666666667" CenterY="50.49412717699475" Width="150.0" Height="40.0" ZOrder="34006" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
   <Label TextLabel="TCR signaling pathway" GraphId="b3625">
@@ -748,12 +748,12 @@ Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/304
   <Group GroupId="bfc3a" GraphId="ed814" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T cell receptor signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000821</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T cell receptor signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000821</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e59">
+    <bp:PublicationXref rdf:id="e59">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30449619</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Genome-wide CRISPR Screens in Primary Human T Cells Reveal Key Regulators of Immune Function.</bp:TITLE>
@@ -770,12 +770,12 @@ Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/304
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ashworth A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marson A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000084</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">T cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000084</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cdc">
+    <bp:PublicationXref rdf:id="cdc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20067622</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NetPath: a public resource of curated signal transduction pathways.</bp:TITLE>
@@ -822,11 +822,10 @@ Adapted from Figure 2F from [Shifrut et al.](https://pubmed.ncbi.nlm.nih.gov/304
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leonard WJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pandey A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

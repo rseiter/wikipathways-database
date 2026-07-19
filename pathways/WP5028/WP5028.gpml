@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Glycine metabolism, including IMDs" Data-Source="WikiPathways" Version="WP5028_r141016" Author="[DeSl, Egonw, Andra, MaintBot, Eweitz, Finterly, Fehrhart]" Last-Modified="20251102064945" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Glycine metabolism, including IMDs" Data-Source="WikiPathways" Version="WP5028_r141016" Author="[DeSl, Egonw, Andra, MaintBot, Eweitz, Finterly, Fehrhart]" Last-Modified="20251102064945" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The main disorder related to glycine (NonKetotic Hyperglycinemia, NKH) is a malfunctioning of the glycine cleavage enzyme, which consists out of four subunits (P-, H-, T- and L-protein). These subunits work together (however not as a complex) to convert glycine and H4-folate into methylene-tetrahydrofolate (CH2=folate), as depicted on the lefthand side of this pathway. This disorder is also known as glycine encephalopathy, with cerebral dysfunctioning as the common denominator. Besides "classical" NKH, there are several patients without mutations in the cleavage enzyme, however presenting variants within a protein related to the formation of lipoyl-H, as depicted on the righthand side of this pathway. The individual relationship between these proteins and the formation of iron-sulfur clusters (Fe-S) are not completely known, however there are indications that mutations within the NFU1, BOLA3 and GLXR5 gene can lead to a similar phenotype as NKH; most patients present with either less or more severe neurological symptoms compared to "classical" NKH. For clarity, the influence of pyridoxal-P has been added to this pathway, where a variant within the PNPO gene can lead to secondary effects on the activity of the P-protein from the cleavage system.
 
 
@@ -19,10 +19,10 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <DataNode TextLabel="H4-folate" GraphId="a659b" Type="Metabolite">
     <Comment>AKA Tetrahydrofolic acid (THFA), or tetrahydrofolate</Comment>
     <Graphics CenterX="120.51304667401696" CenterY="222.97464167585434" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="137944" />
+    <Xref Database="ChEBI" ID="CHEBI:137944" />
   </DataNode>
   <DataNode TextLabel="Pyridoxal-phosphate" GraphId="aac7f" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="204.33333333333337" CenterY="562.0000000000003" Width="150.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:597326" />
   </DataNode>
@@ -37,7 +37,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="b5815" Type="Metabolite">
     <Graphics CenterX="583.0" CenterY="306.00000000000006" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15846" />
+    <Xref Database="ChEBI" ID="CHEBI:15846" />
   </DataNode>
   <DataNode TextLabel="NFU1" GraphId="b6e37" Type="Protein">
     <BiopaxRef>abb</BiopaxRef>
@@ -59,14 +59,14 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
     <Graphics CenterX="1127.0" CenterY="32.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:49601" />
   </DataNode>
-  <DataNode TextLabel="4Fe-4S&#xA;cluster" GraphId="c5b99" Type="Metabolite" GroupRef="f5444">
+  <DataNode TextLabel="4Fe-4S&#10;cluster" GraphId="c5b99" Type="Metabolite" GroupRef="f5444">
     <Comment>Cofactor for mitochondrial lipoyl synthase through LIAS [https://www.uniprot.org/uniprot/O43766]</Comment>
     <Graphics CenterX="866.0000000000003" CenterY="151.75" Width="92.0" Height="38.5" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:33722" />
   </DataNode>
   <DataNode TextLabel="serine" GraphId="c6a99" Type="Metabolite">
     <Graphics CenterX="402.3333333333333" CenterY="108.33333333333333" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17115" />
+    <Xref Database="ChEBI" ID="CHEBI:17115" />
   </DataNode>
   <DataNode TextLabel="GLRX5" GraphId="cac74" Type="Protein" GroupRef="c4d21">
     <Graphics CenterX="1091.3333333333333" CenterY="122.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -74,17 +74,17 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="glycine" GraphId="cc795" Type="Metabolite">
     <Graphics CenterX="158.02572583608963" CenterY="365.84601249540606" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15428" />
+    <Xref Database="ChEBI" ID="CHEBI:15428" />
   </DataNode>
   <DataNode TextLabel="GMP-lipoate" GraphId="d01ce" Type="Metabolite">
     <Graphics CenterX="804.0" CenterY="350.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:86459" />
   </DataNode>
-  <DataNode TextLabel="P-protein:&#xA;GLDC" GraphId="d0c5d" Type="Protein" GroupRef="f9f14">
+  <DataNode TextLabel="P-protein:&#10;GLDC" GraphId="d0c5d" Type="Protein" GroupRef="f9f14">
     <Graphics CenterX="295.9999999999999" CenterY="419.74999999999966" Width="90.0" Height="40.5" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P23378" />
   </DataNode>
-  <DataNode TextLabel="pyridoxamine &#xA;5'-phosphate" GraphId="d3e94" Type="Metabolite">
+  <DataNode TextLabel="pyridoxamine &#10;5'-phosphate" GraphId="d3e94" Type="Metabolite">
     <Graphics CenterX="88.16666666666666" CenterY="662.2500000000001" Width="103.0" Height="33.5" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:58451" />
   </DataNode>
@@ -94,11 +94,11 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="e946b" Type="Metabolite">
     <Graphics CenterX="97.64130834252114" CenterY="298.74384417493553" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="NH₃" GraphId="e9a37" Type="Metabolite">
     <Graphics CenterX="342.6666666666667" CenterY="204.33333333333346" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16134" />
+    <Xref Database="ChEBI" ID="CHEBI:16134" />
   </DataNode>
   <DataNode TextLabel="BOLA3" GraphId="eb61e" Type="Protein">
     <BiopaxRef>abb</BiopaxRef>
@@ -117,7 +117,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="Lipoate" GraphId="f8163" Type="Metabolite">
     <Graphics CenterX="805.3333333333331" CenterY="422.6666666666667" Width="80.5" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="30314" />
+    <Xref Database="ChEBI" ID="CHEBI:30314" />
   </DataNode>
   <DataNode TextLabel="PNPO" GraphId="f861c" Type="Protein">
     <Graphics CenterX="203.0" CenterY="615.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -127,18 +127,18 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
     <Graphics CenterX="901.0" CenterY="307.33333333333326" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="H-protein:&#xA;GCSH" GraphId="dc8c0" Type="Protein" GroupRef="f9f14">
+  <DataNode TextLabel="H-protein:&#10;GCSH" GraphId="dc8c0" Type="Protein" GroupRef="f9f14">
     <Comment>"The H-protein is responsible for interacting with the three other proteins and acts as a shuttle for some of the intermediate products in glycine decarboxylation." [https://en.wikipedia.org/wiki/Glycine_cleavage_system]</Comment>
     <Comment>After removing CO₂ from glycine, the remaining amino-methyl group ir transferred to lipoate on the H-protein</Comment>
     <Graphics CenterX="377.33333333333314" CenterY="365.0833333333335" Width="90.0" Height="40.5" ZOrder="32769" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P23434" />
   </DataNode>
-  <DataNode TextLabel="T-protein:&#xA;AMT" GraphId="c1197" Type="Protein" GroupRef="f9f14">
+  <DataNode TextLabel="T-protein:&#10;AMT" GraphId="c1197" Type="Protein" GroupRef="f9f14">
     <Comment>aka GCST</Comment>
     <Graphics CenterX="320.0" CenterY="313.75" Width="90.0" Height="40.5" ZOrder="32770" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P48728" />
   </DataNode>
-  <DataNode TextLabel="L-protein:&#xA;DLD" GraphId="b07ec" Type="Protein" GroupRef="f9f14">
+  <DataNode TextLabel="L-protein:&#10;DLD" GraphId="b07ec" Type="Protein" GroupRef="f9f14">
     <Comment>aka GCSL</Comment>
     <Comment>reduced lipoate is re-oxidized by the L-protein</Comment>
     <Graphics CenterX="474.0" CenterY="355.75" Width="90.0" Height="40.5" ZOrder="32771" FontSize="12" Valign="Middle" />
@@ -151,17 +151,17 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="Glycine" GraphId="e9e7c" Type="Metabolite">
     <Graphics CenterX="518.6666666666663" CenterY="204.00000000000003" Width="90.0" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15428" />
+    <Xref Database="ChEBI" ID="CHEBI:15428" />
   </DataNode>
   <DataNode TextLabel="NADH" GraphId="ebfef" Type="Metabolite" GroupRef="d7d5d">
     <Graphics CenterX="566.9999999999995" CenterY="390.0000000000001" Width="90.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16908" />
+    <Xref Database="ChEBI" ID="CHEBI:16908" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c32e1" Type="Metabolite" GroupRef="d7d5d">
     <Graphics CenterX="573.3333333333331" CenterY="422.0000000000001" Width="90.0" Height="25.0" ZOrder="32775" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
-  <DataNode TextLabel="pyridoxine &#xA;5'-phosphate" GraphId="e63ae" Type="Metabolite">
+  <DataNode TextLabel="pyridoxine &#10;5'-phosphate" GraphId="e63ae" Type="Metabolite">
     <Graphics CenterX="362.833333333333" CenterY="655.5833333333333" Width="103.0" Height="33.5" ZOrder="32779" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:58589" />
   </DataNode>
@@ -541,7 +541,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <Label TextLabel="Classic NKH" GraphId="b6588">
     <Graphics CenterX="376.5" CenterY="464.75" Width="579.0" Height="30.5" ZOrder="28672" FillColor="6699ff" FontSize="12" Valign="Bottom" ShapeType="Rectangle" Color="404040" />
   </Label>
-  <Label TextLabel="~ 72% of patients had a mutation in GLDC, &#xA;24% in AMT, and 4 % is called :variant NKH.&#xA;(1 patient presented a mutation in GCSH)." GraphId="bcbb7">
+  <Label TextLabel="~ 72% of patients had a mutation in GLDC, &#10;24% in AMT, and 4 % is called :variant NKH.&#10;(1 patient presented a mutation in GCSH)." GraphId="bcbb7">
     <Comment>[https://omim.org/entry/605899]</Comment>
     <Graphics CenterX="194.0" CenterY="125.75" Width="318.0" Height="66.5" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
@@ -553,7 +553,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
     <Comment>aka PYRIDOXAMINE 5-PRIME-PHOSPHATE OXIDASE DEFICIENCY; </Comment>
     <Graphics CenterX="215.00000000000009" CenterY="696.9999999999989" Width="90.0" Height="25.0" ZOrder="32782" FillColor="ffcccc" FontSize="12" Valign="Middle" ShapeType="Oval" Color="0000ff" />
   </Label>
-  <Label TextLabel="PNPOD affects the availability of pyridoxal-P, &#xA;therefore having a secondary effect on the activity&#xA; of the P-protein from the glycine cleavage system." GraphId="f5146">
+  <Label TextLabel="PNPOD affects the availability of pyridoxal-P, &#10;therefore having a secondary effect on the activity&#10; of the P-protein from the glycine cleavage system." GraphId="f5146">
     <Comment>[Nenad Blau, Carlo Dionisi Vici, K Michael Gibson, Marinus Duran; ''Physician's Guide to the Diagnosis, Treatment, and Follow-Up of Inherited Metabolic Diseases''; Springer (ISBN-13: 978-3642403361), 2014]</Comment>
     <Graphics CenterX="191.0" CenterY="523.75" Width="318.0" Height="66.5" ZOrder="32785" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
@@ -581,16 +581,16 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <Label TextLabel="Conversion" GraphId="eba0b">
     <Graphics CenterX="831.6794690161684" CenterY="524.8530534606747" Width="90.0" Height="25.0" ZOrder="32860" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Connection &#xA;to disease&#xA;" GraphId="abcae">
+  <Label TextLabel="Connection &#10;to disease&#10;" GraphId="abcae">
     <Graphics CenterX="831.6794690161684" CenterY="624.4990701940128" Width="90.0" Height="25.0" ZOrder="32861" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend" GraphId="ff9d5">
     <Graphics CenterX="705.6353895001845" CenterY="501.9061574887417" Width="90.0" Height="25.0" ZOrder="32862" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Unkown biological&#xA;interaction&#xA;" GraphId="cc219">
+  <Label TextLabel="Unkown biological&#10;interaction&#10;" GraphId="cc219">
     <Graphics CenterX="751.7888085821593" CenterY="671.5361277262369" Width="123.9479875346874" Height="29.621300176357863" ZOrder="32864" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Shape TextLabel="   &#xA;   mitochondria" GraphId="d7de8">
+  <Shape TextLabel="   &#10;   mitochondria" GraphId="d7de8">
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Cell" />
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="984.75" CenterY="225.75" Width="694.5" Height="440.5" ZOrder="16384" FontWeight="Bold" FontSize="14" Align="Left" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
@@ -613,7 +613,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <Group GroupId="ec4f5" GraphId="f50e6" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad6">
+    <bp:PublicationXref rdf:id="ad6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1671321</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The glycine cleavage system: structure of a cDNA encoding human H-protein, and partial characterization of its gene in patients with hyperglycinemias.</bp:TITLE>
@@ -622,7 +622,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Koyata H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hiraga K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfe">
+    <bp:PublicationXref rdf:id="cfe">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12824491</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure and properties of recombinant human pyridoxine 5'-phosphate oxidase.</bp:TITLE>
@@ -634,7 +634,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schirch V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Safo MK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b84">
+    <bp:PublicationXref rdf:id="b84">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26963735</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Altering the Mitochondrial Fatty Acid Synthesis (mtFASII) Pathway Modulates Cellular Metabolic States and Bioactive Lipid Profiles as Revealed by Metabolomic Profiling.</bp:TITLE>
@@ -647,22 +647,22 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bell LN</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Murdock DG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001264</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001264</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine encephalopathy</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9268</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine encephalopathy</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9268</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pyridoxamine 5'-phosphate oxidase deficiency</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111329</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pyridoxamine 5'-phosphate oxidase deficiency</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111329</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f95">
+    <bp:PublicationXref rdf:id="f95">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21944046</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mutations in iron-sulfur cluster scaffold genes NFU1 and BOLA3 cause a fatal deficiency of multiple respiratory chain and 2-oxoacid dehydrogenase enzymes.</bp:TITLE>
@@ -678,7 +678,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shoubridge EA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robinson BH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ff9">
+    <bp:PublicationXref rdf:id="ff9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16450403</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comprehensive mutation analysis of GLDC, AMT, and GCSH in nonketotic hyperglycinemia.</bp:TITLE>
@@ -700,7 +700,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aoki Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matsubara Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb8">
+    <bp:PublicationXref rdf:id="cb8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22152680</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lipoic acid synthetase deficiency causes neonatal-onset epilepsy, defective mitochondrial energy metabolism, and glycine elevation.</bp:TITLE>
@@ -716,7 +716,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Koch J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sperl W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e7d">
+    <bp:PublicationXref rdf:id="e7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11286922</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The glycine decarboxylase system: a fascinating complex.</bp:TITLE>
@@ -727,7 +727,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuburger M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rébeillé F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a78">
+    <bp:PublicationXref rdf:id="a78">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6790577</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Defective glycine cleavage system in nonketotic hyperglycinemia. Occurrence of a less active glycine decarboxylase and an abnormal aminomethyl carrier protein.</bp:TITLE>
@@ -739,7 +739,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kikuchi G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nyhan WL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ed9">
+    <bp:PublicationXref rdf:id="ed9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24334290</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Variant non ketotic hyperglycinemia is caused by mutations in LIAS, BOLA3 and the novel gene GLRX5.</bp:TITLE>
@@ -775,7 +775,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wempe MF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Van Hove JL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c57">
+    <bp:PublicationXref rdf:id="c57">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22077971</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A fatal mitochondrial disease is associated with defective NFU1 function in the maturation of a subset of mitochondrial Fe-S proteins.</bp:TITLE>
@@ -803,7 +803,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ribes A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lill R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd8">
+    <bp:PublicationXref rdf:id="fd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9783642403361</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physician's Guide to the Diagnosis, Treatment, and Follow-Up of Inherited Metabolic Diseases</bp:TITLE>
@@ -814,7 +814,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">K Michael Gibson</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marinus Duran</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="abb">
+    <bp:PublicationXref rdf:id="abb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27532772</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitochondrial Bol1 and Bol3 function as assembly factors for specific iron-sulfur proteins.</bp:TITLE>
@@ -833,4 +833,3 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

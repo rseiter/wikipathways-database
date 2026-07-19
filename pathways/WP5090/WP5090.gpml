@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Complement system in neuronal development and plasticity" Data-Source="WikiPathways" Version="WP5090_r140406" Author="[LKoole, Egonw, Eweitz]" Last-Modified="20250818053318" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Complement system in neuronal development and plasticity" Data-Source="WikiPathways" Version="WP5090_r140406" Author="[LKoole, Egonw, Eweitz]" Last-Modified="20250818053318" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The complement system can be activated through the classical, alternative or leptin pathway. Antigen-antibody complexes are recognised by C1q, which causes the sequential cleavages of C1r and C1s (classical pathway). Collectins and ficolins bind to MBL-associated serine proteases (lectin pathway). Activation of the alternative pathway involves spontaneous hydrolysis of C3 and subsequent cleavages by factors B, D and I. All cascades converge into a common pathway producing opsonins (C3b) that target cells for phagocytosis. Upon increasing activation, subcomponents C5b-C9 form the membrane attack complex (MAC), which induces cellular lysis. Smaller anaphylatoxins (C3a, C4a and C5a) mediate chemotaxis of immune cells and vasoactivation. Furthermore, complement regulator proteins such as SERPING1, Factor H, CSMD1 and CD59 negatively regulate the cascade. 
 
 Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphylatoxins and lectin components enhance migration (green). C5a-C5aR1 signaling contributes to NPC polarity and proliferation (blue). Apoptotic signaling, TGFβ, C1q, C3b and CR3 mediate selective synaptic pruning of weak synapses. </Comment>
   <Graphics BoardWidth="4314.664727325827" BoardHeight="1998.9999999999977" />
-  <DataNode TextLabel="Antigen processing &#xA;and presentation" GraphId="c2d86" Type="Pathway" GroupRef="bd214">
+  <DataNode TextLabel="Antigen processing &#10;and presentation" GraphId="c2d86" Type="Pathway" GroupRef="bd214">
     <Graphics CenterX="659.0999999999991" CenterY="457.0333333333345" Width="137.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="Wikidata" ID="Q14876119" />
   </DataNode>
@@ -456,7 +456,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   </DataNode>
   <DataNode TextLabel="ADP" GraphId="fc673" Type="Metabolite" GroupRef="a9290">
     <Graphics CenterX="4062.0" CenterY="1232.0" Width="90.0" Height="25.0" ZOrder="32992" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456216" />
+    <Xref Database="ChEBI" ID="CHEBI:456216" />
   </DataNode>
   <DataNode TextLabel="ATP8B3" GraphId="b7603" Type="GeneProduct" GroupRef="ddc55">
     <Graphics CenterX="3780.666666666666" CenterY="1224.0" Width="90.0" Height="25.0" ZOrder="32994" FontSize="12" Valign="Middle" />
@@ -2192,11 +2192,11 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   <Label TextLabel="mim-conversion" GraphId="fae8b">
     <Graphics CenterX="747.0" CenterY="1641.0" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="External granular &#xA;Layer" GraphId="cc732">
+  <Label TextLabel="External granular &#10;Layer" GraphId="cc732">
     <BiopaxRef>c97</BiopaxRef>
     <Graphics CenterX="284.83333333333314" CenterY="1149.3333333333303" Width="105.00000000000034" Height="25.0" ZOrder="28674" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Internal granule&#xA;Layer" GraphId="beda2">
+  <Label TextLabel="Internal granule&#10;Layer" GraphId="beda2">
     <BiopaxRef>c97</BiopaxRef>
     <Graphics CenterX="275.4999999999991" CenterY="1278.666666666664" Width="110.33333333333314" Height="25.0" ZOrder="28676" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
@@ -2206,19 +2206,19 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   <Label TextLabel="Astrocytes" GraphId="eae8a">
     <Graphics CenterX="2752.3333333333308" CenterY="388.99999999999966" Width="90.0" Height="25.0" ZOrder="28680" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Hippocampal &#xA;neurogenesis&#xA;and migration" GraphId="e2218">
+  <Label TextLabel="Hippocampal &#10;neurogenesis&#10;and migration" GraphId="e2218">
     <Graphics CenterX="285.1" CenterY="664.8333333333335" Width="197.0" Height="68.33333333333303" ZOrder="28682" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
   <Label TextLabel="Apoptosis" GraphId="bb92b">
     <Graphics CenterX="3445.333333333332" CenterY="966.6666666666665" Width="90.0" Height="25.0" ZOrder="28684" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Symmetric &#xA;division" GraphId="d82c7">
+  <Label TextLabel="Symmetric &#10;division" GraphId="d82c7">
     <Graphics CenterX="1876.3666666666645" CenterY="1627.9333333333325" Width="139.66666666666742" Height="25.0" ZOrder="28686" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Synaptic pruning" GraphId="cdbf3">
     <Graphics CenterX="2784.5" CenterY="307.75" Width="291.0" Height="36.5" ZOrder="28694" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
-  <Label TextLabel="Microbe&#xA;Pathogen" GraphId="d756e">
+  <Label TextLabel="Microbe&#10;Pathogen" GraphId="d756e">
     <Graphics CenterX="2045.5000000000007" CenterY="307.9166666666667" Width="133.0" Height="61.5" ZOrder="28696" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Tickover" GraphId="aabb1">
@@ -2239,10 +2239,10 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   <Label TextLabel="Microglia" GraphId="c8453">
     <Graphics CenterX="2981.3333333333317" CenterY="1724.3333333333308" Width="90.0" Height="25.0" ZOrder="33182" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Apical&#xA;" GraphId="a4982">
+  <Label TextLabel="Apical&#10;" GraphId="a4982">
     <Graphics CenterX="1035.5333333333324" CenterY="1495.3025758333372" Width="90.0" Height="25.0" ZOrder="33198" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Basolateral&#xA;" GraphId="b0e2d">
+  <Label TextLabel="Basolateral&#10;" GraphId="b0e2d">
     <Graphics CenterX="1498.6666666666677" CenterY="1915.8859091666604" Width="90.0" Height="28.500000000000007" ZOrder="33200" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Embryonic NPC proliferation" GraphId="dec76">
@@ -2254,10 +2254,10 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   <Label TextLabel="NPC" GraphId="d3088">
     <Graphics CenterX="1973.4333333333348" CenterY="1762.000000000001" Width="73.53333333332613" Height="25.33333333333306" ZOrder="33214" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Basolateral&#xA;" GraphId="bac02">
+  <Label TextLabel="Basolateral&#10;" GraphId="bac02">
     <Graphics CenterX="1772.5333333333256" CenterY="1659.5525758333304" Width="90.0" Height="28.500000000000007" ZOrder="33265" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Apical&#xA;" GraphId="f751a">
+  <Label TextLabel="Apical&#10;" GraphId="f751a">
     <Graphics CenterX="1769.266666666663" CenterY="1584.9692425000003" Width="55.866666666659484" Height="25.0" ZOrder="33267" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="NPC" GraphId="a5d87">
@@ -2520,7 +2520,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
   <Group GroupId="b22ea" GraphId="f6d10" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a4b">
+    <bp:PublicationXref rdf:id="a4b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">6321612</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuronal caspase-3 signaling: not only cell death</bp:TITLE>
@@ -2530,14 +2530,14 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">V Cavallucci</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">F Cecconi</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f73">
+    <bp:PublicationXref rdf:id="f73">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24077738</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P4-ATPases: lipid flippases in cell membranes</bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd1">
+    <bp:PublicationXref rdf:id="fd1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28258193</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural Implications for the Formation and Function of the Complement Effector Protein iC3b</bp:TITLE>
@@ -2550,17 +2550,17 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ricklin D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lambris JD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">astrocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000127</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">astrocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000127</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to the brain and nervous system</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000059</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to the brain and nervous system</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000059</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b00">
+    <bp:PublicationXref rdf:id="b00">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22715882</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The complement system: an unexpected role in synaptic pruning during development and disease</bp:TITLE>
@@ -2570,12 +2570,12 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barres BA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stevens B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">complement system pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000502</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">complement system pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000502</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e39">
+    <bp:PublicationXref rdf:id="e39">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30886620</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Therapeutic Inhibition of the Complement System in Diseases of the Central Nervous System</bp:TITLE>
@@ -2585,7 +2585,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Torvell M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morgan BP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd8">
+    <bp:PublicationXref rdf:id="cd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31439935</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The complement system in schizophrenia: where are we now and what's next?</bp:TITLE>
@@ -2596,17 +2596,17 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zai CC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kennedy JL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodevelopmental disorder pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002358</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodevelopmental disorder pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002358</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e4f">
+    <bp:PublicationXref rdf:id="e4f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16525119</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The PAR-aPKC system: lessons in polarity</bp:TITLE>
@@ -2615,12 +2615,12 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suzuki A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ohno S.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neural progenitor cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0011020</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neural progenitor cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0011020</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac3">
+    <bp:PublicationXref rdf:id="ac3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18560619</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The complement system in schizophrenia</bp:TITLE>
@@ -2630,7 +2630,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weinberger DR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sim RB</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f64">
+    <bp:PublicationXref rdf:id="f64">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7753047</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Binding sites of the Epstein-Barr virus and C3d receptor (CR2, CD21) for its three intracellular ligands, the p53 anti-oncoprotein, the p68 calcium binding protein and the nuclear p120 ribonucleoprotein</bp:TITLE>
@@ -2641,7 +2641,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gauffre A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Frade R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dbf">
+    <bp:PublicationXref rdf:id="dbf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22403545</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Primary phagocytosis of neurons by inflamed microglia: potential roles in neurodegeneration </bp:TITLE>
@@ -2651,7 +2651,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">U Neniskyte</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GC Brown</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="faf">
+    <bp:PublicationXref rdf:id="faf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31175934</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Microglial clearance of focal apoptotic synapses</bp:TITLE>
@@ -2660,12 +2660,12 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nonaka S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nakanish H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">microglial cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000129</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">microglial cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000129</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d05">
+    <bp:PublicationXref rdf:id="d05">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17051160</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure of C3b reveals conformational changes that underlie complement activity</bp:TITLE>
@@ -2677,7 +2677,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lambris JD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gros P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c97">
+    <bp:PublicationXref rdf:id="c97">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29606485</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complement: The Emerging Architect of the Developing Brain</bp:TITLE>
@@ -2687,7 +2687,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hawksworth OA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Woodruff TM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd4">
+    <bp:PublicationXref rdf:id="cd4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28345259</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The role of complement inhibitors beyond controlling inflammation</bp:TITLE>
@@ -2695,7 +2695,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2017</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blom AM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec7">
+    <bp:PublicationXref rdf:id="ec7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33670154</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schizophrenia: Complement Cleaning or Killing</bp:TITLE>
@@ -2704,7 +2704,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hogenaar JTT</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">van Bokhoven H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e8a">
+    <bp:PublicationXref rdf:id="e8a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33599083</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complement cascade functions during brain development and neurodegeneration</bp:TITLE>
@@ -2714,7 +2714,7 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Itokazu T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamashita T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ee9">
+    <bp:PublicationXref rdf:id="ee9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32116493</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Complement System in Brain Architecture and Neurodevelopmental Disorders</bp:TITLE>
@@ -2729,4 +2729,3 @@ Additionally, C3d/CR2 signaling inhibits adult NPC proliferation (green). Anaphy
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

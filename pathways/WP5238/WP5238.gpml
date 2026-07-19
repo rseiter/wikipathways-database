@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Cholestasis" Data-Source="WikiPathways" Version="WP5238_r141088" Author="[VPencheva, Susan, Fehrhart, Egonw, Eweitz]" Last-Modified="20251102214759" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Cholestasis" Data-Source="WikiPathways" Version="WP5238_r141088" Author="[VPencheva, Susan, Fehrhart, Egonw, Eweitz]" Last-Modified="20251102214759" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Genetic causes of cholestasis. The pathway describes the enzymes involved in the bile acid (Ba) uptake and metabolism.</Comment>
   <Graphics BoardWidth="1243.2641453685915" BoardHeight="637.9503176413099" />
   <DataNode TextLabel="Cations" GraphId="c7820" Type="Metabolite">
@@ -38,7 +38,7 @@
     <Graphics CenterX="537.4921679197996" CenterY="267.35986596479074" Width="51.04594921402826" Height="19.385484885126274" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q9H221" />
   </DataNode>
-  <DataNode TextLabel="Regulation of BA synthesis &#xA;and transport" GraphId="fe4e9" Type="Pathway">
+  <DataNode TextLabel="Regulation of BA synthesis &#10;and transport" GraphId="fe4e9" Type="Pathway">
     <Graphics CenterX="229.42857142857142" CenterY="408.03571428571445" Width="110.0" Height="32.49999999999977" ZOrder="32768" FontWeight="Bold" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP5176" />
   </DataNode>
@@ -75,7 +75,7 @@
   </DataNode>
   <DataNode TextLabel="Acetyl CoA" GraphId="aa0fa" Type="Metabolite">
     <Graphics CenterX="320.63165145160013" CenterY="114.95684266798249" Width="55.767702936096846" Height="18.92256764536552" ZOrder="32784" FontSize="9" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15351" />
+    <Xref Database="ChEBI" ID="CHEBI:15351" />
   </DataNode>
   <DataNode TextLabel="mEH" GraphId="fd859" Type="Protein">
     <Comment>microsomal epoxide hydrolase</Comment>
@@ -110,7 +110,7 @@
   </DataNode>
   <DataNode TextLabel="Bile acid" GraphId="bd54c" Type="Metabolite">
     <Graphics CenterX="289.5119047619049" CenterY="178.7394179894175" Width="57.598765432099185" Height="26.734567901234755" ZOrder="32800" FontSize="9" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="3098" />
+    <Xref Database="ChEBI" ID="CHEBI:3098" />
   </DataNode>
   <DataNode TextLabel="ABCB4" GraphId="aae9f" Type="Protein">
     <Comment>Multidrug resistance protein 3</Comment>
@@ -164,7 +164,7 @@
   </DataNode>
   <DataNode TextLabel="Bile acid" GraphId="e5822" Type="Metabolite">
     <Graphics CenterX="860.511904761903" CenterY="133.97769191061803" Width="57.598765432099185" Height="26.734567901234755" ZOrder="32838" FontSize="9" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="3098" />
+    <Xref Database="ChEBI" ID="CHEBI:3098" />
   </DataNode>
   <DataNode TextLabel="RXRA" GraphId="c2c56" Type="Protein" GroupRef="f8e8f">
     <Comment>Retinoid X receptor</Comment>
@@ -782,13 +782,13 @@
   <Label TextLabel="(Alternative BA export)" GraphId="a4326">
     <Graphics CenterX="1155.2574235485301" CenterY="89.53002659181587" Width="116.01344364012238" Height="29.387280248190564" ZOrder="32888" FillColor="ffffff" FontWeight="Bold" FontSize="8" Valign="Middle" Color="ff3300" />
   </Label>
-  <Label TextLabel="Stimulation&#xA;" GraphId="f8c6e">
+  <Label TextLabel="Stimulation&#10;" GraphId="f8c6e">
     <Graphics CenterX="940.4285714285714" CenterY="501.7142857142858" Width="160.0" Height="25.5" ZOrder="32918" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Translocation" GraphId="e7fca">
     <Graphics CenterX="946.6178530705314" CenterY="482.38247271542593" Width="160.0" Height="25.5" ZOrder="32919" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Transcription - Translation&#xA;" GraphId="b499a">
+  <Label TextLabel="Transcription - Translation&#10;" GraphId="b499a">
     <Graphics CenterX="982.4285714285714" CenterY="525.9642857142858" Width="160.0" Height="25.5" ZOrder="32920" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Catalysis" GraphId="d8663">
@@ -844,12 +844,12 @@
   <Group GroupId="f6eb2" GraphId="db0da" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bfc">
+    <bp:PublicationXref rdf:id="bfc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12554753</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bile acids induce the expression of the human peroxisome proliferator-activated receptor alpha gene via activation of the farnesoid X receptor.</bp:TITLE>
@@ -862,7 +862,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fruchart JC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Staels B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="df5">
+    <bp:PublicationXref rdf:id="df5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21296199</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Farnesoid X receptor suppresses constitutive androstane receptor activity at the multidrug resistance protein-4promoter.</bp:TITLE>
@@ -876,7 +876,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distrutti E</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fiorucci S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e1f">
+    <bp:PublicationXref rdf:id="e1f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24122873</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peroxisome proliferator-activated receptor α activates human multidrug resistance transporter 3/ATP-binding cassette protein subfamily B4 transcription and increases rat biliary phosphatidylcholine secretion.</bp:TITLE>
@@ -887,7 +887,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Soroka CJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Boyer JL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aca">
+    <bp:PublicationXref rdf:id="aca">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29895698</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thyroid hormone receptor β1 stimulates&lt;i&gt;ABCB4&lt;/i&gt;to increase biliary phosphatidylcholine excretion in mice.</bp:TITLE>
@@ -900,7 +900,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Falguières T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trauner M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab9">
+    <bp:PublicationXref rdf:id="ab9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18927204</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The role of FXR in disorders of bile acid homeostasis.</bp:TITLE>
@@ -909,7 +909,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eloranta JJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kullak-Ublick GA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cba">
+    <bp:PublicationXref rdf:id="cba">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19141679</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Acyl-coenzyme A:cholesterol acyltransferases.</bp:TITLE>
@@ -920,7 +920,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chang CC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Urano Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f12">
+    <bp:PublicationXref rdf:id="f12">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29548878</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Natural products as modulators of the nuclear receptors and metabolic sensors LXR, FXR and RXR.</bp:TITLE>
@@ -931,7 +931,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Latkolik S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dirsch VM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab0">
+    <bp:PublicationXref rdf:id="ab0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15535874</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The 3-hydroxy-3-methylglutaryl coenzyme-A (HMG-CoA) reductases.</bp:TITLE>
@@ -940,7 +940,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Friesen JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rodwell VW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf6">
+    <bp:PublicationXref rdf:id="cf6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11706036</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of multidrug resistance-associated protein 2 (ABCC2) by the nuclear receptors pregnane X receptor, farnesoid X-activated receptor, and constitutive androstane receptor.</bp:TITLE>
@@ -957,12 +957,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Willson TM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Edwards PA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholestasis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:13580</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholestasis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:13580</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd9">
+    <bp:PublicationXref rdf:id="cd9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23897684</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bile acid metabolism and signaling.</bp:TITLE>
@@ -970,7 +970,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chiang JY</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b0c">
+    <bp:PublicationXref rdf:id="b0c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16467456</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Induction of hepatic transporters multidrug resistance-associated proteins (Mrp) 3 and 4 by clofibrate is regulated by peroxisome proliferator-activated receptor alpha.</bp:TITLE>
@@ -983,7 +983,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Klaassen CD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Manautou JE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fb2">
+    <bp:PublicationXref rdf:id="fb2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16753029</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cholesterol sensing, trafficking, and esterification.</bp:TITLE>
@@ -994,7 +994,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ohgami N</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamauchi Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a52">
+    <bp:PublicationXref rdf:id="a52">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17720959</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Differential regulation of bile acid homeostasis by the farnesoid X receptor in liverand intestine.</bp:TITLE>
@@ -1009,7 +1009,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kliewer SA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gonzalez FJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a30">
+    <bp:PublicationXref rdf:id="a30">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19381753</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FIC1-mediated stimulation of FXR activity is decreased with PFIC1 mutations in HepG2 cells.</bp:TITLE>
@@ -1020,7 +1020,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kukuu I</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suzuki H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c7a">
+    <bp:PublicationXref rdf:id="c7a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26579439</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bile acid nuclear receptor FXR and digestive system diseases.</bp:TITLE>
@@ -1031,7 +1031,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang Z</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huang W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cbd">
+    <bp:PublicationXref rdf:id="cbd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22242859</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Development of FXR, PXR and CAR agonists and antagonists for treatment of liver disorders.</bp:TITLE>
@@ -1041,7 +1041,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zampella A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Distrutti E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c07">
+    <bp:PublicationXref rdf:id="c07">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14527955</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Farnesoid X receptor activates transcription of the phospholipid pump MDR3.</bp:TITLE>
@@ -1060,7 +1060,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wright SD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cui J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c4e">
+    <bp:PublicationXref rdf:id="c4e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15611112</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression of ABCG5 and ABCG8 is required for regulation of biliary cholesterol secretion.</bp:TITLE>
@@ -1076,7 +1076,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hobbs HH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cohen JC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d05">
+    <bp:PublicationXref rdf:id="d05">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12971955</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of nuclear bile acid receptor, FXR, in adaptive ABC transporter regulation by cholic and ursodeoxycholic acid in mouse liver, kidney and intestine.</bp:TITLE>
@@ -1094,7 +1094,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Denk H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trauner M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aeb">
+    <bp:PublicationXref rdf:id="aeb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30896855</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activation of FXR by obeticholic acid induces hepatic gene expression of SR-BI through a novel mechanism of transcriptional synergy with the nuclear receptor LXR.</bp:TITLE>
@@ -1106,7 +1106,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Young M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ee6">
+    <bp:PublicationXref rdf:id="ee6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12519787</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Retinoid X receptor (RXR) agonist-induced antagonism of farnesoid X receptor (FXR) activity due to absence of coactivator recruitment and decreased DNA binding.</bp:TITLE>
@@ -1117,12 +1117,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Young PR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mukherjee R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholestasis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002480</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholestasis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002480</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e62">
+    <bp:PublicationXref rdf:id="e62">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27193034</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PPAR-α, a lipid-sensing transcription factor, regulates blood-brain barrier efflux transporter expression.</bp:TITLE>
@@ -1138,4 +1138,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

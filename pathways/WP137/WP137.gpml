@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Fatty acid biosynthesis, initial steps" Data-Source="WikiPathways" Version="WP137_r140361" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Eweitz, Khanspers]" Last-Modified="20250815085524" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Fatty acid biosynthesis, initial steps" Data-Source="WikiPathways" Version="WP137_r140361" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Eweitz, Khanspers]" Last-Modified="20250815085524" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Fatty acids are essential to all organisms except for archaea; they are major constituents of cellular membranes, and are used for energy storage and for posttranslational protein modifications. Most organisms are capable of synthesizing long chain (C12:0-C16:0) saturated fatty acids de novo. Although the initiation and termination reactions may vary, the cyclic series of chain-lengthening reactions are essentially the same across all organisms. The fatty acid chain, which starts as a 2-carbon chain from acetyl-CoA, is extended two carbons at a time by the addition of an acetyl group from malonyl-CoA. When the final length of the fatty acid is achieved, fatty acid synthesis is terminated. Each cycle of chain elongation involves 5 reactions with the following enzymatic activities: malonyl transferase, ketoacyl synthase, ketoacyl reductase, 3-hydroxyacyl dehydratase, and enoyl-acyl reductase (EC: 1.3.1.10). In yeast, fatty acid biosynthesis is terminated with the release of fatty acyl-CoAs from fatty acid synthase (FAS), the enzyme complex that carries out de novo fatty acid biosynthesis. Palmitoyl- (C16) and stearoyl-CoA (C18) are the main products in yeast, while myristoyl-CoA (C14) is only produced in small amounts. To synthesize palmitoyl-CoA (C16) one acetyl-CoA and 7 malonyl-CoA molecules are required. The elongation substrate, malonyl-CoA is synthesized from the carboxylation of acetyl-CoA by the biotin-containing enzyme, acetyl-CoA carboxylase). Acetyl-CoA carboxylase is activated by the biotin:apoprotein ligase.
 
 Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
@@ -31,7 +31,7 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="hydrogencarbonate" GraphId="a066e" Type="Metabolite" GroupRef="f6891">
     <Graphics CenterX="589.0" CenterY="87.0" Width="100.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17544" />
+    <Xref Database="ChEBI" ID="CHEBI:17544" />
   </DataNode>
   <DataNode TextLabel="NADPH" GraphId="a15" Type="Metabolite" GroupRef="a6eb0">
     <Graphics CenterX="272.875" CenterY="805.75" Width="47.66666666666663" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -56,11 +56,11 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="bae8c" Type="Metabolite">
     <Graphics CenterX="277.875" CenterY="418.75" Width="39.75" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NADP+" GraphId="bb6ac" Type="Metabolite">
     <Graphics CenterX="265.5" CenterY="603.0" Width="53.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="Coenzyme A" GraphId="bbf" Type="Metabolite">
     <Graphics CenterX="127.33333333333333" CenterY="201.33333333333337" Width="76.66666666666666" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -106,7 +106,7 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="f3eca" Type="Metabolite">
     <Graphics CenterX="269.0" CenterY="718.0" Width="48.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="Coenzyme A" GraphId="f5b" Type="Metabolite">
     <Graphics CenterX="585.3333333333334" CenterY="296.66666666666674" Width="74.66666666666674" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -119,7 +119,7 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="f9f70" Type="Metabolite" GroupRef="cdb37">
     <Graphics CenterX="233.0" CenterY="479.0" Width="46.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="malonyl-CoA" GraphId="fa8" Type="Metabolite">
     <Graphics CenterX="493.6666666666667" CenterY="211.33333333333331" Width="85.33333333333337" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -132,19 +132,19 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="ec1d5" Type="Metabolite" GroupRef="bb6e9">
     <Graphics CenterX="587.6666666666667" CenterY="189.0" Width="39.75" Height="20.0" ZOrder="32770" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e770e" Type="Metabolite" GroupRef="e542b">
     <Graphics CenterX="263.875" CenterY="537.75" Width="39.75" Height="20.0" ZOrder="32771" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c850a" Type="Metabolite" GroupRef="a6eb0">
     <Graphics CenterX="272.875" CenterY="785.75" Width="39.75" Height="20.0" ZOrder="32772" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NADP+" GraphId="db7ce" Type="Metabolite">
     <Graphics CenterX="274.5" CenterY="845.0" Width="53.0" Height="20.0" ZOrder="32773" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <Interaction GraphId="id106e03df">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -364,23 +364,22 @@ Description from [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   <Group GroupId="b4b78" GraphId="fe041" Style="Group" />
   <InfoBox CenterX="16.711113333333333" CenterY="63.288893333333334" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000029</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000029</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b56">
+    <bp:PublicationXref rdf:id="b56">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-10</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid biosynthesis, initial steps</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

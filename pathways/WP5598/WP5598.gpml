@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Sodium channel in epilepsy" Data-Source="WikiPathways" Version="WP5598_r142437" Author="[Duan, Egonw, Eweitz, DeSl]" Last-Modified="20260209123940" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Sodium channel in epilepsy" Data-Source="WikiPathways" Version="WP5598_r142437" Author="[Duan, Egonw, Eweitz, DeSl]" Last-Modified="20260209123940" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway illustrates the mechanistic information of sodium channel subtypes. The interactions exclusively focus on neuron electrical regulation. The information provides a roadmap for sodium channel dominanted epilepsygenesis.  </Comment>
   <BiopaxRef>bd5</BiopaxRef>
   <Graphics BoardWidth="1607.1428571428526" BoardHeight="2066.0477858178147" />
@@ -202,13 +202,13 @@
     <Graphics CenterX="271.41839747226624" CenterY="1464.2296039996324" Width="90.0" Height="25.0" ZOrder="33153" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000054356" />
   </DataNode>
-  <DataNode TextLabel="4,9-Anhydro&#xA;tetrodotoxin" GraphId="f9998" Type="Metabolite">
+  <DataNode TextLabel="4,9-Anhydro&#10;tetrodotoxin" GraphId="f9998" Type="Metabolite">
     <Graphics CenterX="745.83713156067" CenterY="1415.9882525223327" Width="99.02941667207506" Height="27.318156709195616" ZOrder="33157" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="PubChem-substance" ID="107878" />
   </DataNode>
   <DataNode TextLabel="2-bromopalmitate" GraphId="ad61a" Type="Metabolite">
     <Graphics CenterX="1042.3400680526056" CenterY="1321.5589397929966" Width="109.57564575645765" Height="24.800123001230077" ZOrder="33159" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="118417" />
+    <Xref Database="ChEBI" ID="CHEBI:118417" />
   </DataNode>
   <DataNode TextLabel="GSK3B" GraphId="a2e7e" Type="GeneProduct">
     <Graphics CenterX="235.8536964530124" CenterY="1610.7091411750428" Width="90.0" Height="25.0" ZOrder="33161" FontSize="12" Valign="Middle" />
@@ -1586,7 +1586,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
   <Group GroupId="f9598" GraphId="d0cb7" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bdc">
+    <bp:PublicationXref rdf:id="bdc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27073347</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fgf13 Identified as a Novel Cause of GEFS.</bp:TITLE>
@@ -1595,7 +1595,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wong JC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Escayg A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c17">
+    <bp:PublicationXref rdf:id="c17">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17959796</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of Na(v)1.2 channels by brain-derived neurotrophic factor, TrkB, and associated Fyn kinase.</bp:TITLE>
@@ -1607,7 +1607,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scheuer T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catterall WA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ae0">
+    <bp:PublicationXref rdf:id="ae0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11144347</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nomenclature of voltage-gated sodium channels.</bp:TITLE>
@@ -1629,7 +1629,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wood JN</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catterall WA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf8">
+    <bp:PublicationXref rdf:id="cf8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29466837</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mutations in SCN3A cause early infantile epileptic encephalopathy.</bp:TITLE>
@@ -1648,7 +1648,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goldberg EM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a64">
+    <bp:PublicationXref rdf:id="a64">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21566136</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of novel interaction sites that determine specificity between fibroblast growth factor homologous factors and voltage-gated sodium channels.</bp:TITLE>
@@ -1658,7 +1658,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hoch EG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pitt GS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a81">
+    <bp:PublicationXref rdf:id="a81">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">37904722</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Anti-PD-1 treatment protects against seizure by suppressing sodium channel function.</bp:TITLE>
@@ -1676,7 +1676,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hu J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b89">
+    <bp:PublicationXref rdf:id="b89">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9438860</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Motions of calmodulin characterized using both Bragg and diffuse X-ray scattering.</bp:TITLE>
@@ -1686,7 +1686,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clarage JB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phillips GN</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b48">
+    <bp:PublicationXref rdf:id="b48">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17522141</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The TTX metabolite 4,9-anhydro-TTX is a highly specific blocker of the Na(v1.6) voltage-dependent sodium channel.</bp:TITLE>
@@ -1699,7 +1699,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quasthoff S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schreibmayer W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dfa">
+    <bp:PublicationXref rdf:id="dfa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29100089</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">De Novo Mutations in Protein Kinase Genes CAMK2A and CAMK2B Cause Intellectual Disability.</bp:TITLE>
@@ -1810,7 +1810,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elgersma Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mercier S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f76">
+    <bp:PublicationXref rdf:id="f76">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11254444</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuronal sodium-channel alpha1-subunit mutations in generalized epilepsy with febrile seizures plus.</bp:TITLE>
@@ -1836,7 +1836,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mulley JC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berkovic SF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aba">
+    <bp:PublicationXref rdf:id="aba">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23942337</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis for the modulation of the neuronal voltage-gated sodium channel NaV1.6 by calmodulin.</bp:TITLE>
@@ -1848,7 +1848,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cummins TR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sivaraman J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b09">
+    <bp:PublicationXref rdf:id="b09">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">38874331</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Novel Ubiquitin Ligase Adaptor PTPRN Suppresses Seizure Susceptibility through Endocytosis of Na(V)1.2 Sodium Channels.</bp:TITLE>
@@ -1875,7 +1875,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tian X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huang Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dcd">
+    <bp:PublicationXref rdf:id="dcd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21726526</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Calmodulin and calcium differentially regulate the neuronal Nav1.1 voltage-dependent sodium channel.</bp:TITLE>
@@ -1888,7 +1888,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Debanne D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alcaraz G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b7f">
+    <bp:PublicationXref rdf:id="b7f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12243921</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sodium-channel defects in benign familial neonatal-infantile seizures.</bp:TITLE>
@@ -1908,7 +1908,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berkovic SF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scheffer IE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ffe">
+    <bp:PublicationXref rdf:id="ffe">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26076849</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clinical and genetic analysis of a family with two rare reflex epilepsies.</bp:TITLE>
@@ -1940,7 +1940,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de Kovel CG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Koeleman BP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d93">
+    <bp:PublicationXref rdf:id="d93">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35805192</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CaMKII Inhibition Attenuates Distinct Gain-of-Function Effects Produced by Mutant Nav1.6 Channels and Reduces Neuronal Excitability.</bp:TITLE>
@@ -1951,7 +1951,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hudmon A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cummins TR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c2b">
+    <bp:PublicationXref rdf:id="c2b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23583761</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Effects of CaMKII inhibitor tatCN21 on activity-dependent redistribution of CaMKII in hippocampal neurons.</bp:TITLE>
@@ -1963,7 +1963,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reese TS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dosemeci A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a7d">
+    <bp:PublicationXref rdf:id="a7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34831326</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pharmacological Inhibition of Wee1 Kinase Selectively Modulates the Voltage-Gated Na(+) Channel 1.2 Macromolecular Complex.</bp:TITLE>
@@ -1976,7 +1976,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laezza F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Singh AK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d4a">
+    <bp:PublicationXref rdf:id="d4a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11378392</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fibroblast growth factor homologous factors are intracellular signaling proteins.</bp:TITLE>
@@ -1985,7 +1985,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schoorlemmer J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goldfarb M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b14">
+    <bp:PublicationXref rdf:id="b14">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11359211</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">De novo mutations in the sodium-channel gene SCN1A cause severe myoclonic epilepsy of infancy.</bp:TITLE>
@@ -1998,7 +1998,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Van Broeckhoven C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">De Jonghe P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b27">
+    <bp:PublicationXref rdf:id="b27">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32161114</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">S-Palmitoylation of the sodium channel Nav1.6 regulates its activity and neuronal excitability.</bp:TITLE>
@@ -2009,7 +2009,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pei Z</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cummins TR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba3">
+    <bp:PublicationXref rdf:id="ba3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">37052249</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of the voltage‑gated sodium channel Nav1.6 in glioma and candidate drugs screening.</bp:TITLE>
@@ -2023,7 +2023,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ou S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c47">
+    <bp:PublicationXref rdf:id="c47">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27875746</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">De novo and inherited SCN8A epilepsy mutations detected by gene panel analysis.</bp:TITLE>
@@ -2037,7 +2037,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hegde M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Escayg A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd8">
+    <bp:PublicationXref rdf:id="fd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26029160</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recurrent and Non-Recurrent Mutations of SCN8A in Epileptic Encephalopathy.</bp:TITLE>
@@ -2046,7 +2046,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wagnon JL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meisler MH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d3c">
+    <bp:PublicationXref rdf:id="d3c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24436055</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transcription of the human sodium channel SCN1A gene is repressed by a scaffolding protein RACK1.</bp:TITLE>
@@ -2064,7 +2064,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liao WP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Long YS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd5">
+    <bp:PublicationXref rdf:id="bd5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34375627</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of the voltage-dependent sodium channel Na(V)1.1by AKT1.</bp:TITLE>
@@ -2079,7 +2079,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Artalejo AR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zafra F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d28">
+    <bp:PublicationXref rdf:id="d28">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25691753</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RING finger protein 121 facilitates the degradation and membrane localization of voltage-gated sodium channels.</bp:TITLE>
@@ -2097,7 +2097,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kuwada JY</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hirata H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f52">
+    <bp:PublicationXref rdf:id="f52">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26677014</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benign infantile seizures and paroxysmal dyskinesia caused by an SCN8A mutation.</bp:TITLE>
@@ -2132,7 +2132,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beniczky S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weber YG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cba">
+    <bp:PublicationXref rdf:id="cba">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33411695</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sodium channel β1 subunits participate in regulated intramembrane proteolysis-excitation coupling.</bp:TITLE>
@@ -2149,7 +2149,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lopez-Santiago LF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isom LL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b5d">
+    <bp:PublicationXref rdf:id="b5d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15525788</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A novel epilepsy mutation in the sodium channel SCN1A identifies a cytoplasmic domain for beta subunit interaction.</bp:TITLE>
@@ -2170,7 +2170,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goldin AL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meisler MH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f7f">
+    <bp:PublicationXref rdf:id="f7f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15548568</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular determinants of voltage-gated sodium channel regulation by the Nedd4/Nedd4-like proteins.</bp:TITLE>
@@ -2187,7 +2187,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rotin D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Abriel H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d7f">
+    <bp:PublicationXref rdf:id="d7f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19406745</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crystal structure of a fibroblast growth factor homologous factor (FHF) defines a conserved surface on FHFs for binding and modulation of voltage-gated sodium channels.</bp:TITLE>
@@ -2206,7 +2206,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goldfarb M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mohammadi M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e90">
+    <bp:PublicationXref rdf:id="e90">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24737319</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reciprocal changes in phosphorylation and methylation of mammalian brain sodium channels in response to seizures.</bp:TITLE>
@@ -2217,7 +2217,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scheuer T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trimmer JS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad3">
+    <bp:PublicationXref rdf:id="ad3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24297919</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crystallographic insights into sodium-channel modulation by the β4 subunit.</bp:TITLE>
@@ -2228,7 +2228,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Van Petegem F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bosmans F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c20">
+    <bp:PublicationXref rdf:id="c20">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25616418</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GSK3 inhibitors stabilize Wee1 and reduce cerebellar granule cell progenitor proliferation.</bp:TITLE>
@@ -2241,7 +2241,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Roush WR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ayad NG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d57">
+    <bp:PublicationXref rdf:id="d57">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23640885</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The fibroblast growth factor 14·voltage-gated sodium channel complex is a new target of glycogen synthase kinase 3 (GSK3).</bp:TITLE>
@@ -2258,7 +2258,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bourne N</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laezza F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f4f">
+    <bp:PublicationXref rdf:id="f4f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32599005</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JAK2 regulates Nav1.6 channel function via FGF14(Y158) phosphorylation.</bp:TITLE>
@@ -2273,7 +2273,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stephan C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laezza F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b0a">
+    <bp:PublicationXref rdf:id="b0a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">36958475</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The intramembrane COOH-terminal domain of PRRT2 regulates voltage-dependent Na(+) channels.</bp:TITLE>
@@ -2293,7 +2293,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Valente P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benfenati F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd1">
+    <bp:PublicationXref rdf:id="fd1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32611770</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CaMKII enhances voltage-gated sodium channel Nav1.6 activity and neuronal excitability.</bp:TITLE>
@@ -2305,14 +2305,14 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cummins TR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hudmon A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f9f">
+    <bp:PublicationXref rdf:id="f9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31928904</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Differential excitatory vs inhibitory SCN expression at single cell level regulates brain sodium channel function in neurodevelopmental disorders</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eur J Paediatr Neurol.</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c7d">
+    <bp:PublicationXref rdf:id="c7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">36441479</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Push-Pull Mechanism Between PRRT2 and β4-subunit Differentially Regulates Membrane Exposure and Biophysical Properties of NaV1.2 Sodium Channels.</bp:TITLE>
@@ -2327,7 +2327,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baldelli P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benfenati F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e61">
+    <bp:PublicationXref rdf:id="e61">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27267376</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aberrant epilepsy-associated mutant Nav1.6 sodium channel activity can be targeted with cannabidiol.</bp:TITLE>
@@ -2339,7 +2339,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brustovetsky N</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cummins TR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fab">
+    <bp:PublicationXref rdf:id="fab">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">39088270</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Exosomal TNF-α mediates voltage-gated Na+ channel 1.6 overexpression and contributes to brain tumor-induced neuronal hyperexcitability.</bp:TITLE>
@@ -2359,7 +2359,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cesca F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Torre V</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dd9">
+    <bp:PublicationXref rdf:id="dd9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11470829</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sodium channel beta1 and beta3 subunits associate with neurofascin through their extracellular immunoglobulin-like domain.</bp:TITLE>
@@ -2370,7 +2370,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Curtis R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Catterall WA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fae">
+    <bp:PublicationXref rdf:id="fae">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9697698</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Febrile seizures and generalized epilepsy associated with a mutation in the Na+-channel beta1 subunit gene SCN1B.</bp:TITLE>
@@ -2389,7 +2389,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berkovic SF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mulley JC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="af8">
+    <bp:PublicationXref rdf:id="af8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17656373</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evidence for a direct role of the disease modifier SCNM1 in splicing.</bp:TITLE>
@@ -2403,7 +2403,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Avenarius MR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meisler MH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eed">
+    <bp:PublicationXref rdf:id="eed">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25615535</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Nav1.2 channel is regulated by GSK3.</bp:TITLE>
@@ -2422,12 +2422,12 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Labate D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laezza F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">epilepsy</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1826</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">epilepsy</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1826</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d42">
+    <bp:PublicationXref rdf:id="d42">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">36029553</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Modulating effects of FGF12 variants on Na(V)1.2 and Na(V)1.6 being associated with developmental and epileptic encephalopathy and Autism spectrum disorder: A case series.</bp:TITLE>
@@ -2447,7 +2447,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Helbig I</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weber Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="deb">
+    <bp:PublicationXref rdf:id="deb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10473612</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tenascin-R is a functional modulator of sodium channel beta subunits.</bp:TITLE>
@@ -2461,7 +2461,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schachner M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isom LL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a53">
+    <bp:PublicationXref rdf:id="a53">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11254445</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A novel SCN1A mutation associated with generalized epilepsy with febrile seizures plus--and prevalence of variants in patients with epilepsy.</bp:TITLE>
@@ -2474,7 +2474,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sander T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meisler MH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b1a">
+    <bp:PublicationXref rdf:id="b1a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27604243</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beneficial Effects of a CaMKIIα Inhibitor TatCN21 Peptide in Global Cerebral Ischemia.</bp:TITLE>
@@ -2487,7 +2487,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d76">
+    <bp:PublicationXref rdf:id="d76">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22992729</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of the cysteine residue responsible for disulfide linkage of Na+ channel α and β2 subunits.</bp:TITLE>
@@ -2502,7 +2502,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Salzer JL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isom LL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f30">
+    <bp:PublicationXref rdf:id="f30">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22365152</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">De novo pathogenic SCN8A mutation identified by whole-genome sequencing of a family quartet affected by infantile epileptic encephalopathy and SUDEP.</bp:TITLE>
@@ -2521,7 +2521,7 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Erickson RP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hammer MF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab7">
+    <bp:PublicationXref rdf:id="ab7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20133873</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Functional reciprocity between Na+ channel Nav1.6 and beta1 subunits in the coordinated regulation of excitability and neurite outgrowth.</bp:TITLE>
@@ -2538,4 +2538,3 @@ Tyr-Gly-Arg-Lys-Lys-Arg-Arg-Gln-Arg-Arg-Arg-Lys-Arg-Pro-Pro-Lys-Leu-Gly-Gln-Ile-
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

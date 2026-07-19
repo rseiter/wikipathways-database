@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="NAD salvage pathway V" Data-Source="WikiPathways" Version="WP171_r140695" Author="[M.Braymer, MaintBot, Ddigles, Egonw, DeSl, Eweitz, Khanspers]" Last-Modified="20251007165837" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="NAD salvage pathway V" Data-Source="WikiPathways" Version="WP171_r140695" Author="[M.Braymer, MaintBot, Ddigles, Egonw, DeSl, Eweitz, Khanspers]" Last-Modified="20251007165837" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Nicotinamide adenine dinucleotide (NAD) is an essential cofactor for cellular redox reactions and energy metabolism. NAD also has been shown to be an important substrate in a variety of biological processes, including transcriptional regulation, DNA repair, calcium-dependent signaling pathways, calorie-restriction-mediated life-span extension and age-associated diseases. NAD appears to affect these processes by regulating the Sir2p family of NAD-dependent deacetylases.
 In addition to NAD biosynthesis pathways, there are four additional pathways for synthesizing NAD in yeast: two salvage pathways from the vitamin precursor nicotinamide riboside (NR) and two salvage pathways from nicotinic acid riboside (NaR). Three of these salvage pathways converge first with the NAD salvage pathway and then with the de novo pathway, while the fourth, the NR salvage pathway I, is independent of both of these pathways. In the NR salvage pathway I, NR is phosphorylated to nicotinamide mononucleotide by the kinase Nrk1p, and then adenylated to NAD by Nma1p or Nma2p.cYeast have a second NR salvage pathway (NR salvage pathway II) that is independent of Nrk1p; in NR salvage pathway II NR is split into a ribosyl product and nicotinamide, which is subsequently converted to NAD via enzymes of the NAD salvage pathway and de novo pathway. The initial steps in the two NaR salvage pathways are similar to those of the NR salvage pathways and are catalyzed by the same enzymes; Nrk1p catalyzes the first step in the NR and NaR salvage pathways I and Urh1p and Pnp1p catalyze the first steps of the NR and NaR salvage pathways II.
 
@@ -18,9 +18,9 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
     <Graphics CenterX="175.36111111111092" CenterY="239.33333333333334" Width="187.33333333333334" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:58437" />
   </DataNode>
-  <DataNode TextLabel="β-nicotinate D-ribonucleotide&#x9;" GraphId="d3af6" Type="Metabolite">
+  <DataNode TextLabel="β-nicotinate D-ribonucleotide&#09;" GraphId="d3af6" Type="Metabolite">
     <Graphics CenterX="176.36111111111092" CenterY="429.0" Width="164.33333333333334" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57502" />
+    <Xref Database="ChEBI" ID="CHEBI:57502" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="d44" Type="Metabolite" GroupRef="c28a1">
     <Graphics CenterX="547.6666666666666" CenterY="510.0" Width="38.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -87,7 +87,7 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="5-phospho-α-D-ribose 1-diphosphate" GraphId="e33" Type="Metabolite" GroupRef="c28a1">
     <Graphics CenterX="547.6666666666667" CenterY="490.0" Width="176.5" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58017" />
+    <Xref Database="ChEBI" ID="CHEBI:58017" />
   </DataNode>
   <DataNode TextLabel="NMA1" GraphId="e3b" Type="GeneProduct" GroupRef="d5cf6">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="NMA1" />
@@ -133,7 +133,7 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="L-glutamine" GraphId="ec262" Type="Metabolite" GroupRef="e17fa">
     <Graphics CenterX="186.83333333333331" CenterY="130.33333333333331" Width="60.33333333333337" Height="19.0" ZOrder="32774" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58359" />
+    <Xref Database="ChEBI" ID="CHEBI:58359" />
   </DataNode>
   <DataNode TextLabel="pyrophosphate" GraphId="ae062" Type="Metabolite" GroupRef="c3819">
     <Graphics CenterX="296.29166666666663" CenterY="84.33333333333331" Width="74.58333333333331" Height="19.0" ZOrder="32775" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -348,23 +348,22 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
   <Group GroupId="f9850" GraphId="f448c" Style="Group" />
   <InfoBox CenterX="695.0" CenterY="15.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nicotinamide adenine dinucleotide biosynthesis, the salvage pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001375</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nicotinamide adenine dinucleotide biosynthesis, the salvage pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001375</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="efb">
+    <bp:PublicationXref rdf:id="efb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-4107</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NAD salvage pathway V (PNC V cycle)</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

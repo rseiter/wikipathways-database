@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Lac-Phe pathway" Data-Source="WikiPathways" Version="WP5239_r139982" Author="[Egonw]" Last-Modified="20250715050433" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Lac-Phe pathway" Data-Source="WikiPathways" Version="WP5239_r139982" Author="[Egonw]" Last-Modified="20250715050433" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Lac-Phe is formed by CNDP2 and exported outside the cell, into the blood circulation by ABCC5. It is linked to food intake and obesity, where it is increased after exercise and suppresses food intake.</Comment>
   <Graphics BoardWidth="712.1641791044772" BoardHeight="353.01740812379114" />
   <DataNode TextLabel="L-phenylalanine" GraphId="a4f78" Type="Metabolite">
     <Graphics CenterX="196.0" CenterY="237.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
-    <Xref Database="ChEBI" ID="58095" />
+    <Xref Database="ChEBI" ID="CHEBI:58095" />
   </DataNode>
   <DataNode TextLabel="ABCC5" GraphId="a5f82" Type="GeneProduct">
     <Graphics CenterX="507.6119402985062" CenterY="151.5067519545131" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -12,11 +12,11 @@
   </DataNode>
   <DataNode TextLabel="(S)-lactate" GraphId="c484a" Type="Metabolite">
     <Graphics CenterX="196.0" CenterY="187.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
-    <Xref Database="ChEBI" ID="16651" />
+    <Xref Database="ChEBI" ID="CHEBI:16651" />
   </DataNode>
   <DataNode TextLabel="Lac-Phe" GraphId="ef6b4" Type="Metabolite">
     <Graphics CenterX="637.1641791044772" CenterY="186.58137882018485" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
-    <Xref Database="ChEBI" ID="167456" />
+    <Xref Database="ChEBI" ID="CHEBI:167456" />
   </DataNode>
   <DataNode TextLabel="CNDP2" GraphId="f2148" Type="Protein">
     <Graphics CenterX="286.0" CenterY="137.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -24,7 +24,7 @@
   </DataNode>
   <DataNode TextLabel="Lac-Phe" GraphId="fcf48" Type="Metabolite">
     <Graphics CenterX="376.0" CenterY="187.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="3955e7" />
-    <Xref Database="ChEBI" ID="167456" />
+    <Xref Database="ChEBI" ID="CHEBI:167456" />
   </DataNode>
   <Interaction GraphId="c4815">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -73,17 +73,17 @@
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">obesity pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">obesity pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d611e">
+    <bp:PublicationXref rdf:id="d611e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35705806</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An exercise-inducible metabolite that suppresses feeding and obesity.</bp:TITLE>
@@ -119,12 +119,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xu Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Long JZ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d3508">
+    <bp:PublicationXref rdf:id="d3508">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25964343</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">N-lactoyl-amino acids are ubiquitous metabolites that originate from CNDP2-mediated reverse proteolysis of lactate and amino acids.</bp:TITLE>
@@ -144,4 +144,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

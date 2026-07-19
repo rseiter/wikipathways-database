@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Kleefstra syndrome" Data-Source="WikiPathways" Version="WP5351_r134654" Author="[Fehrhart, Eweitz, Egonw]" Last-Modified="20240724091952" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Kleefstra syndrome" Data-Source="WikiPathways" Version="WP5351_r134654" Author="[Fehrhart, Eweitz, Egonw]" Last-Modified="20240724091952" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Kleefstra syndrome is a rare genetic disorder (MIM #610253, Orpha:261494). The cause was found first to be a deletion in the region 9q34.2 with the main gene EHMT1, which is a histone methyltransferase and involved in epigenetics, namely histone methylation on histone H3 lysine residues. It also methylates DNA. Similar phenotypes were later found with loss of function mutations in other proteins involved in histone methylation, namely KMT2C (MLL3) located on 7q36.1, MBD5, SMARCB1, and NR1I3 (MIM #617768 Kleefstra syndrome 2).</Comment>
   <BiopaxRef>caf</BiopaxRef>
   <BiopaxRef>a28</BiopaxRef>
@@ -46,7 +46,7 @@
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="a7dc6" Type="Metabolite">
     <Graphics CenterX="89.18419386162178" CenterY="240.28952114245482" Width="151.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="RXRA" GraphId="a8e17" Type="GeneProduct">
     <Graphics CenterX="1012.6877795894455" CenterY="273.70245070154726" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -74,7 +74,7 @@
   </DataNode>
   <DataNode TextLabel="N6-methyl-L-lysine residue" GraphId="b76b6" Type="Metabolite">
     <Graphics CenterX="89.18419386162178" CenterY="215.2895211424548" Width="161.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000cc" />
-    <Xref Database="ChEBI" ID="61929" />
+    <Xref Database="ChEBI" ID="CHEBI:61929" />
   </DataNode>
   <DataNode TextLabel="KDM6A" GraphId="b8e63" Type="GeneProduct" GroupRef="e397e">
     <Graphics CenterX="684.6911044683227" CenterY="489.45410087749764" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -82,7 +82,7 @@
   </DataNode>
   <DataNode TextLabel="L-lysine residue" GraphId="bd817" Type="Metabolite">
     <Graphics CenterX="344.0443013977237" CenterY="328.06527153025525" Width="113.40390879478834" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29969" />
+    <Xref Database="ChEBI" ID="CHEBI:29969" />
   </DataNode>
   <DataNode TextLabel="DPY30" GraphId="bfb98" Type="GeneProduct" GroupRef="e397e">
     <Graphics CenterX="684.6911044683227" CenterY="614.4541008774976" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -92,7 +92,7 @@
     <Graphics CenterX="684.6911044683227" CenterY="564.4541008774976" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000117222" />
   </DataNode>
-  <DataNode TextLabel="Polycomb repressive deubiquitinase&#xA;(PR-DUB) complex" GraphId="c39d6" Type="Complex" GroupRef="d0895">
+  <DataNode TextLabel="Polycomb repressive deubiquitinase&#10;(PR-DUB) complex" GraphId="c39d6" Type="Complex" GroupRef="d0895">
     <Graphics CenterX="1203.8655462184836" CenterY="328.3088235294122" Width="214.11764705882348" Height="34.55882352941171" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -102,7 +102,7 @@
   </DataNode>
   <DataNode TextLabel="Zn(2+)" GraphId="c8323" Type="Metabolite" GroupRef="e397e">
     <Graphics CenterX="684.6911044683227" CenterY="664.4541008774975" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29105" />
+    <Xref Database="ChEBI" ID="CHEBI:29105" />
   </DataNode>
   <DataNode TextLabel="KMT2C" GraphId="ca0e5" Type="GeneProduct">
     <Comment>MLL3</Comment>
@@ -119,12 +119,12 @@
   </DataNode>
   <DataNode TextLabel="N6,N6-dimethyl-L-lysine residue" GraphId="db48b" Type="Metabolite">
     <Graphics CenterX="365.22195315223524" CenterY="216.4198394167336" Width="187.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61976" />
+    <Xref Database="ChEBI" ID="CHEBI:61976" />
   </DataNode>
   <DataNode TextLabel="BIX-01294" GraphId="e7df3" Type="Metabolite">
     <Comment>6,7-dimethoxy-2-(4-methyl-1,4-diazepan-1-yl)-N-[1-(phenylmethyl)-4-piperidinyl]-4-quinazolinamine</Comment>
     <Graphics CenterX="330.9303890622947" CenterY="45.252320927221206" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="93986" />
+    <Xref Database="ChEBI" ID="CHEBI:93986" />
   </DataNode>
   <DataNode TextLabel="WDR5" GraphId="e861f" Type="GeneProduct" GroupRef="e397e">
     <Graphics CenterX="684.6911044683227" CenterY="539.4541008774976" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -132,7 +132,7 @@
   </DataNode>
   <DataNode TextLabel="N6-methyl-L-lysine residue" GraphId="ee156" Type="Metabolite">
     <Graphics CenterX="571.2699920721132" CenterY="326.69297089085353" Width="166.7589576547228" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61929" />
+    <Xref Database="ChEBI" ID="CHEBI:61929" />
   </DataNode>
   <DataNode TextLabel="ARID1A" GraphId="f1a82" Type="GeneProduct" GroupRef="b7333">
     <Graphics CenterX="870.1092436974787" CenterY="309.8991596638656" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -152,7 +152,7 @@
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-homocysteine" GraphId="f8763" Type="Metabolite">
     <Graphics CenterX="365.22195315223513" CenterY="241.41983941673357" Width="161.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <DataNode TextLabel="SMARCA2" GraphId="f98eb" Type="GeneProduct" GroupRef="b7333">
     <Graphics CenterX="870.1092436974787" CenterY="359.8991596638656" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -166,7 +166,7 @@
     <Graphics CenterX="870.1092436974787" CenterY="584.8991596638655" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000099956" />
   </DataNode>
-  <DataNode TextLabel="ASC-2/NCOA6 complex&#xA;(ASCOM)" GraphId="c462c" Type="Complex" GroupRef="e397e">
+  <DataNode TextLabel="ASC-2/NCOA6 complex&#10;(ASCOM)" GraphId="c462c" Type="Complex" GroupRef="e397e">
     <Graphics CenterX="684.6911044683226" CenterY="410.60815205020646" Width="144.87917555081748" Height="32.69189765458384" ZOrder="32773" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Complex Portal" ID="CPX-7091" />
   </DataNode>
@@ -181,11 +181,11 @@
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="ce79b" Type="Metabolite">
     <Graphics CenterX="344.04430139772154" CenterY="353.06527153025525" Width="151.0" Height="25.0" ZOrder="32776" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-homocysteine" GraphId="bfbf2" Type="Metabolite">
     <Graphics CenterX="568.1252242610428" CenterY="352.6397940675623" Width="161.0" Height="25.0" ZOrder="32777" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <State GraphRef="a5eef" TextLabel="" GraphId="fc05f">
     <Graphics RelX="1.0" RelY="1.0" Width="15.0" Height="15.0" ShapeType="Oval" />
@@ -356,17 +356,17 @@
   <Label TextLabel="Kleefstra syndrome 1" GraphId="a2086">
     <Graphics CenterX="133.64946619217426" CenterY="114.8185053380792" Width="153.1850533807774" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Histone methylation activity,&#xA;transcriptional coactivation" GraphId="a95d0">
+  <Label TextLabel="Histone methylation activity,&#10;transcriptional coactivation" GraphId="a95d0">
     <Graphics CenterX="685.4878933289206" CenterY="705.1667622041791" Width="175.80168776371306" Height="36.4099859353023" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend" GraphId="b6d25">
     <Graphics CenterX="116.0" CenterY="82.0" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Nuclear receptor recruiting &#xA;chromatin modifying complexes" GraphId="c90ac">
+  <Label TextLabel="Nuclear receptor recruiting &#10;chromatin modifying complexes" GraphId="c90ac">
     <BiopaxRef>a28</BiopaxRef>
     <Graphics CenterX="1010.9796905682981" CenterY="145.85818488092582" Width="171.44895933056932" Height="25.957558853253488" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Methylated DNA binding&#xA;questioned" GraphId="c962b">
+  <Label TextLabel="Methylated DNA binding&#10;questioned" GraphId="c962b">
     <Graphics CenterX="1349.9502446982046" CenterY="212.10678986113194" Width="143.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Coffin-Sirus syndrome" GraphId="d16f4">
@@ -413,7 +413,7 @@
   <Group GroupId="e397e" GraphId="b3afc" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fea">
+    <bp:PublicationXref rdf:id="fea">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20434463</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adding a lysine mimic in the design of potent inhibitors of histone lysine methyltransferases.</bp:TITLE>
@@ -431,7 +431,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Snyder JP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheng X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a28">
+    <bp:PublicationXref rdf:id="a28">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22726846</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disruption of an EHMT1-associated chromatin-modification module causes intellectual disability.</bp:TITLE>
@@ -460,12 +460,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schenck A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">van Bokhoven H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coffin-Siris syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1925</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coffin-Siris syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1925</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b3d">
+    <bp:PublicationXref rdf:id="b3d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17500065</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PTIP associates with MLL3- and MLL4-containing histone H3 lysine 4 methyltransferase complex.</bp:TITLE>
@@ -483,7 +483,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kalkum M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ge K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a6b">
+    <bp:PublicationXref rdf:id="a6b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23508102</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quantitative dissection and stoichiometry determination of the human SET1/MLL histone methyltransferase complexes.</bp:TITLE>
@@ -496,7 +496,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vermeulen M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Timmers HT</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c0c">
+    <bp:PublicationXref rdf:id="c0c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31804488</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cryo-EM structure of the human MLL1 core complex bound to the nucleosome.</bp:TITLE>
@@ -517,12 +517,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dou Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cho US</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome 2</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080598</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome 2</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080598</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c84">
+    <bp:PublicationXref rdf:id="c84">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24634419</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MBD5 and MBD6 interact with the human PR-DUB complex through their methyl-CpG-binding domain.</bp:TITLE>
@@ -541,7 +541,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Defossez PA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vermeulen M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aa7">
+    <bp:PublicationXref rdf:id="aa7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12004135</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A complex with chromatin modifiers that occupies E2F- and Myc-responsive genes in G0 cells.</bp:TITLE>
@@ -553,22 +553,22 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Livingston DM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nakatani Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome 1</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060352</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome 1</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060352</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080597</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleefstra syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080597</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c8e">
+    <bp:PublicationXref rdf:id="c8e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12482968</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activating signal cointegrator 2 belongs to a novel steady-state complex that contains a subset of trithorax group proteins.</bp:TITLE>
@@ -593,12 +593,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lee YC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lee JW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered histone modification pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001411</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered histone modification pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001411</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b1b">
+    <bp:PublicationXref rdf:id="b1b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25561738</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Biochemical reconstitution and phylogenetic comparison of human SET1 family core complexes involved in histone methylation.</bp:TITLE>
@@ -609,7 +609,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Viggiano S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cosgrove MS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f65">
+    <bp:PublicationXref rdf:id="f65">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22266653</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The plasticity of WDR5 peptide-binding cleft enables the binding of the SET1 family of histone methyltransferases.</bp:TITLE>
@@ -620,7 +620,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brunzelle JS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Couture JF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="caf">
+    <bp:PublicationXref rdf:id="caf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19264732</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Further clinical and molecular delineation of the 9q subtelomeric deletion syndrome supports a major contribution of EHMT1 haploinsufficiency to the core phenotype.</bp:TITLE>
@@ -657,4 +657,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

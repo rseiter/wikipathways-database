@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Chronic hyperglycemia impairment of neuron function" Data-Source="WikiPathways" Version="WP5283_r140049" Author="[Egonw, AlexanderPico, DeSl, Eweitz, Ddigles]" Last-Modified="20250720074052" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Chronic hyperglycemia impairment of neuron function" Data-Source="WikiPathways" Version="WP5283_r140049" Author="[Egonw, AlexanderPico, DeSl, Eweitz, Ddigles]" Last-Modified="20250720074052" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Chronic excess of glucose (chronic hyperglycemia) impairs neuron function via the polyol pathway, causing ROS and RNS eventually. These activate nuclear transcription factors that increase the expression of ion channel transducers TRP and NaV and impairs their capacity to self-repair. Meanwhile, microglia-released cytokines, ATP, BDNF, and NO stimulate GPCR and tyrosine kinase receptors. This causes a signaling cascade leading to the phosphorylation of TRP and NaV channels, further distorting normal biology.
 
 This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figures/PMC6365454__fnins-13-00025-g0002.html).</Comment>
@@ -166,7 +166,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   </DataNode>
   <DataNode TextLabel="O²⁻ radical" GraphId="ad6c2" Type="Metabolite">
     <Graphics CenterX="181.4259259259262" CenterY="704.5185185185178" Width="70.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61073" />
+    <Xref Database="ChEBI" ID="CHEBI:61073" />
   </DataNode>
   <DataNode TextLabel="Sorbitol" GraphId="ae354" Type="Metabolite">
     <Graphics CenterX="592.478640601424" CenterY="599.5519857206597" Width="70.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -176,7 +176,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="633.4259259259264" CenterY="460.5185185185182" Width="46.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP466" />
   </DataNode>
-  <DataNode TextLabel="Sensitization and&#xA;hyperexcitation" GraphId="b04ba" Type="Pathway">
+  <DataNode TextLabel="Sensitization and&#10;hyperexcitation" GraphId="b04ba" Type="Pathway">
     <Graphics CenterX="633.4259259259264" CenterY="228.63425925925924" Width="107.0" Height="32.731481481481524" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -188,7 +188,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="464.56156091711887" CenterY="632.9587229324428" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q26841327" />
   </DataNode>
-  <DataNode TextLabel="NADPH&#xA;oxidase" GraphId="b3088" Type="Protein">
+  <DataNode TextLabel="NADPH&#10;oxidase" GraphId="b3088" Type="Protein">
     <Graphics CenterX="423.96759259259284" CenterY="674.1574074074075" Width="55.41666666666629" Height="33.33333333333326" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q97651124" />
   </DataNode>
@@ -201,7 +201,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="634.6759259259264" CenterY="142.76851851851865" Width="44.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q31541104" />
   </DataNode>
-  <DataNode TextLabel="Sorbitol &#xA;dehydrogenase" GraphId="bb35e" Type="Protein">
+  <DataNode TextLabel="Sorbitol &#10;dehydrogenase" GraphId="bb35e" Type="Protein">
     <Graphics CenterX="635.75" CenterY="549.75" Width="95.0" Height="35.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q00796" />
   </DataNode>
@@ -209,7 +209,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <BiopaxRef>b2a</BiopaxRef>
     <BiopaxRef>aee</BiopaxRef>
     <Graphics CenterX="780.2482108246422" CenterY="459.4907407407408" Width="40.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="84123" />
+    <Xref Database="ChEBI" ID="CHEBI:84123" />
   </DataNode>
   <DataNode TextLabel="Urea cycle" GraphId="c1dd4" Type="Pathway">
     <Graphics CenterX="704.505832449629" CenterY="783.4634146341464" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
@@ -223,7 +223,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="915.4579428826432" CenterY="135.09259259259287" Width="44.99999999999909" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q38173" />
   </DataNode>
-  <DataNode TextLabel="BDNF-TrkB&#xA;signaling" GraphId="ccd89" Type="Pathway">
+  <DataNode TextLabel="BDNF-TrkB&#10;signaling" GraphId="ccd89" Type="Pathway">
     <Graphics CenterX="877.5" CenterY="29.25" Width="80.0" Height="35.5" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP3676" />
   </DataNode>
@@ -244,7 +244,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="236.8" CenterY="514.7685185185178" Width="54.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Entrez Gene" ID="6513" />
   </DataNode>
-  <DataNode TextLabel="Protein&#xA;kinases" GraphId="ddd0b" Type="Protein">
+  <DataNode TextLabel="Protein&#10;kinases" GraphId="ddd0b" Type="Protein">
     <Graphics CenterX="764.9259259259264" CenterY="224.7685185185185" Width="62.0" Height="35.5" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -267,7 +267,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   </DataNode>
   <DataNode TextLabel="O²⁻ radical" GraphId="cfeed" Type="Metabolite">
     <Graphics CenterX="299.72780008924644" CenterY="704.4368585452917" Width="70.0" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61073" />
+    <Xref Database="ChEBI" ID="CHEBI:61073" />
   </DataNode>
   <DataNode TextLabel="Glut-3" GraphId="ffedf" Type="Protein" GroupRef="d29dc">
     <Graphics CenterX="236.8" CenterY="540.0911423471657" Width="54.0" Height="25.0" ZOrder="32770" FontSize="12" Valign="Middle" />
@@ -287,23 +287,23 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="aff53" Type="Metabolite">
     <Graphics CenterX="68.4259259259257" CenterY="704.5185185185178" Width="58.0" Height="25.0" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
-  <DataNode TextLabel="Protein&#xA;synthesis" GraphId="c7cb0" Type="Pathway">
+  <DataNode TextLabel="Protein&#10;synthesis" GraphId="c7cb0" Type="Pathway">
     <Graphics CenterX="633.4259259259264" CenterY="316.0625000000001" Width="90.0" Height="34.125000000000234" ZOrder="32781" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP1812" />
   </DataNode>
   <DataNode TextLabel="Ca²⁺" GraphId="f671e" Type="Metabolite">
     <Graphics CenterX="356.1632083891118" CenterY="170.08668005354744" Width="44.0" Height="25.0" ZOrder="32789" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29108" />
+    <Xref Database="ChEBI" ID="CHEBI:29108" />
   </DataNode>
   <DataNode TextLabel="K⁺" GraphId="e01a7" Type="Metabolite">
     <Graphics CenterX="292.9393128067826" CenterY="325.9618473895582" Width="44.0" Height="25.0" ZOrder="32790" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29103" />
+    <Xref Database="ChEBI" ID="CHEBI:29103" />
   </DataNode>
   <DataNode TextLabel="K⁺" GraphId="bd6f9" Type="Metabolite">
     <Graphics CenterX="179.47344935296758" CenterY="325.9618473895582" Width="44.0" Height="25.0" ZOrder="32791" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29103" />
+    <Xref Database="ChEBI" ID="CHEBI:29103" />
   </DataNode>
   <DataNode TextLabel="Na⁺" GraphId="f106c" Type="Metabolite">
     <Graphics CenterX="292.9393128067826" CenterY="357.9525881302989" Width="44.0" Height="25.0" ZOrder="32792" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -315,23 +315,23 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   </DataNode>
   <DataNode TextLabel="K⁺" GraphId="c1656" Type="Metabolite">
     <Graphics CenterX="314.15227576974564" CenterY="262.59147701918755" Width="44.0" Height="25.0" ZOrder="32794" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29103" />
+    <Xref Database="ChEBI" ID="CHEBI:29103" />
   </DataNode>
-  <DataNode TextLabel="Ion&#xA;imbalance" GraphId="d914b">
+  <DataNode TextLabel="Ion&#10;imbalance" GraphId="d914b">
     <Graphics CenterX="376.2685185185188" CenterY="324.0625000000001" Width="88.87037037036993" Height="31.56481481481478" ZOrder="32795" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="c3f92" Type="Metabolite">
     <Graphics CenterX="574.8765524353561" CenterY="706.9744525174483" Width="54.59874698114163" Height="20.0" ZOrder="32798" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="e⁻" GraphId="caa0a" Type="Metabolite" GroupRef="e831c">
     <Graphics CenterX="315.7971870518553" CenterY="562.169882243134" Width="56.72629023302602" Height="20.0" ZOrder="32800" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="10545" />
+    <Xref Database="ChEBI" ID="CHEBI:10545" />
   </DataNode>
   <DataNode TextLabel="NO" GraphId="fd84d" Type="Metabolite">
     <Graphics CenterX="772.0802561390583" CenterY="646.3726006655974" Width="54.59874698114163" Height="20.0" ZOrder="32802" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16480" />
+    <Xref Database="ChEBI" ID="CHEBI:16480" />
   </DataNode>
   <DataNode TextLabel="NRS" GraphId="f7db7" Type="Metabolite">
     <Comment>Probably Nitrate reductases (NRs); in publication [PMID: 30766472] mentioned as "iNOS-NO-NRS axis, activated microglia are a major source of free radicals in the spinal cords of animals with DPN"; might need to be captured as a Protein, EC code: 1.7.99.4</Comment>
@@ -347,11 +347,11 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <BiopaxRef>b2a</BiopaxRef>
     <BiopaxRef>aee</BiopaxRef>
     <Graphics CenterX="494.7389515653823" CenterY="457.91666666666714" Width="51.9444444444448" Height="25.0" ZOrder="32806" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="84123" />
+    <Xref Database="ChEBI" ID="CHEBI:84123" />
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="a14b1" Type="Metabolite">
     <Graphics CenterX="966.274700583504" CenterY="490.92815622115404" Width="54.59874698114163" Height="20.0" ZOrder="32808" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="TRPA1" GraphId="fa32d" Type="Protein">
     <Comment>AKA transient receptor potential ankyrin-1</Comment>
@@ -385,13 +385,13 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     <Graphics CenterX="1170.7240614931209" CenterY="438.35028608506076" Width="47.0" Height="25.0" ZOrder="32829" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="Aldose &#xA;reductase" GraphId="c705d" Type="Protein">
+  <DataNode TextLabel="Aldose &#10;reductase" GraphId="c705d" Type="Protein">
     <Graphics CenterX="492.0" CenterY="557.75" Width="70.0" Height="35.0" ZOrder="32842" FontSize="12" Valign="Middle" />
     <Xref Database="Enzyme Nomenclature" ID="1.1.1.21" />
   </DataNode>
   <DataNode TextLabel="NO" GraphId="ccafd" Type="Metabolite">
     <Graphics CenterX="721.0802561390583" CenterY="39.37260066559736" Width="54.59874698114163" Height="20.0" ZOrder="32843" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16480" />
+    <Xref Database="ChEBI" ID="CHEBI:16480" />
   </DataNode>
   <State GraphRef="dfee0" TextLabel="" GraphId="ce15a">
     <Graphics RelX="1.0" RelY="1.0" Width="15.0" Height="15.0" ShapeType="Oval" />
@@ -892,16 +892,16 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   <Label TextLabel="Legend" GraphId="ae6a2">
     <Graphics CenterX="1163.0" CenterY="87.0" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Excessive&#xA;glucose" GraphId="b58c6">
+  <Label TextLabel="Excessive&#10;glucose" GraphId="b58c6">
     <Graphics CenterX="68.3576528335563" CenterY="565.7621597501109" Width="70.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Microangiopathy" GraphId="d1b81" Href="https://www.wikidata.org/wiki/Q1412400">
     <Graphics CenterX="83.0" CenterY="765.0" Width="110.0" Height="25.0" ZOrder="28672" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Growth&#xA;cone" GraphId="ebcc6">
+  <Label TextLabel="Growth&#10;cone" GraphId="ebcc6">
     <Graphics CenterX="909.5833333333342" CenterY="316.0625000000001" Width="90.0" Height="37.96296296296306" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Blood &#xA;vessel" GraphId="f3817">
+  <Label TextLabel="Blood &#10;vessel" GraphId="f3817">
     <Graphics CenterX="68.8274765729584" CenterY="492.6931057563579" Width="60.0" Height="30.0" ZOrder="32785" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
   <Label TextLabel="From glia" GraphId="a1dea">
@@ -938,10 +938,10 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   <Shape TextLabel="MMP" GraphId="bc889" GroupRef="cee7f">
     <Graphics CenterX="1169.25" CenterY="144.0" Width="60.0" Height="25.0" ZOrder="32838" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="SNAP&#xA;proteins" GraphId="b144f">
+  <Shape TextLabel="SNAP&#10;proteins" GraphId="b144f">
     <Graphics CenterX="735.0" CenterY="316.0625000000001" Width="60.0" Height="35.0" ZOrder="32840" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="SNAP&#xA;proteins" GraphId="b413e" GroupRef="bf300">
+  <Shape TextLabel="SNAP&#10;proteins" GraphId="b413e" GroupRef="bf300">
     <Graphics CenterX="1169.75" CenterY="625.8125000000001" Width="60.0" Height="35.0" ZOrder="32841" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
   <Group GroupId="ed744" Style="Group" />
@@ -951,7 +951,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
   <Group GroupId="d29dc" GraphId="f66f6" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c6a">
+    <bp:PublicationXref rdf:id="c6a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11724915</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The role of glycation in the pathogenesis of diabetic polyneuropathy.</bp:TITLE>
@@ -959,17 +959,17 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2001</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">King RH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b2a">
+    <bp:PublicationXref rdf:id="b2a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32256950</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced Glycation End Products (AGEs): Biochemistry, Signaling, Analytical Methods, and Epigenetic Effects.</bp:TITLE>
@@ -980,22 +980,22 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benny J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Martinelli F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">brain small vessel disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0112313</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">brain small vessel disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0112313</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperglycemia</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4195</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperglycemia</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4195</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetic neuropathy</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9743</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetic neuropathy</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9743</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e99">
+    <bp:PublicationXref rdf:id="e99">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30766472</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neurons and Microglia; A Sickly-Sweet Duo in Diabetic Pain Neuropathy.</bp:TITLE>
@@ -1012,7 +1012,7 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Claing A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Talbot S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aee">
+    <bp:PublicationXref rdf:id="aee">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25920350</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advanced glycation end-products: a biological consequence of lifestyle contributing to cancer disparity.</bp:TITLE>
@@ -1022,4 +1022,3 @@ This pathway diagram based on [this figure](https://pfocr.wikipathways.org/figur
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

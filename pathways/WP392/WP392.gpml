@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Glutathione-glutaredoxin redox reaction" Data-Source="WikiPathways" Version="WP392_r140627" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Eweitz, Khanspers]" Last-Modified="20250921124552" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Glutathione-glutaredoxin redox reaction" Data-Source="WikiPathways" Version="WP392_r140627" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Eweitz, Khanspers]" Last-Modified="20250921124552" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">The tripeptide glutathione (GSH: L-γ-glutamyl-L-cysteinylglycine) is a prevalent intracellular thiol that is able to act as a cellular redox buffer due to its low redox potential. GSH is involved in many biological processes including: protein and DNA synthesis; amino acid transport; enzyme regulation; protection of cells against reactive oxygen compounds and free radicals, xenobiotics and heavy metals. GSH can also be used as a source of sulfur and cysteine.
 
 Reactive oxygen species (ROS) such as hydrogen peroxide and alkylperoxides produced by various metabolic processes can cause irreversible oxidative damage to the cell if they are not rapidly detoxified by antioxidant defenses. The redox-active sulphydryl group of GSH can protect cells from ROS by directly scavenging free radicals and acting as a cofactor for antioxidant enzymes such as glutathione peroxidases (Gpx1p, Gpx2p and Gpx3p). Glutathione oxidized in this manner forms glutathione disulphide (GSSG), which is recycled back to GSH by the enzyme glutathione reductase (Glr1p). Some glutathione peroxidases such as Gpx2p, however, may be re-reduced by the thioredoxin system rather than the glutathione-glutaredoxin system.
@@ -35,7 +35,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="glutathione disulfide" GraphId="fc211" Type="Metabolite">
     <Graphics CenterX="238.58333333333337" CenterY="284.6666666666667" Width="121.16666666666674" Height="19.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58297" />
+    <Xref Database="ChEBI" ID="CHEBI:58297" />
   </DataNode>
   <DataNode TextLabel="glutathione-S-conjugate" GraphId="a3d26" Type="Metabolite">
     <Graphics CenterX="537.5" CenterY="277.0" Width="140.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -197,10 +197,10 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   <Label TextLabel="Spontaneous" GraphId="c3617">
     <Graphics CenterX="270.0" CenterY="111.0" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="oxidized&#xA;glutaredoxin" GraphId="f1a">
+  <Label TextLabel="oxidized&#10;glutaredoxin" GraphId="f1a">
     <Graphics CenterX="229.41666666666663" CenterY="143.58333333333331" Width="72.83333333333326" Height="36.83333333333337" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="reduced &#xA;glutaredoxin" GraphId="a5775">
+  <Label TextLabel="reduced &#10;glutaredoxin" GraphId="a5775">
     <Graphics CenterX="224.41666666666663" CenterY="195.58333333333331" Width="76.83333333333326" Height="32.83333333333337" ZOrder="32770" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Group GroupId="ae4e4" GraphId="b1e03" Style="Group" />
@@ -208,23 +208,22 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   <Group GroupId="e3ec4" GraphId="de8d9" Style="Group" />
   <InfoBox CenterX="541.6666666666666" CenterY="41.666666666666664" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef9">
+    <bp:PublicationXref rdf:id="ef9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=NIL&amp;object=GLUT-REDOX2-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutathione-glutaredoxin redox reactions</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutathione metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000134</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutathione metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000134</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

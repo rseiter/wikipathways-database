@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="SARS-CoV-2 mitochondrial chronic oxidative stress and endothelial dysfunction" Data-Source="WikiPathways" Version="WP5183_r134567" Author="[KJTLUC, Mkutmon, CMalyar, Jingjingcai, Egonw, IsabelWassink, Eweitz]" Last-Modified="20240722225129" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="SARS-CoV-2 mitochondrial chronic oxidative stress and endothelial dysfunction" Data-Source="WikiPathways" Version="WP5183_r134567" Author="[KJTLUC, Mkutmon, CMalyar, Jingjingcai, Egonw, IsabelWassink, Eweitz]" Last-Modified="20240722225129" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Long COVID-19 (Coronavirus disease) ranges from lingering symptoms 6-12 months after contracting COVID-19 to severe implications caused by the virus. To understand the (molecular) mechanisms underlying Long COVID-19 and the potential role of chronic oxidative stress, this pathway concisely visualises mitochondrial hijacking by SARS-COV-2 leading to pro-senescent mitochondrial dysfunction and inflammation.
 </Comment>
   <Graphics BoardWidth="4289.786476868327" BoardHeight="2343.1672597864767" />
@@ -23,7 +23,7 @@
     <Graphics CenterX="3400.005596127968" CenterY="1608.9129633157" Width="161.57205240174608" Height="74.23580786026173" ZOrder="32768" FontSize="36" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000166848" />
   </DataNode>
-  <DataNode TextLabel="IL-18&#xA;" GraphId="c181d" Type="Protein">
+  <DataNode TextLabel="IL-18&#10;" GraphId="c181d" Type="Protein">
     <BiopaxRef>f50</BiopaxRef>
     <Graphics CenterX="3093.8114038659" CenterY="1802.9669901154557" Width="112.69800213486636" Height="57.8709825742493" ZOrder="32768" FontSize="36" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q14116" />
@@ -38,7 +38,7 @@
     <Graphics CenterX="1611.5925895293726" CenterY="1460.4740609545208" Width="205.90568751133162" Height="77.09399322288027" ZOrder="32768" FontSize="36" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000137806" />
   </DataNode>
-  <DataNode TextLabel="IL-6&#xA;" GraphId="d0e98" Type="Protein">
+  <DataNode TextLabel="IL-6&#10;" GraphId="d0e98" Type="Protein">
     <BiopaxRef>f50</BiopaxRef>
     <Graphics CenterX="3377.044271761604" CenterY="1935.5785007877078" Width="113.2530120481897" Height="50.68916439243185" ZOrder="32768" FontSize="36" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P05231" />
@@ -69,13 +69,13 @@
     <Graphics CenterX="2995.010542427272" CenterY="1713.713027052827" Width="100.53997595674639" Height="52.72727272727297" ZOrder="32768" FontSize="36" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q5STB3" />
   </DataNode>
-  <DataNode TextLabel="MtROS&#xA;" GraphId="eb2b7" Type="Metabolite">
+  <DataNode TextLabel="MtROS&#10;" GraphId="eb2b7" Type="Metabolite">
     <BiopaxRef>d27</BiopaxRef>
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="3144.6077469898673" CenterY="1079.284638926922" Width="260.4594152908044" Height="60.23985866728617" ZOrder="32768" FontWeight="Bold" FontSize="36" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
-  <DataNode TextLabel="Electron Transport Chain (OXPHOS)&#xA;" GraphId="eb3a0" Type="Pathway">
+  <DataNode TextLabel="Electron Transport Chain (OXPHOS)&#10;" GraphId="eb3a0" Type="Pathway">
     <BiopaxRef>d27</BiopaxRef>
     <Graphics CenterX="1970.6521868500506" CenterY="1069.654469771975" Width="557.6923076923064" Height="53.1645569620259" ZOrder="32768" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP111" />
@@ -101,7 +101,7 @@
     <Graphics CenterX="1251.5174749828045" CenterY="1835.4198810361884" Width="215.64630528958926" Height="72.15954037779504" ZOrder="36960" FontSize="36" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000074582" />
   </DataNode>
-  <DataNode TextLabel="Mitochondrial CIII assembly&#xA;" GraphId="b43c0" Type="Pathway">
+  <DataNode TextLabel="Mitochondrial CIII assembly&#10;" GraphId="b43c0" Type="Pathway">
     <BiopaxRef>d27</BiopaxRef>
     <Graphics CenterX="1787.8917298419447" CenterY="1742.0111241537413" Width="450.5029937024492" Height="65.32322728898816" ZOrder="36963" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4921" />
@@ -150,12 +150,12 @@
     <Graphics CenterX="2815.2025899077003" CenterY="938.3004766743345" Width="233.37190996788104" Height="86.98294310239407" ZOrder="36978" FillColor="ffcccc" FontSize="36" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Uniprot-TrEMBL" ID="P0DTD2" />
   </DataNode>
-  <DataNode TextLabel="NFIP2&#x9;" GraphId="be6bb" Type="GeneProduct">
+  <DataNode TextLabel="NFIP2&#09;" GraphId="be6bb" Type="GeneProduct">
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="2238.900453706212" CenterY="1465.1007321000175" Width="215.64630528958926" Height="72.15954037779504" ZOrder="36980" FontSize="36" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q9NV92" />
   </DataNode>
-  <DataNode TextLabel="Oxidative Stress Induced Senescence &#xA;&#xA;" GraphId="a2c85" Type="Pathway">
+  <DataNode TextLabel="Oxidative Stress Induced Senescence &#10;&#10;" GraphId="a2c85" Type="Pathway">
     <BiopaxRef>f50</BiopaxRef>
     <Graphics CenterX="3067.8831038064645" CenterY="2065.2434721701857" Width="575.9775646290609" Height="65.44980956746622" ZOrder="36982" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP3404" />
@@ -186,7 +186,7 @@
     <Graphics CenterX="2231.290736636424" CenterY="1598.1991900605922" Width="233.37190996788104" Height="86.98294310239407" ZOrder="36992" FillColor="ffcccc" FontSize="36" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="NCBI Protein" ID="YP_009725298" />
   </DataNode>
-  <DataNode TextLabel="Glycolysis&#xA;" GraphId="df54e" Type="Pathway">
+  <DataNode TextLabel="Glycolysis&#10;" GraphId="df54e" Type="Pathway">
     <BiopaxRef>d27</BiopaxRef>
     <Graphics CenterX="3070.8261022555894" CenterY="2157.659291262055" Width="221.33711933222918" Height="53.1645569620259" ZOrder="36994" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP5049" />
@@ -201,29 +201,29 @@
     <Graphics CenterX="4119.157327242793" CenterY="1602.8958620756407" Width="238.3146544855772" Height="68.2296281618851" ZOrder="36998" FontWeight="Bold" FontSize="30" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP3549" />
   </DataNode>
-  <DataNode TextLabel="Angiotensin I&#xA;" GraphId="bb17e" Type="Metabolite">
+  <DataNode TextLabel="Angiotensin I&#10;" GraphId="bb17e" Type="Metabolite">
     <BiopaxRef>d27</BiopaxRef>
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="942.6077469898673" CenterY="575.5546811210148" Width="260.4594152908044" Height="60.23985866728617" ZOrder="37003" FontWeight="Bold" FontSize="36" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="2718" />
+    <Xref Database="ChEBI" ID="CHEBI:2718" />
   </DataNode>
-  <DataNode TextLabel="Angiotensin II&#xA;" GraphId="b1993" Type="Metabolite">
+  <DataNode TextLabel="Angiotensin II&#10;" GraphId="b1993" Type="Metabolite">
     <BiopaxRef>d27</BiopaxRef>
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="939.5107005763651" CenterY="749.3099553826181" Width="260.4594152908044" Height="60.23985866728617" ZOrder="37004" FontWeight="Bold" FontSize="36" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="2719" />
+    <Xref Database="ChEBI" ID="CHEBI:2719" />
   </DataNode>
-  <DataNode TextLabel="Angiotensin-(1-9)&#xA;" GraphId="b19e0" Type="Metabolite">
+  <DataNode TextLabel="Angiotensin-(1-9)&#10;" GraphId="b19e0" Type="Metabolite">
     <BiopaxRef>d27</BiopaxRef>
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="1340.0352804532636" CenterY="556.9931962022214" Width="331.6219606555351" Height="60.23985866728617" ZOrder="37005" FontWeight="Bold" FontSize="36" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="80128" />
+    <Xref Database="ChEBI" ID="CHEBI:80128" />
   </DataNode>
-  <DataNode TextLabel="Angiotensin (1-7)&#xA;" GraphId="ebdbe" Type="Metabolite">
+  <DataNode TextLabel="Angiotensin (1-7)&#10;" GraphId="ebdbe" Type="Metabolite">
     <BiopaxRef>d27</BiopaxRef>
     <BiopaxRef>f8f</BiopaxRef>
     <Graphics CenterX="1344.873376010206" CenterY="747.0116597890126" Width="334.83745463526975" Height="60.23985866728617" ZOrder="37006" FontWeight="Bold" FontSize="36" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="55438" />
+    <Xref Database="ChEBI" ID="CHEBI:55438" />
   </DataNode>
   <DataNode TextLabel="NOX1" GraphId="b8a0d" Type="GeneProduct">
     <BiopaxRef>f8f</BiopaxRef>
@@ -1126,21 +1126,21 @@
   <Group GroupId="b0914" GraphId="f2a01" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bbf">
+    <bp:PublicationXref rdf:id="bbf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32353859</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A SARS-CoV-2 protein interaction map reveals targets for drug repurposing</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nature </bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
-      <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gordon DE, &#xD;
+      <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gordon DE, 
  Jang GM, Bouhaddou M, Xu J, Obernier K, White KM, O'Meara MJ, Rezelj VV, Guo JZ, Swaney DL, Tummino TA, Hüttenhain R, Kaake RM, Richards AL, Tutuncuoglu B, Foussard H, Batra J, Haas K, Modak M, Kim M, Haas P, Polacco BJ, Braberg H, Fabius JM, Eckhardt M, Soucheray M, Bennett MJ, Cakir M, McGregor MJ, Li Q, Meyer B, Roesch F, Vallet T, Mac Kain A, Miorin L, Moreno E, Naing ZZC, Zhou Y, Peng S, Shi Y, Zhang Z, Shen W, Kirby IT, Melnyk JE, Chorba JS, Lou K, Dai SA, Barrio-Hernandez I, Memon D, Hernandez-Armenta C, Lyu J, Mathy CJP, Perica T, Pilla KB, Ganesan SJ, Saltzberg DJ, Rakesh R, Liu X, Rosenthal SB, Calviello L, Venkataramanan S, Liboy-Lugo J, Lin Y, Huang XP, Liu Y, Wankowicz SA, Bohn M, Safari M, Ugur FS, Koh C, Savar NS, Tran QD, Shengjuler D, Fletcher SJ, O'Neal MC, Cai Y, Chang JCJ, Broadhurst DJ, Klippsten S, Sharp PP, Wenzell NA, Kuzuoglu-Ozturk D, Wang HY, Trenker R, Young JM, Cavero DA, Hiatt J, Roth TL, Rathore U, Subramanian A, Noack J, Hubert M, Stroud RM, Frankel AD, Rosenberg OS, Verba KA, Agard DA, Ott M, Emerman M, Jura N, von Zastrow M, Verdin E, Ashworth A, Schwartz O, d'Enfert C, Mukherjee S, Jacobson M, Malik HS, Fujimori DG, Ideker T, Craik CS, Floor SN, Fraser JS, Gross JD, Sali A, Roth BL, Ruggero D, Taunton J, Kortemme T, Beltrao P, Vignuzzi M, García-Sastre A, Shokat KM, Shoichet BK, Krogan NJ.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f8f">
+    <bp:PublicationXref rdf:id="f8f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33015593</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitochondria: In the Cross Fire of SARS-CoV-2 and Immunity.</bp:TITLE>
@@ -1152,7 +1152,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Koshiba T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Millet GP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c3b">
+    <bp:PublicationXref rdf:id="c3b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33182073</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Understanding the complexities of SARS-CoV2 infection and its immunology: A road to immune-based therapeutics.</bp:TITLE>
@@ -1160,12 +1160,12 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kumar V</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">long COVID</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080848</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">long COVID</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080848</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d8a">
+    <bp:PublicationXref rdf:id="d8a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32982760</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitochondria Targeted Viral Replication and Survival Strategies-Prospective on SARS-CoV-2.</bp:TITLE>
@@ -1176,7 +1176,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Todkar K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Germain M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b9d">
+    <bp:PublicationXref rdf:id="b9d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33420163</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Host mitochondrial transcriptome response to SARS-CoV-2 in multiple cell models and clinical samples</bp:TITLE>
@@ -1192,7 +1192,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Su- Jeong Kim</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pinchas Cohen</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c78">
+    <bp:PublicationXref rdf:id="c78">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33019591</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Mitochondrial Outer Membrane Protein Tom70-Mediator in Protein Traffic, Membrane Contact Sites and Innate Immunity</bp:TITLE>
@@ -1201,7 +1201,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sebastian Kreimendahl</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Joachim Rassow</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d27">
+    <bp:PublicationXref rdf:id="d27">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33519510</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SARS-CoV-2 Mediated Endothelial Dysfunction: The Potential Role of Chronic Oxidative Stress.</bp:TITLE>
@@ -1212,7 +1212,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dominic A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Le NT</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f50">
+    <bp:PublicationXref rdf:id="f50">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33462671</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The roles of signaling pathways in SARS-CoV-2 infection; lessons learned from SARS-CoV and MERS-CoV.</bp:TITLE>
@@ -1231,17 +1231,17 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ar Gouilh M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baradaran B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oxidative stress response pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000378</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oxidative stress response pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000378</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b4a">
+    <bp:PublicationXref rdf:id="b4a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33182073</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Understanding the complexities of SARS-CoV2 infection and its immunology: A road to immune-based therapeutics.</bp:TITLE>
@@ -1251,4 +1251,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

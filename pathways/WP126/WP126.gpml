@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Fatty acid beta-oxidation 1" Data-Source="WikiPathways" Version="WP126_r118473" Author="[Nsalomonis, MaintBot, Evelo, C.Redfern, Christine Chichester, Timverbruggen, Eweitz, DeSl]" Last-Modified="20210527151810" Organism="Caenorhabditis elegans">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Fatty acid beta-oxidation 1" Data-Source="WikiPathways" Version="WP126_r118473" Author="[Nsalomonis, MaintBot, Evelo, C.Redfern, Christine Chichester, Timverbruggen, Eweitz, DeSl]" Last-Modified="20210527151810" Organism="Caenorhabditis elegans">
   <Comment Source="WikiPathways-description">Molecular mechanisms regulating lipid storage and metabolism.</Comment>
   <Comment Source="GenMAPP notes">Updated from Charles Redfern and Nathan Salomonis, original by Magali Jaillard, Marijke Vermeer, Michiel Adrieans, Ron Schormans and Chris Evelo</Comment>
   <BiopaxRef>d36</BiopaxRef>
   <Graphics BoardWidth="1631.9791631006585" BoardHeight="862.5955233758982" />
   <DataNode TextLabel="(S)-3-Hydroxytetradecanoyl-CoA" GraphId="aa1e9" Type="Metabolite">
     <Graphics CenterX="993.5514018691586" CenterY="427.45689409240805" Width="250.13333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="27466" />
+    <Xref Database="ChEBI" ID="CHEBI:27466" />
   </DataNode>
   <DataNode TextLabel="Dxotetradecanoyl-CoA" GraphId="aadd6" Type="Metabolite">
     <Graphics CenterX="993.5514018691587" CenterY="549.0145264911628" Width="174.93333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -18,27 +18,27 @@
   </DataNode>
   <DataNode TextLabel="Acetyl-CoA" GraphId="c10d6" Type="Metabolite">
     <Graphics CenterX="479.24845663163507" CenterY="661.2523820935055" Width="88.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15351" />
+    <Xref Database="ChEBI" ID="CHEBI:15351" />
   </DataNode>
   <DataNode TextLabel="3-Oxopalmitoyl-CoA" GraphId="c92e4" Type="Metabolite">
     <Graphics CenterX="623.1152647975075" CenterY="540.5721588899161" Width="155.73333333333332" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15491" />
+    <Xref Database="ChEBI" ID="CHEBI:15491" />
   </DataNode>
   <DataNode TextLabel="Lauroyl-CoA" GraphId="cb5cf" Type="Metabolite">
     <Graphics CenterX="1074.454828660436" CenterY="697.2388255565844" Width="98.93333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15521" />
+    <Xref Database="ChEBI" ID="CHEBI:15521" />
   </DataNode>
   <DataNode TextLabel="Palmitoyl-CoA" GraphId="cdbcb" Type="Metabolite">
     <Graphics CenterX="419.7819314641739" CenterY="550.3540903540905" Width="110.93333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15525" />
+    <Xref Database="ChEBI" ID="CHEBI:15525" />
   </DataNode>
   <DataNode TextLabel="Acyl-CoA" GraphId="ce474" Type="Metabolite">
     <Graphics CenterX="419.7819314641746" CenterY="385.24505608617727" Width="74.13333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17984" />
+    <Xref Database="ChEBI" ID="CHEBI:17984" />
   </DataNode>
   <DataNode TextLabel="Glyceraldehyde-3-Phosphate" GraphId="d0642" Type="Metabolite">
     <Graphics CenterX="177.97507788161985" CenterY="502.1297912886694" Width="223.73333333333332" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29052" />
+    <Xref Database="ChEBI" ID="CHEBI:29052" />
   </DataNode>
   <DataNode TextLabel="Trans-Hexadecanoyl-CoA" GraphId="d27c8" Type="Metabolite">
     <Graphics CenterX="623.1152647975074" CenterY="292.1297912886696" Width="197.33333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -46,11 +46,11 @@
   </DataNode>
   <DataNode TextLabel="Dihydroxyacetone Phosphate" GraphId="d376b" Type="Metabolite">
     <Graphics CenterX="177.97507788161988" CenterY="411.9117227528438" Width="227.73333333333332" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16108" />
+    <Xref Database="ChEBI" ID="CHEBI:16108" />
   </DataNode>
   <DataNode TextLabel="3-Oxododexanoyl-CoA" GraphId="d59db" Type="Metabolite">
     <Graphics CenterX="1336.448598130841" CenterY="541.0082959615673" Width="174.93333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="27868" />
+    <Xref Database="ChEBI" ID="CHEBI:27868" />
   </DataNode>
   <DataNode TextLabel="Glycolysis MAPP" GraphId="d6aa6" Type="Pathway">
     <Graphics CenterX="177.97507788161988" CenterY="626.210788173405" Width="166.13333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
@@ -62,7 +62,7 @@
   </DataNode>
   <DataNode TextLabel="L-Glycerol-3-Phosphate" GraphId="db344" Type="Metabolite">
     <Graphics CenterX="177.97507788161985" CenterY="313.49645795533615" Width="184.53333333333333" Height="24.600000000000023" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15978" />
+    <Xref Database="ChEBI" ID="CHEBI:15978" />
   </DataNode>
   <DataNode TextLabel="Decanoyl-CoA" GraphId="e7e5c" Type="Metabolite">
     <Graphics CenterX="1453.031152647975" CenterY="709.2450560861795" Width="111.73333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -70,11 +70,11 @@
   </DataNode>
   <DataNode TextLabel="Acetyl-CoA" GraphId="e88f6" Type="Metabolite">
     <Graphics CenterX="917.320872274143" CenterY="695.6811931578305" Width="88.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15351" />
+    <Xref Database="ChEBI" ID="CHEBI:15351" />
   </DataNode>
   <DataNode TextLabel="Triacylglycerol" GraphId="f0478" Type="Metabolite">
     <Graphics CenterX="297.1028037383183" CenterY="103.8743395752742" Width="116.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17855" />
+    <Xref Database="ChEBI" ID="CHEBI:17855" />
   </DataNode>
   <DataNode TextLabel="See TCA Cycle" GraphId="f1bfc" Type="Pathway">
     <Graphics CenterX="1232.8660436137075" CenterY="823.0955233758982" Width="213.33333333333334" Height="19.0" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
@@ -82,7 +82,7 @@
   </DataNode>
   <DataNode TextLabel="Fatty Acid" GraphId="f39b6" Type="Metabolite">
     <Graphics CenterX="419.78193146417465" CenterY="201.22636449739235" Width="81.33333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="35366" />
+    <Xref Database="ChEBI" ID="CHEBI:35366" />
   </DataNode>
   <DataNode TextLabel="Trans-Tetradex-2-enoyl-CoA" GraphId="f5f35" Type="Metabolite">
     <Graphics CenterX="993.5514018691586" CenterY="291.44443303321776" Width="219.73333333333332" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -90,11 +90,11 @@
   </DataNode>
   <DataNode TextLabel="Acetyl-CoA" GraphId="f72e7" Type="Metabolite">
     <Graphics CenterX="1259.5638629283487" CenterY="713.9054922232516" Width="88.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15351" />
+    <Xref Database="ChEBI" ID="CHEBI:15351" />
   </DataNode>
   <DataNode TextLabel="2-trans-dodecenoyl-CoA" GraphId="f8e23" Type="Metabolite">
     <Graphics CenterX="1336.4485981308408" CenterY="306.9896043727817" Width="188.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15471" />
+    <Xref Database="ChEBI" ID="CHEBI:15471" />
   </DataNode>
   <DataNode TextLabel="See TCA Cycle MAPP" GraphId="f8e95" Type="Pathway">
     <Graphics CenterX="471.28509807949064" CenterY="754.7434984537805" Width="213.33333333333334" Height="19.0" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
@@ -102,11 +102,11 @@
   </DataNode>
   <DataNode TextLabel="(S)-3-Hydroxyhexadecanoyl-CoA" GraphId="f933e" Type="Metabolite">
     <Graphics CenterX="623.1152647975075" CenterY="413.9054922232486" Width="250.93333333333334" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="27402" />
+    <Xref Database="ChEBI" ID="CHEBI:27402" />
   </DataNode>
   <DataNode TextLabel="Myristoyl-CoA" GraphId="f9a04" Type="Metabolite">
     <Graphics CenterX="707.352024922118" CenterY="665.4631246220049" Width="111.73333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15532" />
+    <Xref Database="ChEBI" ID="CHEBI:15532" />
   </DataNode>
   <DataNode TextLabel="(S)-3-Hydroxydodexanonyl-CoA" GraphId="fa6b6" Type="Metabolite">
     <Graphics CenterX="1336.4485981308408" CenterY="426.33539876530534" Width="243.73333333333332" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -114,7 +114,7 @@
   </DataNode>
   <DataNode TextLabel="Glycerol" GraphId="faed6" Type="Metabolite">
     <Graphics CenterX="177.97507788161982" CenterY="210.5721588899157" Width="68.53333333333333" Height="19.2" ZOrder="28672" FontWeight="Bold" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17754" />
+    <Xref Database="ChEBI" ID="CHEBI:17754" />
   </DataNode>
   <DataNode TextLabel="acs-17" GraphId="a11" Type="GeneProduct" GroupRef="d489f">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="acs-17 | fatty Acid CoA Synthetase family" />
@@ -682,17 +682,17 @@
   <Group GroupId="e8f8f" GraphId="e8f8f" Style="Group" />
   <InfoBox CenterX="266.6666666666667" CenterY="706.6666666666666" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid beta degradation pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000738</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid beta degradation pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000738</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d36">
+    <bp:PublicationXref rdf:id="d36">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24058820</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A method for measuring fatty acid oxidation in C. elegans.</bp:TITLE>

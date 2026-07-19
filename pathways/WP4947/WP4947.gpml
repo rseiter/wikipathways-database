@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Nitric oxide metabolism in cystic fibrosis" Data-Source="WikiPathways" Version="WP4947_r118070" Author="[Fehrhart, Eweitz]" Last-Modified="20210524104228" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Nitric oxide metabolism in cystic fibrosis" Data-Source="WikiPathways" Version="WP4947_r118070" Author="[Fehrhart, Eweitz]" Last-Modified="20210524104228" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway describes the NO metabolism in cystic fibrosis (CF) and is based on Figure 1 of Brinkmann et al. 2020.</Comment>
   <BiopaxRef>bc4</BiopaxRef>
   <Graphics BoardWidth="775.0" BoardHeight="580.5" />
@@ -49,7 +49,7 @@
   </DataNode>
   <DataNode TextLabel="L-Arginine" GraphId="a26fb" Type="Metabolite">
     <Graphics CenterX="184.0" CenterY="91.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16467" />
+    <Xref Database="ChEBI" ID="CHEBI:16467" />
   </DataNode>
   <DataNode TextLabel="Carboxyl anhydrase" GraphId="b32f9" Type="GeneProduct">
     <Graphics CenterX="164.125" CenterY="398.75" Width="115.75" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -58,7 +58,7 @@
   <DataNode TextLabel="Nω,Nω- dimethyl- L- arginine" GraphId="bf2cd" Type="Metabolite">
     <Comment>ADMA</Comment>
     <Graphics CenterX="411.625" CenterY="318.25" Width="170.75" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17929" />
+    <Xref Database="ChEBI" ID="CHEBI:17929" />
   </DataNode>
   <DataNode TextLabel="NOS3" GraphId="c5e1f" Type="GeneProduct" GroupRef="d86a5">
     <Graphics CenterX="63.0" CenterY="151.0" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -70,7 +70,7 @@
   </DataNode>
   <DataNode TextLabel="L-arginine residue" GraphId="f4b60" Type="Metabolite">
     <Graphics CenterX="512.0" CenterY="105.0" Width="114.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29952" />
+    <Xref Database="ChEBI" ID="CHEBI:29952" />
   </DataNode>
   <DataNode TextLabel="NO-signaling" GraphId="ffe00" Type="Pathway">
     <Graphics CenterX="63.0" CenterY="186.0" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
@@ -78,29 +78,29 @@
   </DataNode>
   <DataNode TextLabel="Nitric oxide" GraphId="e4879" Type="Metabolite">
     <Graphics CenterX="184.0" CenterY="186.0" Width="90.0" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16480" />
+    <Xref Database="ChEBI" ID="CHEBI:16480" />
   </DataNode>
   <DataNode TextLabel="Nitrogen dioxide" GraphId="e50c1" Type="Metabolite">
     <Graphics CenterX="184.0" CenterY="283.0" Width="90.0" Height="25.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="33101" />
+    <Xref Database="ChEBI" ID="CHEBI:33101" />
   </DataNode>
   <DataNode TextLabel="Nitrooxidanyl" GraphId="cbd81" Type="Metabolite">
     <Graphics CenterX="63.0" CenterY="284.0" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29329" />
+    <Xref Database="ChEBI" ID="CHEBI:29329" />
   </DataNode>
   <DataNode TextLabel="Dimethylamine" GraphId="e1984" Type="Metabolite">
     <Comment>DMA</Comment>
     <Graphics CenterX="413.0" CenterY="414.0" Width="90.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17170" />
+    <Xref Database="ChEBI" ID="CHEBI:17170" />
   </DataNode>
   <DataNode TextLabel="Nω,N'ω-dimethyl-L-arginine" GraphId="f4267" Type="Metabolite">
     <Comment>SDMA</Comment>
     <Graphics CenterX="629.625" CenterY="320.25" Width="170.75" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="25682" />
+    <Xref Database="ChEBI" ID="CHEBI:25682" />
   </DataNode>
   <DataNode TextLabel="Nω,Nω-dimethyl-L-arginine residue" GraphId="bbed3" Type="Metabolite">
     <Graphics CenterX="514.5" CenterY="198.0" Width="199.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61896" />
+    <Xref Database="ChEBI" ID="CHEBI:61896" />
   </DataNode>
   <Interaction GraphId="id1010a2a2">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -275,22 +275,22 @@
   <Group GroupId="d86a5" GraphId="d86a5" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cystic fibrosis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1485</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human Disease Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cystic fibrosis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1485</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human Disease Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nitric oxide mediated signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001220</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nitric oxide mediated signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001220</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bc4">
+    <bp:PublicationXref rdf:id="bc4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32604946</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activated L-Arginine/Nitric Oxide Pathway in Pediatric Cystic Fibrosis and Its Association with Pancreatic Insufficiency, Liver Involvement and Nourishment: An Overview and New Results.</bp:TITLE>
@@ -308,7 +308,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tsikas D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lücke T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a90">
+    <bp:PublicationXref rdf:id="a90">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8074175</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transport and interaction of nitrogen oxides and NO2 with CO2-HCO3- transporters in pancreatic acini.</bp:TITLE>

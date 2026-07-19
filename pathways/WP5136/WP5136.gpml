@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="ALA oxylipin metabolism" Data-Source="WikiPathways" Version="WP5136_r140845" Author="[Lcayer, Mkutmon, AlexanderPico, Khanspers, Eweitz]" Last-Modified="20251029111100" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="ALA oxylipin metabolism" Data-Source="WikiPathways" Version="WP5136_r140845" Author="[Lcayer, Mkutmon, AlexanderPico, Khanspers, Eweitz]" Last-Modified="20251029111100" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Alpha-linolenic acid (ALA) oxylipin metabolism by ALOX5, ALOX15, and cytochrome P450</Comment>
   <BiopaxRef>b6c</BiopaxRef>
   <Graphics BoardWidth="1155.891653120883" BoardHeight="464.02299999999997" />
@@ -9,7 +9,7 @@
   </DataNode>
   <DataNode TextLabel="α-Linolenic acid" GraphId="c5c4d" Type="Metabolite">
     <Graphics CenterX="467.6190476190474" CenterY="121.27777777777774" Width="95.80952380952363" Height="29.444444444444457" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" Color="000099" />
-    <Xref Database="ChEBI" ID="27432" />
+    <Xref Database="ChEBI" ID="CHEBI:27432" />
   </DataNode>
   <DataNode TextLabel="13-OxoOTrE" GraphId="c71b6" Type="Metabolite">
     <Graphics CenterX="467.6186666666667" CenterY="421.52299999999997" Width="120.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -233,7 +233,7 @@
   </Interaction>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ed0">
+    <bp:PublicationXref rdf:id="ed0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5003472</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lipoxygenase from potato tubers. Partial purification and properties of an enzyme that specifically oxygenates the 9-position of linoleic acid.</bp:TITLE>
@@ -242,7 +242,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Galliard T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phillips DR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b6c">
+    <bp:PublicationXref rdf:id="b6c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26374175</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advances in Our Understanding of Oxylipins Derived from Dietary PUFAs.</bp:TITLE>
@@ -254,16 +254,15 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Monirujjaman M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aukema HM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

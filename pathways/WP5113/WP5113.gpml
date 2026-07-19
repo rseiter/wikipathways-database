@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Antiviral and anti-inflammatory effects of Nrf2 on SARS-CoV-2 pathway" Data-Source="WikiPathways" Version="WP5113_r142448" Author="[RTokaai, Eweitz, Mkutmon, NhungP, DeSl, Egonw]" Last-Modified="20260212174330" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Antiviral and anti-inflammatory effects of Nrf2 on SARS-CoV-2 pathway" Data-Source="WikiPathways" Version="WP5113_r142448" Author="[RTokaai, Eweitz, Mkutmon, NhungP, DeSl, Egonw]" Last-Modified="20260212174330" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Antiviral and antihypertensive effects of Nrf2 and its link to SARS-CoV-2 infection.</Comment>
   <Graphics BoardWidth="1914.0" BoardHeight="1168.0" />
   <DataNode TextLabel="GTP" GraphId="c85c6" Type="Metabolite">
@@ -8,7 +8,7 @@
   </DataNode>
   <DataNode TextLabel="CO" GraphId="ceec7" Type="Metabolite">
     <Graphics CenterX="1717.3257357854673" CenterY="330.66946308724823" Width="65.0" Height="18.5" ZOrder="32768" FontWeight="Bold" FontSize="16" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17245" />
+    <Xref Database="ChEBI" ID="CHEBI:17245" />
   </DataNode>
   <DataNode TextLabel="HMOX1" GraphId="dae41" Type="GeneProduct">
     <Graphics CenterX="1572.5" CenterY="254.25" Width="71.0" Height="20.5" ZOrder="32768" FontWeight="Bold" FontSize="16" Valign="Middle" />
@@ -57,7 +57,7 @@
     <Graphics CenterX="643.1079367348395" CenterY="542.0" Width="60.0" Height="32.0" ZOrder="36941" FillColor="ffcccc" FontWeight="Bold" FontSize="16" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Wikidata" ID="Q94647436" />
   </DataNode>
-  <DataNode TextLabel="polymerase&#xA;complex" GraphId="c36fe" Type="Complex" GroupRef="aa8eb">
+  <DataNode TextLabel="polymerase&#10;complex" GraphId="c36fe" Type="Complex" GroupRef="aa8eb">
     <Graphics CenterX="643.1079367348394" CenterY="710.4529134777072" Width="120.13835597953822" Height="42.666062148389464" ZOrder="36943" FontWeight="Bold" FontSize="16" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Complex Portal" ID="CPX-5742" />
   </DataNode>
@@ -188,7 +188,7 @@
   </DataNode>
   <DataNode TextLabel="iron" GraphId="a224a" Type="Metabolite">
     <Graphics CenterX="1843.3786128585261" CenterY="254.25" Width="61.24277428294772" Height="25.985094850951327" ZOrder="37001" FontWeight="Bold" FontSize="16" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29033" />
+    <Xref Database="ChEBI" ID="CHEBI:29033" />
   </DataNode>
   <DataNode TextLabel="GUCY1B2" GraphId="eb4db" Type="GeneProduct" GroupRef="a905a">
     <Graphics CenterX="1717.3257357854675" CenterY="517.3774245790969" Width="90.0" Height="25.0" ZOrder="37004" FontWeight="Bold" FontSize="16" Valign="Middle" />
@@ -220,7 +220,7 @@
   </DataNode>
   <DataNode TextLabel="biliverdin" GraphId="a1389" Type="Metabolite">
     <Graphics CenterX="1582.2222222222222" CenterY="669.7777777777778" Width="87.55555555555566" Height="25.0" ZOrder="37011" FontWeight="Bold" FontSize="16" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17033" />
+    <Xref Database="ChEBI" ID="CHEBI:17033" />
   </DataNode>
   <DataNode TextLabel="NFKBIA" GraphId="e695e" Type="GeneProduct" GroupRef="fa6a5">
     <Graphics CenterX="1395.9354690831553" CenterY="817.2276119403" Width="80.0" Height="20.0" ZOrder="37013" FontWeight="Bold" FontSize="16" Valign="Middle" />
@@ -780,7 +780,7 @@
   <Label TextLabel="RE" GraphId="f9cd5" GroupRef="b5ae4">
     <Graphics CenterX="1341.4561961546658" CenterY="581.1021024319741" Width="45.0" Height="15.0" ZOrder="37024" FillColor="ffffff" FontStyle="Italic" FontSize="15" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="Viral Infection /&#xA;Oxidative stress&#xA;" GraphId="cab5c">
+  <Label TextLabel="Viral Infection /&#10;Oxidative stress&#10;" GraphId="cab5c">
     <Graphics CenterX="990.0" CenterY="99.55555555555554" Width="136.00000000000003" Height="68.88888888888886" ZOrder="37031" FillColor="ffffff" FontWeight="Bold" FontSize="18" Valign="Middle" />
   </Label>
   <Shape GraphId="a6885">
@@ -881,7 +881,7 @@
   <Group GroupId="fada5" GraphId="fdf7f" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc9">
+    <bp:PublicationXref rdf:id="cc9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19617398</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heme oxygenase-1/carbon monoxide: from metabolism to molecular therapy.</bp:TITLE>
@@ -890,7 +890,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ryter SW</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choi AM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bb4">
+    <bp:PublicationXref rdf:id="bb4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28510041</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Keap1-Nrf2 pathway: promising therapeutic target to counteract ROS-mediated damage in cancers and neurodegenerative diseases.</bp:TITLE>
@@ -901,14 +901,14 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Krishnappa G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Padmanabhan B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef8">
+    <bp:PublicationXref rdf:id="ef8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32321524</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emerging SARS-CoV-2 mutation hot spots include a novel RNA-dependent-RNA polymerase variant.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">J Transl Med</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a4a">
+    <bp:PublicationXref rdf:id="a4a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26551702</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dissecting molecular cross-talk between Nrf2 and NF-κB response pathways</bp:TITLE>
@@ -918,33 +918,33 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ponsford AH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sanderson CM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b94">
+    <bp:PublicationXref rdf:id="b94">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32529116</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chemistry and Biology of SARS-CoV-2.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chem</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d8e">
+    <bp:PublicationXref rdf:id="d8e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32283108</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Remdesivir and SARS-CoV-2: Structural requirements at both nsp12 RdRp and nsp14 Exonuclease active-sites.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Antiviral Res</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc7">
+    <bp:PublicationXref rdf:id="cc7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32438371</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure of replicating SARS-CoV-2 polymerase.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nature</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e99">
+    <bp:PublicationXref rdf:id="e99">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16382109</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carbon monoxide: endogenous production, physiological functions, and pharmacological applications.</bp:TITLE>
@@ -953,7 +953,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f6c">
+    <bp:PublicationXref rdf:id="f6c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32711925</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Can Activation of NRF2 Be a Strategy against COVID-19?</bp:TITLE>
@@ -971,21 +971,21 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rojo AI</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dinkova-Kostova AT</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="abf">
+    <bp:PublicationXref rdf:id="abf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32680882</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis for translational shutdown and immune evasion by the Nsp1 protein of SARS-CoV-2.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Science</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c6d">
+    <bp:PublicationXref rdf:id="c6d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20716671</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cGMP-dependent protein kinases and cGMP phosphodiesterases in nitric oxide and cGMP action</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pharmacol Rev.</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2010</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="daa">
+    <bp:PublicationXref rdf:id="daa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20600852</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suppression of NF-kappaB signaling by KEAP1 regulation of IKKbeta activity through autophagic degradation and inhibition of phosphorylation.</bp:TITLE>
@@ -998,7 +998,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Seong JY</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hwang JI</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e46">
+    <bp:PublicationXref rdf:id="e46">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27825853</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nrf2 signaling pathway: Pivotal roles in inflammation.</bp:TITLE>
@@ -1010,7 +1010,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang XJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tang X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da3">
+    <bp:PublicationXref rdf:id="da3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32142651</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SARS-CoV-2 Cell Entry Depends on ACE2 and TMPRSS2 and Is Blocked by a Clinically Proven Protease Inhibitor.</bp:TITLE>
@@ -1030,7 +1030,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Drosten C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pöhlmann S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c5d">
+    <bp:PublicationXref rdf:id="c5d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31967327</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Emerging coronaviruses: Genome structure, replication, and pathogenesis.</bp:TITLE>
@@ -1040,7 +1040,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu Q</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a05">
+    <bp:PublicationXref rdf:id="a05">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16382109</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carbon monoxide: endogenous production, physiological functions, and pharmacological applications.</bp:TITLE>
@@ -1049,7 +1049,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b04">
+    <bp:PublicationXref rdf:id="b04">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33091573</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heme oxygenase-1 modulation: A potential therapeutic target for COVID-19 and associated complications.</bp:TITLE>
@@ -1059,7 +1059,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wasan H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reeta KH.</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef1">
+    <bp:PublicationXref rdf:id="ef1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29737559</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The role of Nrf2 transcription factor in viral infection.</bp:TITLE>
@@ -1069,7 +1069,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nahad MP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Faghihloo E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ee2">
+    <bp:PublicationXref rdf:id="ee2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32277040</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structure of the RNA-dependent RNA polymerase from COVID-19 virus.</bp:TITLE>
@@ -1104,12 +1104,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lou Z</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rao Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nuclear factor, erythroid 2 like 2 signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000369</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nuclear factor, erythroid 2 like 2 signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000369</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b5d">
+    <bp:PublicationXref rdf:id="b5d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20457564</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The nuclear factor NF-kappaB pathway in inflammation
@@ -1119,4 +1119,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

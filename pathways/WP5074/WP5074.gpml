@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Kallmann syndrome" Data-Source="WikiPathways" Version="WP5074_r20260614072900" Author="[Mtkerkhofs, Fehrhart, Egonw, Eweitz, AlexanderPico, Larsgw]" Last-Modified="20260614072900" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Kallmann syndrome" Data-Source="WikiPathways" Version="WP5074_r20260614072900" Author="[Mtkerkhofs, Fehrhart, Egonw, Eweitz, AlexanderPico, Larsgw]" Last-Modified="20260614072900" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Pathway for Kallmann's Syndrome, linking various proteins to phenotypes related to the syndrome.</Comment>
   <BiopaxRef>da1</BiopaxRef>
   <Graphics BoardWidth="2459.416843446774" BoardHeight="1237.1643878729974" />
@@ -25,7 +25,7 @@
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="aa177" Type="Metabolite">
     <Graphics CenterX="1634.0190209924076" CenterY="375.34538266900483" Width="42.0584415584416" Height="16.08441558441597" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="30616" />
+    <Xref Database="ChEBI" ID="CHEBI:30616" />
   </DataNode>
   <DataNode TextLabel="PLXND1" GraphId="ad2b7" Type="GeneProduct">
     <Graphics CenterX="1457.6819407008052" CenterY="789.3620844564268" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -147,7 +147,7 @@
     <Graphics CenterX="754.8802913534153" CenterY="64.81862526383345" Width="103.92188106523528" Height="41.86875242609375" ZOrder="32778" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000100146" />
   </DataNode>
-  <DataNode TextLabel="Voice breaks&#xA;Growth of muscle tissue&#xA;Enlargement of genitalia&#xA;Facial, pubic &amp; axiliary hair" GraphId="d0071">
+  <DataNode TextLabel="Voice breaks&#10;Growth of muscle tissue&#10;Enlargement of genitalia&#10;Facial, pubic &amp; axiliary hair" GraphId="d0071">
     <Graphics CenterX="730.8571172671044" CenterY="1120.0988441229986" Width="153.6537874999999" Height="77.79239999999943" ZOrder="32784" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -207,7 +207,7 @@
     <Graphics CenterX="848.2096797671016" CenterY="970.8153566230002" Width="90.0" Height="25.0" ZOrder="32834" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:17347" />
   </DataNode>
-  <DataNode TextLabel="Broadening of hips&#xA;Menstruation begins&#xA;Development of breasts&#xA;Pubic &amp; axiliary hair" GraphId="f44ec">
+  <DataNode TextLabel="Broadening of hips&#10;Menstruation begins&#10;Development of breasts&#10;Pubic &amp; axiliary hair" GraphId="f44ec">
     <Graphics CenterX="1203.3181610170984" CenterY="1118.2755847479982" Width="161.68860000000058" Height="79.00790624999965" ZOrder="32838" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -933,13 +933,13 @@
   <Shape GraphId="ea170">
     <Graphics CenterX="178.13062579071865" CenterY="145.95783338762934" Width="317.57125158143737" Height="167.23066677525827" ZOrder="16384" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Proliferation&#xA;Differentiation" GraphId="dd28d">
+  <Shape TextLabel="Proliferation&#10;Differentiation" GraphId="dd28d">
     <Graphics CenterX="1723.2077705658103" CenterY="973.4779930411647" Width="98.80952380952375" Height="50.79020899899242" ZOrder="16386" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Proliferation&#xA;Survival" GraphId="c4da9">
+  <Shape TextLabel="Proliferation&#10;Survival" GraphId="c4da9">
     <Graphics CenterX="1600.2007486381065" CenterY="967.7476065952334" Width="79.76190476190496" Height="39.32943610712765" ZOrder="16388" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Proliferation&#xA;Differentiation&#xA;Survival&#xA;Cytoskeletal organization&#xA;Migration" GraphId="fe406">
+  <Shape TextLabel="Proliferation&#10;Differentiation&#10;Survival&#10;Cytoskeletal organization&#10;Migration" GraphId="fe406">
     <Graphics CenterX="2043.1471044314656" CenterY="1025.6321872916649" Width="168.64703759542164" Height="77.79240000000075" ZOrder="16390" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
   <Shape TextLabel="Pituitary gland" GraphId="f4801">
@@ -991,7 +991,7 @@
   <Group GroupId="b3d9a" GraphId="ff58e" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e98">
+    <bp:PublicationXref rdf:id="e98">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32273485</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">&lt;i&gt;Neurog2&lt;/i&gt;Acts as a Classical Proneural Gene in the Ventromedial Hypothalamus and Is Required for the Early Phase of Neurogenesis.</bp:TITLE>
@@ -1002,12 +1002,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schuurmans C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kurrasch DM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="baa">
+    <bp:PublicationXref rdf:id="baa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17054399</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kallmann syndrome: mutations in the genes encoding prokineticin-2 and prokineticin receptor-2.</bp:TITLE>
@@ -1032,12 +1032,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Young J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hardelin JP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kallmann syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3614</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kallmann syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3614</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a1d">
+    <bp:PublicationXref rdf:id="a1d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21664428</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of fibroblast growth factor (FGF) signaling in the neuroendocrine control of human reproduction.</bp:TITLE>
@@ -1047,7 +1047,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dwyer A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pitteloud N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fca">
+    <bp:PublicationXref rdf:id="fca">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23596439</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PROK2/PROKR2 Signaling and Kallmann Syndrome.</bp:TITLE>
@@ -1056,14 +1056,14 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DodÃ© C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rondard P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a26">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
-      <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:DB>
+    <bp:PublicationXref rdf:id="a26">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FGFR1c:KAL1 [plasma membrane]</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reactome R-HSA-5654346.1</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bda">
+    <bp:PublicationXref rdf:id="bda">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29186351</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reactome diagram viewer: data structures and strategies to boost performance</bp:TITLE>
@@ -1071,7 +1071,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2018</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fabregat A, Sidiropoulos K, Viteri G, Marin-Garcia P, Ping P, Stein L, DÃ‰ustachio P, Hermjakob H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b79">
+    <bp:PublicationXref rdf:id="b79">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15863030</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cellular signaling by fibroblast growth factor receptors.</bp:TITLE>
@@ -1081,7 +1081,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lax I</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schlessinger J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a56">
+    <bp:PublicationXref rdf:id="a56">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25985275</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dysfunctional SEMA3E signaling underlies gonadotropin-releasing hormone neuron deficiency in Kallmann syndrome.</bp:TITLE>
@@ -1098,7 +1098,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mann F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ruhrberg C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da1">
+    <bp:PublicationXref rdf:id="da1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26411921</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Functional Insights into Chromatin Remodelling from Studies on CHARGE Syndrome.</bp:TITLE>
@@ -1109,4 +1109,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

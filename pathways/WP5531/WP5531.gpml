@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="AKT signaling and ARTD family members" Data-Source="WikiPathways" Version="WP5531_r140843" Author="[Eweitz, Ash iyer]" Last-Modified="20251029110921" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="AKT signaling and ARTD family members" Data-Source="WikiPathways" Version="WP5531_r140843" Author="[Eweitz, Ash iyer]" Last-Modified="20251029110921" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">There are only a few conflicting findings regarding the regulation of ARTD family members by AKT signaling. In one type of astrocyte, seizure induction increased both PARP1 levels and enzymatic activity, whereas in another type, seizures resulted in a decrease in PARP1 and its activity. In both scenarios, inhibiting AKT signaling reduced PARP1 protein levels and activity. This suggests that AKT may play a role in promoting PARP1 expression and signaling.
 
 Inspired by figure 5 in [Boehi et al. (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8560908/#Sec22).</Comment>
@@ -59,7 +59,7 @@ Inspired by figure 5 in [Boehi et al. (2021)](https://pmc.ncbi.nlm.nih.gov/artic
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="f6cfb" Type="Metabolite">
     <Graphics CenterX="829.0" CenterY="602.0" Width="60.0" Height="20.0" ZOrder="32794" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15422" />
+    <Xref Database="ChEBI" ID="CHEBI:15422" />
   </DataNode>
   <DataNode TextLabel="TSC2" GraphId="df921" Type="GeneProduct" GroupRef="b570f">
     <Graphics CenterX="672.0" CenterY="391.0" Width="60.0" Height="20.0" ZOrder="32796" FontSize="12" Valign="Middle" />
@@ -475,7 +475,7 @@ Inspired by figure 5 in [Boehi et al. (2021)](https://pmc.ncbi.nlm.nih.gov/artic
   <Label TextLabel="Non-enzymatic / unknown" GraphId="be188">
     <Graphics CenterX="811.0" CenterY="63.0" Width="150.0" Height="25.0" ZOrder="33908" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="ARTD family members&#xA;and signaling pathways" GraphId="b5cf8">
+  <Label TextLabel="ARTD family members&#10;and signaling pathways" GraphId="b5cf8">
     <Graphics CenterX="193.0" CenterY="55.0" Width="150.0" Height="40.0" ZOrder="33915" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Shape GraphId="f886c">
@@ -509,12 +509,12 @@ Inspired by figure 5 in [Boehi et al. (2021)](https://pmc.ncbi.nlm.nih.gov/artic
   <Group GroupId="be90f" GraphId="f30be" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c0a">
+    <bp:PublicationXref rdf:id="c0a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34725336</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interplay between ADP-ribosyltransferases and essential cell signaling pathways controls cellular responses.</bp:TITLE>
@@ -526,4 +526,3 @@ Inspired by figure 5 in [Boehi et al. (2021)](https://pmc.ncbi.nlm.nih.gov/artic
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

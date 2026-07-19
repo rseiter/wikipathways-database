@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Folic acid biosynthesis" Data-Source="WikiPathways" Version="WP555_r140575" Author="[J.Heckman, MaintBot, Christine Chichester, Egonw, DeSl, Khanspers]" Last-Modified="20250915180610" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Folic acid biosynthesis" Data-Source="WikiPathways" Version="WP555_r140575" Author="[J.Heckman, MaintBot, Christine Chichester, Egonw, DeSl, Khanspers]" Last-Modified="20250915180610" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Folic acid biosynthesis metabolism, based on corresponding BioCyc / SGD pathways.</Comment>
   <BiopaxRef>fa5</BiopaxRef>
   <Graphics BoardWidth="990.6666666666666" BoardHeight="1161.5534458509137" />
@@ -39,7 +39,7 @@
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="b06a8" Type="Metabolite">
     <Graphics CenterX="669.0" CenterY="649.0" Width="48.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456215" />
+    <Xref Database="ChEBI" ID="CHEBI:456215" />
   </DataNode>
   <DataNode TextLabel="3.6.1.67" GraphId="b784d" Type="GeneProduct">
     <Graphics CenterX="811.0" CenterY="242.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -101,7 +101,7 @@
   </DataNode>
   <DataNode TextLabel="(7,8-dihydropterin-6-yl)methyl diphosphate" GraphId="e44c7" Type="Metabolite">
     <Graphics CenterX="732.0" CenterY="690.0" Width="238.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="73083" />
+    <Xref Database="ChEBI" ID="CHEBI:73083" />
   </DataNode>
   <DataNode TextLabel="D-erythro-7,8-dihydroneopterin" GraphId="ea6fc" Type="Metabolite">
     <Graphics CenterX="732.0" CenterY="470.75" Width="198.25" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -109,7 +109,7 @@
   </DataNode>
   <DataNode TextLabel="7,8-dihydrofolate monoglutamate" GraphId="eb2ba" Type="Metabolite">
     <Graphics CenterX="574.3593530239107" CenterY="954.0" Width="190.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57451" />
+    <Xref Database="ChEBI" ID="CHEBI:57451" />
   </DataNode>
   <DataNode TextLabel="pyrophosphate" GraphId="eb9" Type="Metabolite" GroupRef="a55cf">
     <Graphics CenterX="659.5833333333334" CenterY="275.0" Width="85.16666666666674" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -140,9 +140,9 @@
     <Graphics CenterX="326.875" CenterY="723.75" Width="109.75" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:17836" />
   </DataNode>
-  <DataNode TextLabel="6-(hydroxymethyl)-7,8-dihydropterin&#x9;" GraphId="fc2f3" Type="Metabolite">
+  <DataNode TextLabel="6-(hydroxymethyl)-7,8-dihydropterin&#09;" GraphId="fc2f3" Type="Metabolite">
     <Graphics CenterX="732.0" CenterY="565.0" Width="214.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="44841" />
+    <Xref Database="ChEBI" ID="CHEBI:44841" />
   </DataNode>
   <DataNode TextLabel="3.6.1" GraphId="fe2df" Type="GeneProduct">
     <Graphics CenterX="821.0" CenterY="402.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -467,23 +467,22 @@
   <Group GroupId="b729d" GraphId="f50bd" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fa5">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="fa5">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">folate biosynthesis II</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-45</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pathway of folate cycle/metabolism</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000140</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pathway of folate cycle/metabolism</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000140</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

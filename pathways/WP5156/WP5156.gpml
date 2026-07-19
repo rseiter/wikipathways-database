@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="SARS-CoV-2 replication organelle formation" Data-Source="WikiPathways" Version="WP5156_r137337" Author="[NhungP, Eweitz, Egonw, Mkutmon]" Last-Modified="20250301192213" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="SARS-CoV-2 replication organelle formation" Data-Source="WikiPathways" Version="WP5156_r137337" Author="[NhungP, Eweitz, Egonw, Mkutmon]" Last-Modified="20250301192213" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Components of the class III PI3K complex is speculated to promote SARS-CoV-2 replication. PI3P and DFCP1 contribute to the formation of double membrane vesicles needed for viral replication. Nsp3 protein from SARS-CoV 2 stimulates the accumulation of PI3P.</Comment>
   <BiopaxRef>fd8</BiopaxRef>
   <Graphics BoardWidth="1103.0" BoardHeight="408.0" />
@@ -8,7 +8,7 @@
     <Graphics CenterX="393.75" CenterY="108.25" Width="62.5" Height="30.5" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q14457" />
   </DataNode>
-  <DataNode TextLabel="VPS15&#x9;" GraphId="ee422" Type="Protein" GroupRef="ae28e">
+  <DataNode TextLabel="VPS15&#09;" GraphId="ee422" Type="Protein" GroupRef="ae28e">
     <Graphics CenterX="457.75" CenterY="77.75" Width="62.5" Height="30.5" ZOrder="32769" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q99570" />
   </DataNode>
@@ -26,7 +26,7 @@
   </DataNode>
   <DataNode TextLabel="PI3P" GraphId="cff8b" Type="Metabolite">
     <Graphics CenterX="584.75" CenterY="121.75" Width="62.5" Height="30.5" ZOrder="32773" FontSize="12" Valign="Middle" />
-    <Xref Database="ChEBI" ID="26034" />
+    <Xref Database="ChEBI" ID="CHEBI:26034" />
   </DataNode>
   <DataNode TextLabel="DFCP1" GraphId="d63a7" Type="Protein">
     <Graphics CenterX="692.75" CenterY="120.75" Width="62.5" Height="30.5" ZOrder="32774" FontSize="12" Valign="Middle" />
@@ -107,7 +107,7 @@
   <Label TextLabel="Class III PI3K complex" GraphId="f9d56">
     <Graphics CenterX="424.5" CenterY="27.0" Width="151.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Double membrane vesicles&#xA;for viral replication" GraphId="ff72f">
+  <Label TextLabel="Double membrane vesicles&#10;for viral replication" GraphId="ff72f">
     <Graphics CenterX="976.5" CenterY="122.0" Width="193.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="ER" GraphId="b6e9c">
@@ -139,7 +139,7 @@
   <Group GroupId="ae28e" GraphId="aa91d" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fd8">
+    <bp:PublicationXref rdf:id="fd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34788596</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Contribution of autophagy machinery factors to HCV and SARS-CoV-2 replication organelle formation.</bp:TITLE>
@@ -154,22 +154,20 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tabata K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bartenschlager R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">COVID-19</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080600</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">infectious disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001028</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">infectious disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001028</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-
-

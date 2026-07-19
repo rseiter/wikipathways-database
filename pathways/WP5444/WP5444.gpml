@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Acetaminophen in analgesia and antipyresis" Data-Source="WikiPathways" Version="WP5444_r140853" Author="[Eweitz]" Last-Modified="20251029235726" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Acetaminophen in analgesia and antipyresis" Data-Source="WikiPathways" Version="WP5444_r140853" Author="[Eweitz]" Last-Modified="20251029235726" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Plausible mechanisms of action for the pain-relieving and fever-reducing effects of acetaminophen, also known as paracetemol, Tylenol, or panadol.  This is based on Figure 2 of https://doi.org/10.1111/1440-1681.13392.</Comment>
   <BiopaxRef>f30</BiopaxRef>
   <Graphics BoardWidth="954.0" BoardHeight="626.0" />
   <DataNode TextLabel="GABA" GraphId="d2c45" Type="Metabolite">
     <Graphics CenterX="255.0" CenterY="510.0" Width="60.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16865" />
+    <Xref Database="ChEBI" ID="CHEBI:16865" />
   </DataNode>
   <DataNode TextLabel="HTR1A" GraphId="e1d8f" Type="GeneProduct" GroupRef="c1de1">
     <Comment>"HT-5" per main source; specified as "5-HT1A" (officially HTR1A) in PMID 15777873 cited in main source.</Comment>
@@ -15,7 +15,7 @@
   </DataNode>
   <DataNode TextLabel="Acetaminophen" GraphId="a2b74" Type="Metabolite">
     <Graphics CenterX="363.0" CenterY="83.0" Width="100.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="46195" />
+    <Xref Database="ChEBI" ID="CHEBI:46195" />
   </DataNode>
   <DataNode TextLabel="Antipyresis" GraphId="a55e7">
     <Graphics CenterX="74.0" CenterY="252.0" Width="90.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="008888" />
@@ -32,12 +32,12 @@
   </DataNode>
   <DataNode TextLabel="CB1" GraphId="d61eb" Type="Metabolite">
     <Graphics CenterX="255.0" CenterY="477.0" Width="60.0" Height="25.0" ZOrder="32782" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="73416" />
+    <Xref Database="ChEBI" ID="CHEBI:73416" />
   </DataNode>
   <DataNode TextLabel="1,4-benzoquinone" GraphId="d2832" Type="Metabolite" GroupRef="a6e51">
     <Comment>"p-BQ, benzoquinone" per source (DOI: 10.1111/1440-1681.13392)</Comment>
     <Graphics CenterX="644.0" CenterY="209.0" Width="110.0" Height="25.0" ZOrder="32784" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16509" />
+    <Xref Database="ChEBI" ID="CHEBI:16509" />
   </DataNode>
   <DataNode TextLabel="PTGS2" GraphId="f812b" Type="GeneProduct">
     <Comment>"COX2" per source</Comment>
@@ -48,15 +48,15 @@
     <Graphics CenterX="377.0" CenterY="179.0" Width="60.0" Height="25.0" ZOrder="32788" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000117480" />
   </DataNode>
-  <DataNode TextLabel="Endocannabinoid&#xA;degradation" GraphId="ad26a">
+  <DataNode TextLabel="Endocannabinoid&#10;degradation" GraphId="ad26a">
     <Graphics CenterX="143.5" CenterY="306.0" Width="110.0" Height="40.0" ZOrder="32790" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="008888" />
     <Xref Database="Wikidata" ID="" />
   </DataNode>
-  <DataNode TextLabel="Endocannabinoid&#xA;reuptake" GraphId="c4e80">
+  <DataNode TextLabel="Endocannabinoid&#10;reuptake" GraphId="c4e80">
     <Graphics CenterX="284.0" CenterY="307.0" Width="110.0" Height="40.0" ZOrder="32792" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="008888" />
     <Xref Database="Wikidata" ID="" />
   </DataNode>
-  <DataNode TextLabel="Endocannabinoid&#xA;concentration&#xA;(anandimade and 2-AG)" GraphId="aee30">
+  <DataNode TextLabel="Endocannabinoid&#10;concentration&#10;(anandimade and 2-AG)" GraphId="aee30">
     <Graphics CenterX="143.5" CenterY="391.0" Width="140.0" Height="50.0" ZOrder="32794" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="008888" />
     <Xref Database="Wikidata" ID="" />
   </DataNode>
@@ -114,7 +114,7 @@
   <DataNode TextLabel="NAPQI" GraphId="e857d" Type="Metabolite" GroupRef="a6e51">
     <Comment>"p-BQ, benzoquinone" per source (DOI: 10.1111/1440-1681.13392)</Comment>
     <Graphics CenterX="644.0" CenterY="177.0" Width="60.0" Height="25.0" ZOrder="32895" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29132" />
+    <Xref Database="ChEBI" ID="CHEBI:29132" />
   </DataNode>
   <Interaction GraphId="idcfe5d4f7">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -337,7 +337,7 @@
   <Label TextLabel="?" GraphId="a9192">
     <Graphics CenterX="768.0" CenterY="453.0" Width="40.0" Height="25.0" ZOrder="32892" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Descending&#xA;serotonergic&#xA;fibers" GraphId="ec9ba">
+  <Label TextLabel="Descending&#10;serotonergic&#10;fibers" GraphId="ec9ba">
     <Graphics CenterX="540.0" CenterY="489.0" Width="80.0" Height="40.0" ZOrder="32894" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Shape GraphId="d387d">
@@ -396,27 +396,27 @@
   <Group GroupId="e0b4e" GraphId="f20e9" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GABAergic neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000617</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GABAergic neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000617</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">serotonergic neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000850</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">serotonergic neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000850</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paracetamol drug pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001524</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paracetamol drug pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001524</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b87">
+    <bp:PublicationXref rdf:id="b87">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15777873</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spinal 5-HT1A receptors differentially influence nociceptive processing according to the nature of the noxious stimulus in rats: effect of WAY-100635 on the antinociceptive activities of paracetamol, venlafaxine and 5-HT.</bp:TITLE>
@@ -428,28 +428,28 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alloui A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eschalier A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">drug pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000754</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">drug pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000754</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paracetamol response pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001526</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">paracetamol response pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001526</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f30">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="f30">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paracetamol - An old drug with new mechanisms of action.</bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021</bp:YEAR>
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paracetamol - An old drug with new mechanisms of action.</bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2021</bp:YEAR>
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paracetamol - An old drug with new mechanisms of action.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clin Exp Pharmacol Physiol</bp:SOURCE>
@@ -470,4 +470,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

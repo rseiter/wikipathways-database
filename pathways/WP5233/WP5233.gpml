@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Arsenic metabolism and reactive oxygen species generation" Data-Source="WikiPathways" Version="WP5233_r139842" Author="[ZDLech, Egonw, Fehrhart, Mkutmon, Eweitz]" Last-Modified="20250708041506" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Arsenic metabolism and reactive oxygen species generation" Data-Source="WikiPathways" Version="WP5233_r139842" Author="[ZDLech, Egonw, Fehrhart, Mkutmon, Eweitz]" Last-Modified="20250708041506" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway represents the arsenic-induced ROS formation which may lead to carcinogenic effects. </Comment>
   <BiopaxRef>e10</BiopaxRef>
   <Graphics BoardWidth="1681.0" BoardHeight="915.0931677018633" />
   <DataNode TextLabel="ROS" GraphId="a0111" Type="Metabolite">
     <Graphics CenterX="1513.6520825721584" CenterY="667.7475337961273" Width="65.71739130434806" Height="42.42546583850956" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="MMA (V)" GraphId="a54af" Type="Metabolite">
     <Graphics CenterX="692.3004201680673" CenterY="280.6995798319328" Width="73.5" Height="45.14285714285734" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -45,7 +45,7 @@
   </DataNode>
   <DataNode TextLabel="O2·–" GraphId="c9834" Type="Metabolite">
     <Graphics CenterX="1309.9495798319329" CenterY="346.3508403361344" Width="73.5" Height="45.14285714285734" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18421" />
+    <Xref Database="ChEBI" ID="CHEBI:18421" />
   </DataNode>
   <DataNode TextLabel="VDAC1" GraphId="cd522" Type="GeneProduct">
     <Graphics CenterX="1309.9495798319326" CenterY="562.4098465473159" Width="78.13975155279482" Height="47.08385093167749" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -109,7 +109,7 @@
   </DataNode>
   <DataNode TextLabel="H₂O₂" GraphId="f9c5b" Type="Metabolite">
     <Graphics CenterX="1412.75" CenterY="436.0504201680672" Width="73.5" Height="45.14285714285734" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16240" />
+    <Xref Database="ChEBI" ID="CHEBI:16240" />
   </DataNode>
   <DataNode TextLabel="AS3MT" GraphId="fcacc" Type="GeneProduct">
     <Graphics CenterX="540.6799771190514" CenterY="235.3345338135233" Width="82.34743128020041" Height="39.316239316237414" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -149,11 +149,11 @@
   </DataNode>
   <DataNode TextLabel="O₂·–" GraphId="db7a9" Type="Metabolite">
     <Graphics CenterX="1309.9495798319329" CenterY="626.3004201680673" Width="73.5" Height="45.14285714285734" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18421" />
+    <Xref Database="ChEBI" ID="CHEBI:18421" />
   </DataNode>
   <DataNode TextLabel="H₂O₂" GraphId="db926" Type="Metabolite">
     <Graphics CenterX="1309.9495798319326" CenterY="715.0504201680673" Width="73.5" Height="45.14285714285734" ZOrder="32780" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16240" />
+    <Xref Database="ChEBI" ID="CHEBI:16240" />
   </DataNode>
   <Interaction GraphId="id1d5e9ef6">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -423,17 +423,17 @@
   <Group GroupId="eecac" GraphId="cd636" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:162</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:162</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e10">
+    <bp:PublicationXref rdf:id="e10">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21321970</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arsenic: toxicity, oxidative stress and human disease.</bp:TITLE>
@@ -450,4 +450,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

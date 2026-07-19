@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="10q22q23 copy number variation" Data-Source="WikiPathways" Version="WP5402_r140041" Author="[Fehrhart, Pklemmer, Eweitz, Egonw]" Last-Modified="20250720041232" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="10q22q23 copy number variation" Data-Source="WikiPathways" Version="WP5402_r140041" Author="[Fehrhart, Pklemmer, Eweitz, Egonw]" Last-Modified="20250720041232" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">10q22q23 copy number variation syndrome is a rare genetic syndrome caused by a deletion or duplication in the region 10q22q23 of chromosome 10. The exact position (chr10:82,045,472-88,931,651, GRCh37) was taken from Kirov et al. 2014 and literature cited there. Patients usually suffer from developmental delay and psychiatric disorders as well as facial dyspmorphisms, and cardiac abnormalities. </Comment>
   <Graphics BoardWidth="1629.9555923067478" BoardHeight="978.9716913716352" />
   <DataNode TextLabel="LINC00858" Type="GeneProduct">
@@ -77,7 +77,7 @@
   </DataNode>
   <DataNode TextLabel="L-glutamate" GraphId="acdae" Type="Metabolite">
     <Graphics CenterX="1343.3259626771182" CenterY="790.78650618645" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29985" />
+    <Xref Database="ChEBI" ID="CHEBI:29985" />
   </DataNode>
   <DataNode TextLabel="PDS5A" GraphId="adc8e" Type="GeneProduct" GroupRef="bc4af">
     <Graphics CenterX="616.9755249073329" CenterY="707.1535025758931" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -162,7 +162,7 @@
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="cc1b4" Type="Metabolite" GroupRef="afd70">
     <Graphics CenterX="58.68421052631581" CenterY="263.0717703349284" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="30616" />
+    <Xref Database="ChEBI" ID="CHEBI:30616" />
   </DataNode>
   <DataNode TextLabel="RAD21" GraphId="d1315" Type="GeneProduct" GroupRef="c76a3">
     <Graphics CenterX="616.9755249073329" CenterY="936.4716913716352" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -170,7 +170,7 @@
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="d1d7f" Type="Metabolite" GroupRef="afd70">
     <Graphics CenterX="58.68421052631581" CenterY="288.07177033492843" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="MAT1A" GraphId="d23d8" Type="GeneProduct">
     <Graphics CenterX="184.12999281420315" CenterY="127.0468206011175" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -178,7 +178,7 @@
   </DataNode>
   <DataNode TextLabel="L-methionine" GraphId="d2dff" Type="Metabolite" GroupRef="afd70">
     <Graphics CenterX="58.68421052631581" CenterY="313.0717703349285" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57844" />
+    <Xref Database="ChEBI" ID="CHEBI:57844" />
   </DataNode>
   <DataNode TextLabel="DYDC2" GraphId="d4a7f" Type="GeneProduct">
     <Graphics CenterX="553.3202296260274" CenterY="127.0468206011175" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -265,7 +265,7 @@
   </DataNode>
   <DataNode TextLabel="2-oxoglutarate" GraphId="e9319" Type="Metabolite">
     <Graphics CenterX="1478.3259626771182" CenterY="790.78650618645" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16810" />
+    <Xref Database="ChEBI" ID="CHEBI:16810" />
   </DataNode>
   <DataNode TextLabel="AFG3L2" GraphId="ed7b6" Type="GeneProduct">
     <Graphics CenterX="1082.9631761146154" CenterY="267.7165354330707" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -343,15 +343,15 @@
   </DataNode>
   <DataNode TextLabel="Diphosphate" GraphId="c5fa2" Type="Metabolite" GroupRef="d6270">
     <Graphics CenterX="202.13177830941015" CenterY="263.5023923444977" Width="90.0" Height="25.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="33019" />
+    <Xref Database="ChEBI" ID="CHEBI:33019" />
   </DataNode>
   <DataNode TextLabel="Phosphate" GraphId="d5094" Type="Metabolite" GroupRef="d6270">
     <Graphics CenterX="202.13177830941015" CenterY="288.50239234449776" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="43474" />
+    <Xref Database="ChEBI" ID="CHEBI:43474" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="b1746" Type="Metabolite" GroupRef="d6270">
     <Graphics CenterX="232.0480462519953" CenterY="313.5023923444977" Width="149.83253588516757" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="DYDC1" Type="GeneProduct" GroupRef="a6c19">
     <Graphics CenterX="436.3516746411483" CenterY="267.47607655502304" Width="80.0" Height="20.0" ZOrder="32773" FontSize="12" Valign="Middle" />
@@ -795,14 +795,14 @@
   <Label TextLabel="Unknown function" GraphId="ba677">
     <Graphics CenterX="553.320229626028" CenterY="195.21531100478472" Width="97.63157894736925" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Unknown function&#xA;possibly involved in&#xA;T-cell signaling" GraphId="d2d6d">
+  <Label TextLabel="Unknown function&#10;possibly involved in&#10;T-cell signaling" GraphId="d2d6d">
     <BiopaxRef>b1f</BiopaxRef>
     <Graphics CenterX="904.923" CenterY="250.69899654439146" Width="133.03827751196133" Height="51.73444976076564" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="chr10:88,931,651&#xA;" GraphId="db1d9">
+  <Label TextLabel="chr10:88,931,651&#10;" GraphId="db1d9">
     <Graphics CenterX="1536.1143072924413" CenterY="550.2071312266526" Width="102.38705738705738" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="chr10:82,045,472&#xA;&#xA;" GraphId="f3820">
+  <Label TextLabel="chr10:82,045,472&#10;&#10;" GraphId="f3820">
     <Graphics CenterX="166.056166056166" CenterY="91.57509157509155" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="Unknown function" GraphId="e941f">
@@ -811,7 +811,7 @@
   <Label TextLabel="dark" GraphId="d253d">
     <Graphics CenterX="99.89551431254849" CenterY="708.0457654457083" Width="90.0" Height="25.0" ZOrder="32779" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Unknown function&#xA;likely microtubule&#xA;binding" GraphId="ac4da">
+  <Label TextLabel="Unknown function&#10;likely microtubule&#10;binding" GraphId="ac4da">
     <Graphics CenterX="348.31218097921476" CenterY="672.629098779043" Width="119.0" Height="45.5" ZOrder="32780" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Unknown function" GraphId="b68fc">
@@ -829,7 +829,7 @@
   <Group GroupId="e9b7b" GraphId="fd6d0" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac9">
+    <bp:PublicationXref rdf:id="ac9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">36321428</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TMBIM5 is the Ca(2+) /H(+) antiporter of mammalian mitochondria.</bp:TITLE>
@@ -851,7 +851,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Indiveri C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nowikovsky K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ed8">
+    <bp:PublicationXref rdf:id="ed8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26686862</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TspanC8 tetraspanins differentially regulate the cleavage of ADAM10 substrates, Notch activation and ADAM10 membrane compartmentalization.</bp:TITLE>
@@ -867,7 +867,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Milhiet PE</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rubinstein E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab5">
+    <bp:PublicationXref rdf:id="ab5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28900043</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A natural ligand for the orphan receptor GPR15 modulates lymphocyte recruitment to epithelia.</bp:TITLE>
@@ -903,7 +903,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Seuwen K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bassilana F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d91">
+    <bp:PublicationXref rdf:id="d91">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10391924</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cypher, a striated muscle-restricted PDZ and LIM domain-containing protein, binds to alpha-actinin-2 and protein kinase C.</bp:TITLE>
@@ -914,7 +914,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Martone ME</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef5">
+    <bp:PublicationXref rdf:id="ef5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19951071</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PAMM: a redox regulatory protein that modulates osteoclast differentiation.</bp:TITLE>
@@ -928,7 +928,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stashenko P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Battaglino RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a10">
+    <bp:PublicationXref rdf:id="a10">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29656893</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DNA Repair Network Analysis Reveals Shieldin as a Key Regulator of NHEJ and PARP Inhibitor Sensitivity.</bp:TITLE>
@@ -947,7 +947,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lukas J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choudhary C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b1f">
+    <bp:PublicationXref rdf:id="b1f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19909368</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The T-cell-specific adapter protein family: TSAd, ALX, and SH2D4A/SH2D4B.</bp:TITLE>
@@ -959,7 +959,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marti F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">King PD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b0b">
+    <bp:PublicationXref rdf:id="b0b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22020326</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MULTIMERIN2 impairs tumor angiogenesis and growth by interfering with VEGF-A/VEGFR2 pathway.</bp:TITLE>
@@ -975,7 +975,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Colombatti A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mongiat M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e13">
+    <bp:PublicationXref rdf:id="e13">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19545932</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interaction of SH3P13 and DYDC1 protein: a germ cell component that regulates acrosome biogenesis during spermiogenesis.</bp:TITLE>
@@ -994,7 +994,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Miao S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c31">
+    <bp:PublicationXref rdf:id="c31">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26668317</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TspanC8 Tetraspanins and A Disintegrin and Metalloprotease 10 (ADAM10) Interact via Their Extracellular Regions: EVIDENCE FOR DISTINCT BINDING MECHANISMS FOR DIFFERENT TspanC8 PROTEINS.</bp:TITLE>
@@ -1010,7 +1010,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rainger GE</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tomlinson MG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb0">
+    <bp:PublicationXref rdf:id="eb0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31577909</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Organization of Chromosomal DNA by SMC Complexes.</bp:TITLE>
@@ -1020,7 +1020,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rhodes J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nasmyth K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a41">
+    <bp:PublicationXref rdf:id="a41">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15351706</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Interaction of the BMPR-IA tumor suppressor with a developmentally relevant splicing factor.</bp:TITLE>
@@ -1029,7 +1029,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nishanian TG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Waldman T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fe6">
+    <bp:PublicationXref rdf:id="fe6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26895425</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Releasing Activity Disengages Cohesin's Smc3/Scc1 Interface in a Process Blocked by Acetylation.</bp:TITLE>
@@ -1049,7 +1049,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rowland BD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nasmyth K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f0f">
+    <bp:PublicationXref rdf:id="f0f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10037690</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The endogenous chromophore of retinal G protein-coupled receptor opsin from the pigment epithelium.</bp:TITLE>
@@ -1058,7 +1058,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hao W</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fong HK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e55">
+    <bp:PublicationXref rdf:id="e55">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23996002</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cypher/ZASP is a novel A-kinase anchoring protein.</bp:TITLE>
@@ -1079,7 +1079,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ke Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheng H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da8">
+    <bp:PublicationXref rdf:id="da8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11032875</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nerve tissue-specific (GLUD2) and housekeeping (GLUD1) human glutamate dehydrogenases are regulated by distinct allosteric mechanisms: implications for biologic function.</bp:TITLE>
@@ -1089,7 +1089,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metaxari M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shashidharan P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fcc">
+    <bp:PublicationXref rdf:id="fcc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11263668</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The crystal structure of the BMP-2:BMPR-IA complex and the generation of BMP-2 antagonists.</bp:TITLE>
@@ -1100,7 +1100,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kirsch T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sebald W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d56">
+    <bp:PublicationXref rdf:id="d56">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16959573</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SIRT4 inhibits glutamate dehydrogenase and opposes the effects of calorie restriction in pancreatic beta cells.</bp:TITLE>
@@ -1122,7 +1122,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alt FW</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guarente L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f60">
+    <bp:PublicationXref rdf:id="f60">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35704588</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GPR15L is an epithelial inflammation-derived pruritogen.</bp:TITLE>
@@ -1131,7 +1131,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tseng PY</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hoon MA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f3b">
+    <bp:PublicationXref rdf:id="f3b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23993197</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loss-of-function mutations in RSPH1 cause primary ciliary dyskinesia with central-complex and radial-spoke defects.</bp:TITLE>
@@ -1168,7 +1168,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Escudier E</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amselem S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd2">
+    <bp:PublicationXref rdf:id="bd2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15674244</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Addition of human melanopsin renders mammalian cells photoresponsive.</bp:TITLE>
@@ -1180,7 +1180,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lucas RJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hankins MW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba7">
+    <bp:PublicationXref rdf:id="ba7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35912435</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of mitochondrial proteostasis by the proton gradient.</bp:TITLE>
@@ -1202,7 +1202,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meinecke M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Langer T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e62">
+    <bp:PublicationXref rdf:id="e62">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23239344</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Novel pro-adipogenesis factor abundant in adipose tissues and over-expressed in obesity acts upstream of PPARÃƒÅ½Ã‚Â³ and C/EBPÃƒÅ½Ã‚Â±.</bp:TITLE>
@@ -1215,7 +1215,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c10">
+    <bp:PublicationXref rdf:id="c10">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23035126</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The TspanC8 subgroup of tetraspanins interacts with A disintegrin and metalloprotease 10 (ADAM10) and regulates its maturation and cell surface expression.</bp:TITLE>
@@ -1232,7 +1232,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Garcia P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tomlinson MG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a0f">
+    <bp:PublicationXref rdf:id="a0f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29789392</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">FAM35A associates with REV7 and modulates DNAÃ‚Â damage responses of normal and BRCA1-defective cells.</bp:TITLE>
@@ -1246,12 +1246,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tang DG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wood RD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chromosomal deletion syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060388</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chromosomal deletion syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060388</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c47">
+    <bp:PublicationXref rdf:id="c47">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9663660</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BRAM1, a BMP receptor-associated molecule involved in BMP signalling.</bp:TITLE>
@@ -1264,7 +1264,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ueno N</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shibuya H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f68">
+    <bp:PublicationXref rdf:id="f68">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26438880</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adipocyte-derived PAMM suppresses macrophage inflammation by inhibiting MAPK signalling.</bp:TITLE>
@@ -1284,7 +1284,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xin HB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fu M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb4">
+    <bp:PublicationXref rdf:id="eb4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25351403</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CSBF/C10orf99, a novel potential cytokine, inhibits colon cancer cell growth through inducing G1 arrest.</bp:TITLE>
@@ -1303,7 +1303,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Han W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba3">
+    <bp:PublicationXref rdf:id="ba3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9275162</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuregulin-3 (NRG3): a novel neural tissue-enriched protein that binds and activates ErbB4.</bp:TITLE>
@@ -1320,7 +1320,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brush J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Godowski PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c4c">
+    <bp:PublicationXref rdf:id="c4c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14576821</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Breast cancer-specific gene 1 interacts with the mitotic checkpoint kinase BubR1.</bp:TITLE>
@@ -1332,7 +1332,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fang G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d0d">
+    <bp:PublicationXref rdf:id="d0d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10677294</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Methionine adenosyltransferase I/III deficiency: novel mutations and clinical variations.</bp:TITLE>
@@ -1349,7 +1349,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Freehauf C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chou JY</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f79">
+    <bp:PublicationXref rdf:id="f79">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7947717</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A human opsin-related gene that encodes a retinaldehyde-binding protein.</bp:TITLE>
@@ -1362,12 +1362,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Salazar M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fong HK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e01">
+    <bp:PublicationXref rdf:id="e01">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15090551</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bone morphogenetic protein type IA receptor signaling regulates postnatal osteoblast function and bone remodeling.</bp:TITLE>
@@ -1385,12 +1385,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harada S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Behringer RR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chromosomal duplication syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060429</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">chromosomal duplication syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060429</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd7">
+    <bp:PublicationXref rdf:id="bd7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28936214</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A Mucosal and Cutaneous Chemokine Ligand for the Lymphocyte Chemoattractant Receptor GPR15.</bp:TITLE>
@@ -1409,4 +1409,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

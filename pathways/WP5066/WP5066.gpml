@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="FOXA2 pathway" Data-Source="WikiPathways" Version="WP5066_r141217" Author="[ChesdeWindt, Egonw, Fehrhart, Khanspers, Eweitz]" Last-Modified="20251106231012" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="FOXA2 pathway" Data-Source="WikiPathways" Version="WP5066_r141217" Author="[ChesdeWindt, Egonw, Fehrhart, Khanspers, Eweitz]" Last-Modified="20251106231012" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Role of Foxa2 in homeostatis of metabolic processes.</Comment>
   <BiopaxRef>ee2</BiopaxRef>
   <BiopaxRef>bda</BiopaxRef>
@@ -79,7 +79,7 @@
   </DataNode>
   <DataNode TextLabel="TAGs" GraphId="f5258" Type="Metabolite">
     <Graphics CenterX="266.73113328059935" CenterY="384.78954663555186" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17855" />
+    <Xref Database="ChEBI" ID="CHEBI:17855" />
   </DataNode>
   <DataNode TextLabel="FOXA1" GraphId="f73b3" Type="GeneProduct" GroupRef="a2154">
     <Graphics CenterX="320.15016983453324" CenterY="469.1938591130022" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -94,7 +94,7 @@
     <Graphics CenterX="190.80993751509715" CenterY="320.19531670959344" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000138823" />
   </DataNode>
-  <DataNode TextLabel="FOXA2&#xA;" GraphId="ce4ba" Type="GeneProduct">
+  <DataNode TextLabel="FOXA2&#10;" GraphId="ce4ba" Type="GeneProduct">
     <BiopaxRef>ef1</BiopaxRef>
     <Graphics CenterX="619.5605525194735" CenterY="242.05985222674758" Width="90.0" Height="18.879629629628567" ZOrder="32769" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000125798" />
@@ -235,7 +235,7 @@
   <Group GroupId="c3fc0" GraphId="fd486" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bda">
+    <bp:PublicationXref rdf:id="bda">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18660816</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hepatocyte-specific ablation of Foxa2 alters bile acid homeostasis and results in endoplasmic reticulum stress.</bp:TITLE>
@@ -253,7 +253,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Friedman JR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaestner KH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a02">
+    <bp:PublicationXref rdf:id="a02">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14500912</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Insulin regulates the activity of forkhead transcription factor Hnf-3beta/Foxa-2 by Akt-mediated phosphorylation and nuclear/cytosolic localization.</bp:TITLE>
@@ -264,7 +264,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Luca E</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stoffel M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ee2">
+    <bp:PublicationXref rdf:id="ee2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12440980</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sterol regulatory element-binding proteins: transcriptional activators of lipid synthesis.</bp:TITLE>
@@ -272,7 +272,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2002</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Horton JD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef1">
+    <bp:PublicationXref rdf:id="ef1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16459311</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coactivation of Foxa2 through Pgc-1beta promotes liver fatty acid oxidation and triglyceride/VLDL secretion.</bp:TITLE>
@@ -281,12 +281,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wolfrum C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stoffel M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">regulatory pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000004</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">regulatory pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000004</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc4">
+    <bp:PublicationXref rdf:id="dc4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20534694</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foxa1 and Foxa2 maintain the metabolic and secretory features of the mature beta-cell.</bp:TITLE>
@@ -304,4 +304,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

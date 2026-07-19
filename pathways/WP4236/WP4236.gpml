@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Krebs cycle disorders" Data-Source="WikiPathways" Version="WP4236_r137598" Author="[Richard97, Egonw, DeSl, IreneHemel, Josienlandman, MaintBot, Eweitz, Finterly, Fehrhart]" Last-Modified="20250305154428" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Krebs cycle disorders" Data-Source="WikiPathways" Version="WP4236_r137598" Author="[Richard97, Egonw, DeSl, IreneHemel, Josienlandman, MaintBot, Eweitz, Finterly, Fehrhart]" Last-Modified="20250305154428" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway shows an simplified version of the Krebs cycle (for more details see [WP78](https://www.wikipathways.org/index.php/Pathway:WP78)), with 4 genetic diseases related to it.
 For succinyl-CoA synthetase deficiencies, relevant metabolic markers are depicted in light green.
 Patients with a mutation in the SUCLG1 might present a severe (fatal) form of mitochondrial encephalomyopathy.
@@ -20,7 +20,7 @@ This pathway was inspired by Chapter 20 of the book of Blau (ISBN 3642403360 (97
   </DataNode>
   <DataNode TextLabel="Alanine" GraphId="abdb1" Type="Metabolite">
     <Graphics CenterX="162.04423117299058" CenterY="93.21217419297069" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16977" />
+    <Xref Database="ChEBI" ID="CHEBI:16977" />
   </DataNode>
   <DataNode TextLabel="SUCLA2" GraphId="af0dd" Type="Protein" GroupRef="e0d59">
     <Graphics CenterX="331.50668286755763" CenterY="693.986218302095" Width="66.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -136,7 +136,7 @@ This pathway was inspired by Chapter 20 of the book of Blau (ISBN 3642403360 (97
     <Graphics CenterX="238.8099592619892" CenterY="812.4513509207103" Width="45.393447211136504" Height="25.0" ZOrder="32855" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:15422" />
   </DataNode>
-  <DataNode TextLabel="Methylmalonic&#xA;acid" GraphId="d6d31" Type="Metabolite">
+  <DataNode TextLabel="Methylmalonic&#10;acid" GraphId="d6d31" Type="Metabolite">
     <Graphics CenterX="712.4050040615034" CenterY="526.8272376729368" Width="124.84243263900248" Height="35.31796125831647" ZOrder="32856" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="ChEBI" ID="CHEBI:30860" />
   </DataNode>
@@ -157,16 +157,16 @@ This pathway was inspired by Chapter 20 of the book of Blau (ISBN 3642403360 (97
     <Graphics CenterX="879.6445575293543" CenterY="526.6682570437786" Width="125.72607947291499" Height="25.0" ZOrder="32860" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q27104155" />
   </DataNode>
-  <DataNode TextLabel="Methylmalonyl carnitine&#xA;ester (C4DC)" GraphId="b7355" Type="Metabolite">
+  <DataNode TextLabel="Methylmalonyl carnitine&#10;ester (C4DC)" GraphId="b7355" Type="Metabolite">
     <Graphics CenterX="755.5001161725521" CenterY="581.4301618056834" Width="186.13168724279754" Height="33.211833435200234" ZOrder="32861" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="HMDB" ID="HMDB0062785" />
   </DataNode>
-  <DataNode TextLabel="Succinyl carnitine&#xA;ester (C4DC)" GraphId="c069d" Type="Metabolite">
+  <DataNode TextLabel="Succinyl carnitine&#10;ester (C4DC)" GraphId="c069d" Type="Metabolite">
     <Graphics CenterX="670.1550573952507" CenterY="674.4301618056834" Width="186.13168724279754" Height="33.21183343520023" ZOrder="32862" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q27140249" />
   </DataNode>
   <DataNode TextLabel="3-hydroxypropionate" GraphId="f31fd" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="959.1624701738491" CenterY="581.4301618056834" Width="186.13168724279754" Height="33.21183343520023" ZOrder="32863" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q27101949" />
   </DataNode>
@@ -375,7 +375,7 @@ This pathway was inspired by Chapter 20 of the book of Blau (ISBN 3642403360 (97
   </DataNode>
   <DataNode TextLabel="Alanine" GraphId="cc7ed" Type="Metabolite">
     <Graphics CenterX="456.0290557337315" CenterY="222.77693171584357" Width="90.0" Height="25.0" ZOrder="33212" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16977" />
+    <Xref Database="ChEBI" ID="CHEBI:16977" />
   </DataNode>
   <DataNode TextLabel="ALT" GraphId="e8cd4" Type="Protein">
     <Comment>AKA alanine aminotransferase</Comment>
@@ -971,45 +971,45 @@ to E2 subunit deficiency</Comment>
       <Point X="1258.3949244189394" Y="265.76814712801917" ArrowHead="mim-catalysis" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="Complex formation of &#xA;SCS with NDPK &#xA;is inprotant for &#xA;deoxyribonucleotide salvation, &#xA;which is needed for mtDNA &#xA;synthesis and integrity." GraphId="eb7d9">
+  <Label TextLabel="Complex formation of &#10;SCS with NDPK &#10;is inprotant for &#10;deoxyribonucleotide salvation, &#10;which is needed for mtDNA &#10;synthesis and integrity." GraphId="eb7d9">
     <Graphics CenterX="1029.6972112182052" CenterY="869.3902682909791" Width="193.14814814814827" Height="93.51851851851916" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Tetramers" GraphId="efec9">
     <Graphics CenterX="481.2745745503441" CenterY="21.92134107027724" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Relevant metabolic pathways,&#xA;illustrating the metabolic &#xA;effects of succinyl-CoA &#xA;sythethase deficiency" GraphId="fccbe">
+  <Label TextLabel="Relevant metabolic pathways,&#10;illustrating the metabolic &#10;effects of succinyl-CoA &#10;sythethase deficiency" GraphId="fccbe">
     <Graphics CenterX="376.22918047952595" CenterY="414.20398960702227" Width="212.86214544959253" Height="76.01550960118311" ZOrder="28672" FillColor="ccffcc" FontSize="12" Valign="Middle" ShapeType="Rectangle" />
   </Label>
   <Label TextLabel="2-oxoglutaric aciduria" GraphId="ab5e1" Href="http://omim.org/2030740">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="704.2066828675561" CenterY="405.0862183020951" Width="144.0" Height="25.0" ZOrder="32836" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="In most patients, E2 subunit seems &#xA;responsible for &quot;classic metabolic&quot; &#xA;presentation of disease." GraphId="a8a68">
+  <Label TextLabel="In most patients, E2 subunit seems &#10;responsible for &quot;classic metabolic&quot; &#10;presentation of disease." GraphId="a8a68">
     <Graphics CenterX="885.006682867556" CenterY="323.48621830209504" Width="195.0" Height="62.0" ZOrder="32837" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Encephalopathic form is related &#xA;to E2 subunit deficiency." GraphId="b8036">
+  <Label TextLabel="Encephalopathic form is related &#10;to E2 subunit deficiency." GraphId="b8036">
     <Graphics CenterX="868.506682867556" CenterY="259.48621830209504" Width="178.0" Height="25.0" ZOrder="32838" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="2-oxoglutaric aciduria:&#xA;encephalopathic form" GraphId="da7d0" Href="http://omim.org/2030740">
+  <Label TextLabel="2-oxoglutaric aciduria:&#10;encephalopathic form" GraphId="da7d0" Href="http://omim.org/2030740">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="1020.006682867556" CenterY="272.23621830209504" Width="143.0" Height="32.5" ZOrder="32867" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="2-oxoglutaric aciduria:&#xA;'DOOR syndrome&quot;" GraphId="a6107" Href="http://omim.org/2030740">
+  <Label TextLabel="2-oxoglutaric aciduria:&#10;'DOOR syndrome&quot;" GraphId="a6107" Href="http://omim.org/2030740">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="1020.006682867556" CenterY="221.23621830209504" Width="143.0" Height="32.5" ZOrder="32868" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Clinically recognizable form of:&#xA;deafness, onycho-osteodystrophy,&#xA;thumbs and sensorineural deafness,&#xA;is related to defect of E1 subunit." GraphId="eb160">
+  <Label TextLabel="Clinically recognizable form of:&#10;deafness, onycho-osteodystrophy,&#10;thumbs and sensorineural deafness,&#10;is related to defect of E1 subunit." GraphId="eb160">
     <Graphics CenterX="964.705586800503" CenterY="139.27611218568688" Width="209.0" Height="69.5" ZOrder="32870" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Fumarase &#xA;deficiency" GraphId="ba8f7" Href="http://omim.org/136850">
+  <Label TextLabel="Fumarase &#10;deficiency" GraphId="ba8f7" Href="http://omim.org/136850">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="313.7127389975423" CenterY="363.1217426743254" Width="85.0" Height="33.5" ZOrder="32871" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="SCS &#xA;deficiency&#xA;SUCLA2" GraphId="b6487" Href="http://omim.org/612073">
+  <Label TextLabel="SCS &#10;deficiency&#10;SUCLA2" GraphId="b6487" Href="http://omim.org/612073">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="240.00668286755746" CenterY="651.236218302095" Width="77.0" Height="50.5" ZOrder="32872" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="SCS &#xA;deficiency&#xA;SUCLG1" GraphId="d933a" Href="http://omim.org/245400">
+  <Label TextLabel="SCS &#10;deficiency&#10;SUCLG1" GraphId="d933a" Href="http://omim.org/245400">
     <Comment>DISEASE</Comment>
     <Graphics CenterX="239.00668286755746" CenterY="569.236218302095" Width="71.0" Height="50.5" ZOrder="32873" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
@@ -1028,18 +1028,18 @@ to E2 subunit deficiency</Comment>
   <Label TextLabel="Conversion" GraphId="d3e1e">
     <Graphics CenterX="1328.239406293511" CenterY="236.97015759653044" Width="90.0" Height="25.0" ZOrder="33166" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Connection &#xA;to disease&#xA;" GraphId="dd524">
+  <Label TextLabel="Connection &#10;to disease&#10;" GraphId="dd524">
     <Graphics CenterX="1329.2863698134227" CenterY="302.94821402286425" Width="73.4272603731564" Height="25.0" ZOrder="33167" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Legend" GraphId="dd4fa">
     <Graphics CenterX="1267.5615910856031" CenterY="97.71662284555322" Width="90.0" Height="25.0" ZOrder="33168" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Shape TextLabel="&#xA;  Cytosol" GraphId="d823b">
+  <Shape TextLabel="&#10;  Cytosol" GraphId="d823b">
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Cell" />
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="317.1583769633508" CenterY="86.7918848167539" Width="450.32547993019205" Height="82.96073298429326" ZOrder="16384" FontSize="12" Align="Left" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="&#xA;  Mitochondrial matrix" GraphId="ec29f">
+  <Shape TextLabel="&#10;  Mitochondrial matrix" GraphId="ec29f">
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Cell" />
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="339.09169278996865" CenterY="320.6747648902823" Width="481.691222570533" Height="357.08307210031325" ZOrder="16384" FontSize="12" Align="Left" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
@@ -1064,12 +1064,12 @@ to E2 subunit deficiency</Comment>
   <Group GroupId="ad85d" GraphId="d8c56" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">citric acid cycle pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000026</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">citric acid cycle pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000026</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a07">
+    <bp:PublicationXref rdf:id="a07">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24363178</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disorders of the Pyruvate Metabolism and the Krebs Cycle</bp:TITLE>
@@ -1079,7 +1079,7 @@ to E2 subunit deficiency</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sean C Tompkins</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eric B Taylor</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb2">
+    <bp:PublicationXref rdf:id="eb2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25748677</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitochondrial pyruvate transport: a historical perspective and future research directions </bp:TITLE>
@@ -1088,17 +1088,17 @@ to E2 subunit deficiency</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kyle S McCommis</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brian N Finck</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fumaric aciduria pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002098</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fumaric aciduria pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002098</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mitochondrial encephalomyopathy</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:890</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mitochondrial encephalomyopathy</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:890</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba2">
+    <bp:PublicationXref rdf:id="ba2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11831846</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Localization and characterization of the mitochondrial isoform of the nucleoside diphosphate kinase in the pancreatic beta cell: evidence for its complexation with mitochondrial succinyl-CoA synthetase.</bp:TITLE>
@@ -1108,12 +1108,12 @@ to E2 subunit deficiency</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tannous M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen HQ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">methylmalonic acidemia</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14749</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">methylmalonic acidemia</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14749</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d18">
+    <bp:PublicationXref rdf:id="d18">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8016083</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Characterization of nucleoside-diphosphate kinase from Pseudomonas aeruginosa: complex formation with succinyl-CoA synthetase.</bp:TITLE>
@@ -1124,7 +1124,7 @@ to E2 subunit deficiency</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chugani SA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chakrabarty AM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e84">
+    <bp:PublicationXref rdf:id="e84">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1653609</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Apparent ATP-linked succinate thiokinase activity and its relation to nucleoside diphosphate kinase in mitochondrial matrix preparations from rabbit.</bp:TITLE>
@@ -1134,7 +1134,7 @@ to E2 subunit deficiency</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ray PD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lambeth DO</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a65">
+    <bp:PublicationXref rdf:id="a65">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9783642403361</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physician's Guide to the Diagnosis, Treatment, and Follow-Up of Inherited Metabolic Diseases</bp:TITLE>
@@ -1147,4 +1147,3 @@ to E2 subunit deficiency</Comment>
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

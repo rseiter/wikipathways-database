@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Proline and hydroxyproline pathways" Data-Source="WikiPathways" Version="WP5026_r141015" Author="[DeSl, Egonw, Eweitz, Finterly, Fehrhart]" Last-Modified="20251102064901" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Proline and hydroxyproline pathways" Data-Source="WikiPathways" Version="WP5026_r141015" Author="[DeSl, Egonw, Eweitz, Finterly, Fehrhart]" Last-Modified="20251102064901" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">There are three disease tyes affecting proine metabolism. 1. Affecting catabolism of proline (e.g. hyperprolinemia type I and type II); 2. Affecting synthesis of proline (e.g. P5CS- and P5CR-deficiencies); 3. Accumulation of proline-containing peptides (e.g. prolidase deficiency).
 
 This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 3642403360 (978-3642403361)), Fig. 5.4.</Comment>
@@ -42,7 +42,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="Gamma-glutamyl-P" GraphId="dfc00" Type="Metabolite">
     <Graphics CenterX="200.44494590059594" CenterY="148.11086038303532" Width="130.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="50164" />
+    <Xref Database="ChEBI" ID="CHEBI:50164" />
   </DataNode>
   <DataNode TextLabel="Glycyl-proline" GraphId="e1bec" Type="Metabolite">
     <Graphics CenterX="211.44494590059594" CenterY="513.8251460973207" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -54,7 +54,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="FAD" GraphId="f0865" Type="Metabolite">
     <Graphics CenterX="387.58780304345305" CenterY="454.77752704970203" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16238" />
+    <Xref Database="ChEBI" ID="CHEBI:16238" />
   </DataNode>
   <DataNode TextLabel="Collagen" GraphId="f0f7b" Type="Protein">
     <Graphics CenterX="82.85714285714286" CenterY="539.5394318116067" Width="70.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -80,7 +80,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NADP" GraphId="fe6d3" Type="Metabolite">
     <Graphics CenterX="284.33877220389905" CenterY="273.81577272464267" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="25523" />
+    <Xref Database="ChEBI" ID="CHEBI:25523" />
   </DataNode>
   <DataNode TextLabel="P5CS" GraphId="b691e" Type="Protein">
     <Comment>aka delta-1-pyrroline-5-carboxylate synthetase</Comment>
@@ -94,11 +94,11 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NADPH" GraphId="d6062" Type="Metabolite" GroupRef="bf3b0">
     <Graphics CenterX="284.33877220389905" CenterY="190.47931493375003" Width="60.0" Height="20.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16474" />
+    <Xref Database="ChEBI" ID="CHEBI:16474" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="fdd80" Type="Metabolite" GroupRef="bf3b0">
     <Graphics CenterX="284.33877220389905" CenterY="210.47931493375003" Width="60.0" Height="20.0" ZOrder="32775" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="Glutamate" GraphId="f12e4" Type="Metabolite">
     <Graphics CenterX="474.6584505004946" CenterY="74.77752704970223" Width="106.13095238095411" Height="20.0" ZOrder="32778" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -106,7 +106,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="b38a6" Type="Metabolite">
     <Graphics CenterX="559.1084881097064" CenterY="222.34230168373549" Width="60.0" Height="20.0" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15846" />
+    <Xref Database="ChEBI" ID="CHEBI:15846" />
   </DataNode>
   <DataNode TextLabel="ALDH4A1" GraphId="f8d10" Type="Protein">
     <Comment>aka P5CDH</Comment>
@@ -115,15 +115,15 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NADP" GraphId="c5352" Type="Metabolite" GroupRef="a965b">
     <Graphics CenterX="559.1084881097064" CenterY="131.29624486489618" Width="60.0" Height="20.0" ZOrder="32784" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="25523" />
+    <Xref Database="ChEBI" ID="CHEBI:25523" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c2657" Type="Metabolite" GroupRef="a965b">
     <Graphics CenterX="559.1084881097064" CenterY="151.29624486489618" Width="60.0" Height="20.0" ZOrder="32785" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NH₃" GraphId="ffa36" Type="Metabolite">
     <Graphics CenterX="684.9632586935134" CenterY="266.5394318116068" Width="60.0" Height="20.0" ZOrder="32789" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16134" />
+    <Xref Database="ChEBI" ID="CHEBI:16134" />
   </DataNode>
   <DataNode TextLabel="Arginine" GraphId="a9104" Type="Metabolite">
     <Graphics CenterX="628.9109529595544" CenterY="360.761904761905" Width="70.0" Height="20.0" ZOrder="32791" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -131,19 +131,19 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   </DataNode>
   <DataNode TextLabel="NADP" GraphId="c3bad" Type="Metabolite" GroupRef="c482a">
     <Graphics CenterX="571.1084881097064" CenterY="401.740843603542" Width="60.0" Height="20.0" ZOrder="32795" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="25523" />
+    <Xref Database="ChEBI" ID="CHEBI:25523" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="ba84b" Type="Metabolite" GroupRef="c482a">
     <Graphics CenterX="571.1084881097064" CenterY="421.740843603542" Width="60.0" Height="20.0" ZOrder="32796" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="a99bd" Type="Metabolite">
     <Graphics CenterX="579.1084881097064" CenterY="555.7611525776778" Width="60.0" Height="20.0" ZOrder="32797" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15846" />
+    <Xref Database="ChEBI" ID="CHEBI:15846" />
   </DataNode>
   <DataNode TextLabel="FADH2" GraphId="c6f9e" Type="Metabolite">
     <Graphics CenterX="381.39732685297673" CenterY="360.0156222877972" Width="60.0" Height="20.0" ZOrder="32800" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17877" />
+    <Xref Database="ChEBI" ID="CHEBI:17877" />
   </DataNode>
   <DataNode TextLabel="Alanyl-proline" GraphId="a92d8" Type="Metabolite">
     <Graphics CenterX="211.44494590059594" CenterY="539.5394318116067" Width="90.0" Height="25.0" ZOrder="32803" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -157,7 +157,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
     <Graphics CenterX="469.8735173291702" CenterY="701.4441937163684" Width="90.0" Height="20.0" ZOrder="32811" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="Delta1-pyrroline-3-hydroxy-&#xA;5-carboxylate" GraphId="e917b" Type="Metabolite">
+  <DataNode TextLabel="Delta1-pyrroline-3-hydroxy-&#10;5-carboxylate" GraphId="e917b" Type="Metabolite">
     <Graphics CenterX="820.2974020714025" CenterY="701.4441937163685" Width="200.0" Height="35.0" ZOrder="32814" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="PubChem-compound" ID="23615442" />
   </DataNode>
@@ -572,40 +572,40 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <Point X="874.5151883353576" Y="283.7420835597466" ArrowHead="mim-stimulation" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="Several &#xA;steps&#xA;involved" GraphId="d96f2">
+  <Label TextLabel="Several &#10;steps&#10;involved" GraphId="d96f2">
     <Graphics CenterX="139.2575941676792" CenterY="474.6102673147021" Width="70.0" Height="45.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
-  <Label TextLabel="Pyrroline-&#xA;5-carboxylate &#xA;synthase &#xA;deficiency" GraphId="d71e9" Href="https://www.omim.org/entry/219150">
+  <Label TextLabel="Pyrroline-&#10;5-carboxylate &#10;synthase &#10;deficiency" GraphId="d71e9" Href="https://www.omim.org/entry/219150">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="68.89806704034467" CenterY="139.86953148567153" Width="88.62015581264438" Height="70.0" ZOrder="32818" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Hyper-&#xA;prolinemia, &#xA;Type II" GraphId="e277c" Href="https://omim.org/entry/239510">
+  <Label TextLabel="Hyper-&#10;prolinemia, &#10;Type II" GraphId="e277c" Href="https://omim.org/entry/239510">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="389.0666720279047" CenterY="194.53619815233793" Width="88.62015581264438" Height="60.55333777701411" ZOrder="32820" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Hyper-&#xA;prolinemia, &#xA;Type I" GraphId="d6170" Href="https://omim.org/entry/239500">
+  <Label TextLabel="Hyper-&#10;prolinemia, &#10;Type I" GraphId="d6170" Href="https://omim.org/entry/239500">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="277.73333869457207" CenterY="426.91715053329045" Width="88.62015581264438" Height="60.55333777701411" ZOrder="32822" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Hyper-&#xA;prolinemia, &#xA;Type I" GraphId="db736" Href="https://omim.org/entry/239500">
+  <Label TextLabel="Hyper-&#10;prolinemia, &#10;Type I" GraphId="db736" Href="https://omim.org/entry/239500">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="536.3047672660011" CenterY="631.0521965322488" Width="88.62015581264438" Height="60.55333777701411" ZOrder="32824" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Hypo-&#xA;prolinemia, &#xA;Type IIB" GraphId="d7f17" Href="https://omim.org/entry/612940">
+  <Label TextLabel="Hypo-&#10;prolinemia, &#10;Type IIB" GraphId="d7f17" Href="https://omim.org/entry/612940">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="718.670097359153" CenterY="496.96401739668204" Width="88.62015581264438" Height="60.55333777701411" ZOrder="32826" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Hypo-&#xA;prolinemia, &#xA;Type IIIB" GraphId="a9414" Href="https://omim.org/entry/614438">
+  <Label TextLabel="Hypo-&#10;prolinemia, &#10;Type IIIB" GraphId="a9414" Href="https://omim.org/entry/614438">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="773.4320021210585" CenterY="586.5986873035265" Width="88.62015581264438" Height="60.55333777701411" ZOrder="32827" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Prolidase &#xA;deficiency" GraphId="c04f7" Href="https://omim.org/entry/170100">
+  <Label TextLabel="Prolidase &#10;deficiency" GraphId="c04f7" Href="https://omim.org/entry/170100">
     <Comment>DISEASE</Comment>
     <Comment>aka Hypoprolinaemia</Comment>
     <Graphics CenterX="416.35238631361995" CenterY="625.5838171999565" Width="88.62015581264438" Height="55.0" ZOrder="32830" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -631,7 +631,7 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <Label TextLabel="Conversion" GraphId="b60c5">
     <Graphics CenterX="929.0220348970524" CenterY="246.7417020900204" Width="90.0" Height="25.0" ZOrder="32846" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Connection &#xA;to disease&#xA;" GraphId="a62d7">
+  <Label TextLabel="Connection &#10;to disease&#10;" GraphId="a62d7">
     <Graphics CenterX="929.0220348970524" CenterY="359.74170209002006" Width="90.0" Height="25.0" ZOrder="32847" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend" GraphId="ce613">
@@ -646,32 +646,32 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
   <Group GroupId="a965b" GraphId="f3af9" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prolidase deficiency</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prolidase deficiency</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0111540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type 1</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080542</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type 1</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080542</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">proline metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001079</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">proline metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001079</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prolidase deficiency pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002181</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">prolidase deficiency pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002181</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type 2</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080543</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type 2</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080543</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f06">
+    <bp:PublicationXref rdf:id="f06">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9783642403361</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physician's Guide to the Diagnosis, Treatment, and Follow-Up of Inherited Metabolic Diseases</bp:TITLE>
@@ -682,31 +682,30 @@ This pathway was inspired by Chapter 5 (edition 4) of the book of Blau (ISBN 364
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">K Michael Gibson</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marinus Duran</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">arginine and proline metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000050</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">arginine and proline metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000050</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutathione synthase deficiency pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002019</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutathione synthase deficiency pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002019</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type II pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001932</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type II pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001932</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type I pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001931</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia type I pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001931</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080541</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperprolinemia</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080541</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

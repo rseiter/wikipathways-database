@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Phospholipid biosynthesis " Data-Source="WikiPathways" Version="WP5201_r122220" Author="[Linda24012000, DeSl]" Last-Modified="20220316091932" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Phospholipid biosynthesis " Data-Source="WikiPathways" Version="WP5201_r122220" Author="[Linda24012000, DeSl]" Last-Modified="20220316091932" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">This phospholipid biosynthesis shows a schematic overview of the major pathways for phospholipid biosynthesis in yeast. The mainphospholipid biosynthesis pathway included in this figure is;  phosphatidylcholine/phosphatidyl- ethanolamine (PC/PE) reacylation pathway. This figure shows the conversions and enzymatic reactions recquired for the PC/PE pathway.</Comment>
   <BiopaxRef>d72</BiopaxRef>
   <Graphics BoardWidth="1446.3333333333333" BoardHeight="868.3333333333333" />
@@ -29,7 +29,7 @@
   </DataNode>
   <DataNode TextLabel="CDP-ethanolamine(1−)" GraphId="ada4d" Type="Metabolite" GroupRef="c554c">
     <Graphics CenterX="1319.6157407407402" CenterY="415.45833333333445" Width="157.25000000000003" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57876" />
+    <Xref Database="ChEBI" ID="CHEBI:57876" />
   </DataNode>
   <DataNode TextLabel="PSD2" GraphId="ae27a" Type="GeneProduct" GroupRef="fa9f5">
     <Graphics CenterX="1113.0833333333321" CenterY="434.74999999999983" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -87,9 +87,9 @@
     <Graphics CenterX="327.0416666666674" CenterY="539.4583333333327" Width="58.75" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="YGL077C" />
   </DataNode>
-  <DataNode TextLabel="PE&#xA;" GraphId="d2e10" Type="Metabolite">
+  <DataNode TextLabel="PE&#10;" GraphId="d2e10" Type="Metabolite">
     <Graphics CenterX="1006.8749999999997" CenterY="348.75000000000006" Width="87.58333333333348" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16038" />
+    <Xref Database="ChEBI" ID="CHEBI:16038" />
   </DataNode>
   <DataNode TextLabel="PG" GraphId="d46c2" Type="Metabolite">
     <Graphics CenterX="1205.0833333333321" CenterY="556.5123116501286" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -110,7 +110,7 @@
   <DataNode TextLabel="GPC" GraphId="e9ebb" Type="Metabolite">
     <Comment>GPC is the abbreviation for glycerophosphocholine. This is an alternative name for choline alfoscerate</Comment>
     <Graphics CenterX="480.16666666666634" CenterY="197.0" Width="91.66666666666717" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16870" />
+    <Xref Database="ChEBI" ID="CHEBI:16870" />
   </DataNode>
   <DataNode TextLabel="DHAP" GraphId="e9fa2" Type="Metabolite" GroupRef="f6ad6">
     <Graphics CenterX="480.1666666666664" CenterY="649.0" Width="91.6666666666672" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -167,7 +167,7 @@
   <DataNode TextLabel="GPC" GraphId="b1f42" Type="Metabolite">
     <Comment>GPC is the abbreviation for glycerophosphocholine. This is an alternative name for choline alfoscerate</Comment>
     <Graphics CenterX="351.33333333333337" CenterY="307.33333333333337" Width="90.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16870" />
+    <Xref Database="ChEBI" ID="CHEBI:16870" />
   </DataNode>
   <Interaction GraphId="id1a6fc48e">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -471,22 +471,22 @@
   <Group GroupId="baba7" GraphId="baba7" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycerophospholipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000354</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycerophospholipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000354</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d72">
+    <bp:PublicationXref rdf:id="d72">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18430972</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of a novel GPCAT activity and a new pathway for phosphatidylcholine biosynthesis in S. cerevisiae</bp:TITLE>

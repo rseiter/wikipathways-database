@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Network map of SARS-CoV-2 signaling" Data-Source="WikiPathways" Version="WP5115_r134657" Author="[Keshav, Fehrhart, Eweitz, Egonw, Susan, MvdGarde, Jfigueirahasbun, Larsgw, Hono, Ash iyer]" Last-Modified="20240725101230" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Network map of SARS-CoV-2 signaling" Data-Source="WikiPathways" Version="WP5115_r134657" Author="[Keshav, Fehrhart, Eweitz, Egonw, Susan, MvdGarde, Jfigueirahasbun, Larsgw, Hono, Ash iyer]" Last-Modified="20240725101230" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway shows protein-protein interactions and downstream molecular events regulated by SARS-CoV-2 including molecular association, catalysis, and gene regulation. Each event is color-coded as described in the pathway legend. Information on site and residue of post-translational modification are also included.</Comment>
   <Graphics BoardWidth="2822.0007180189896" BoardHeight="3224.5391121920115" />
   <DataNode TextLabel="Cytochrome C" GraphId="afc02" Type="Metabolite">
     <Graphics CenterX="1897.5419663052521" CenterY="1410.984960958789" Width="111.0" Height="24.0" ZOrder="33876" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18070" />
+    <Xref Database="ChEBI" ID="CHEBI:18070" />
   </DataNode>
   <DataNode TextLabel="SARS-CoV-2" GraphId="cdbbf" Type="Pathway">
     <Graphics CenterX="1068.2997104363315" CenterY="132.58126645362944" Width="200.0" Height="80.0" ZOrder="33877" FillColor="ffff00" FontWeight="Bold" FontSize="14" Valign="Middle" ShapeType="Oval" Color="003333" />
@@ -1425,7 +1425,7 @@
     <Graphics CenterX="694.178392884822" CenterY="2651.9905139019556" Width="80.0" Height="24.0" ZOrder="34521" FontWeight="Bold" FontStyle="Italic" FontSize="14" Valign="Middle" Color="ff0033" />
     <Xref Database="HGNC" ID="TPO" />
   </DataNode>
-  <DataNode TextLabel="MMP25&#xA;" GraphId="f83d0" Type="GeneProduct" GroupRef="a0d9d">
+  <DataNode TextLabel="MMP25&#10;" GraphId="f83d0" Type="GeneProduct" GroupRef="a0d9d">
     <Graphics CenterX="1349.7075100361399" CenterY="2944.841511853856" Width="80.0" Height="24.0" ZOrder="34522" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff0033" />
     <Xref Database="Entrez Gene" ID="64386" />
   </DataNode>
@@ -1509,7 +1509,7 @@
     <Graphics CenterX="2394.2433674230624" CenterY="2840.722094597438" Width="80.0" Height="24.0" ZOrder="34542" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="Entrez Gene" ID="919" />
   </DataNode>
-  <DataNode TextLabel="CD3G&#xA;" GraphId="b3ce7" Type="GeneProduct" GroupRef="b1afd">
+  <DataNode TextLabel="CD3G&#10;" GraphId="b3ce7" Type="GeneProduct" GroupRef="b1afd">
     <Graphics CenterX="2394.2433674230624" CenterY="2790.722094597438" Width="80.0" Height="24.0" ZOrder="34543" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="Entrez Gene" ID="917" />
   </DataNode>
@@ -1525,7 +1525,7 @@
     <Graphics CenterX="2499.3068401460364" CenterY="2501.501380081457" Width="80.0" Height="24.0" ZOrder="34546" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="Entrez Gene" ID="7535" />
   </DataNode>
-  <DataNode TextLabel="TRBC1&#xA;" GraphId="ddc00" Type="GeneProduct" GroupRef="b1afd">
+  <DataNode TextLabel="TRBC1&#10;" GraphId="ddc00" Type="GeneProduct" GroupRef="b1afd">
     <Graphics CenterX="2394.2433674230624" CenterY="2865.722094597438" Width="80.0" Height="24.0" ZOrder="34547" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="Entrez Gene" ID="28639" />
   </DataNode>
@@ -3059,7 +3059,7 @@
       <Point X="139.26590769361098" Y="1492.892945982173" ArrowHead="mim-conversion" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel=" Viral entry&#xA; into cells" GraphId="d965d">
+  <Label TextLabel=" Viral entry&#10; into cells" GraphId="d965d">
     <Graphics CenterX="1523.443396226415" CenterY="273.17452830188677" Width="103.11320754717008" Height="45.5" ZOrder="33875" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Apoptosis" GraphId="d7fd1">
@@ -3068,13 +3068,13 @@
   <Label TextLabel="Interferon signaling" GraphId="a0d6f">
     <Graphics CenterX="1557.8534679001414" CenterY="2366.9816301044507" Width="200.2282910233851" Height="50.036739791098626" ZOrder="34091" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Thromboxane&#xA;production" GraphId="c0385">
+  <Label TextLabel="Thromboxane&#10;production" GraphId="c0385">
     <Graphics CenterX="571.6474205248312" CenterY="1510.5711714000495" Width="201.6957032997594" Height="46.86101338043704" ZOrder="34115" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Interferon-MAPK pathway&#xA;mediated adaptive &#xA;immune response" GraphId="be071">
+  <Label TextLabel="Interferon-MAPK pathway&#10;mediated adaptive &#10;immune response" GraphId="be071">
     <Graphics CenterX="637.6380193297491" CenterY="2377.322511974247" Width="229.1632676988852" Height="76.63821304573776" ZOrder="34133" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Uncontrolled infiltration and &#xA;activation of neutrophils" GraphId="b8de0">
+  <Label TextLabel="Uncontrolled infiltration and &#10;activation of neutrophils" GraphId="b8de0">
     <Graphics CenterX="1819.89074511145" CenterY="2366.9816301044507" Width="252.83018867924585" Height="51.0" ZOrder="34199" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
   <Label TextLabel="Autophagy receptors" GraphId="eb23e">
@@ -3083,7 +3083,7 @@
   <Label TextLabel="HOPS complex" GraphId="dca7f" GroupRef="d10f9">
     <Graphics CenterX="2618.5" CenterY="1522.3652530460943" Width="137.0" Height="25.0" ZOrder="34228" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="00cc33" />
   </Label>
-  <Label TextLabel="Autophagosome and &#xA;lysosome fusion" GraphId="b9f4f">
+  <Label TextLabel="Autophagosome and &#10;lysosome fusion" GraphId="b9f4f">
     <Graphics CenterX="2618.0" CenterY="1639.5815818317983" Width="206.0" Height="46.836836336403394" ZOrder="34235" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff0000" />
   </Label>
   <Label TextLabel="Autophagy" GraphId="a0198">
@@ -3095,22 +3095,22 @@
   <Label TextLabel="Late endosome" GraphId="ac46b" GroupRef="cc5c9">
     <Graphics CenterX="2473.6451840246073" CenterY="1807.1247309697694" Width="128.70963195078548" Height="25.0" ZOrder="34280" FillColor="ffffff" FontWeight="Bold" FontSize="15" Valign="Middle" />
   </Label>
-  <Label TextLabel="Neutrophil&#xA;activation" GraphId="e6aa0">
+  <Label TextLabel="Neutrophil&#10;activation" GraphId="e6aa0">
     <Graphics CenterX="1349.863007271474" CenterY="3088.923402726463" Width="110.80483921867426" Height="59.338249622800504" ZOrder="34328" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="MHC class II &#xA;molecules" GraphId="a661b" GroupRef="b1afd">
+  <Label TextLabel="MHC class II &#10;molecules" GraphId="a661b" GroupRef="b1afd">
     <Graphics CenterX="2503.614855896173" CenterY="2964.688234046883" Width="138.99672587382156" Height="49.343454495483684" ZOrder="34329" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Immunoglobulin &#xA;subunits" GraphId="ea6e4" GroupRef="b1afd">
+  <Label TextLabel="Immunoglobulin &#10;subunits" GraphId="ea6e4" GroupRef="b1afd">
     <Graphics CenterX="2507.9325477731577" CenterY="2804.6368649417545" Width="175.06912572681608" Height="50.78776422624766" ZOrder="34330" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="T cell receptor&#xA;(TCR) subunits" GraphId="a8439" GroupRef="b1afd">
+  <Label TextLabel="T cell receptor&#10;(TCR) subunits" GraphId="a8439" GroupRef="b1afd">
     <Graphics CenterX="2395.8031526247814" CenterY="2936.5382665046945" Width="153.01869112257327" Height="57.46124031007749" ZOrder="34331" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="TCR signaling &#xA;kinases" GraphId="ab608" GroupRef="b1afd">
+  <Label TextLabel="TCR signaling &#10;kinases" GraphId="ab608" GroupRef="b1afd">
     <Graphics CenterX="2501.2246674268163" CenterY="2594.781439022326" Width="137.48197838871488" Height="51.54852616031326" ZOrder="34332" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel=" T cell surface &#xA;molecules" GraphId="c6efc" GroupRef="b1afd">
+  <Label TextLabel=" T cell surface &#10;molecules" GraphId="c6efc" GroupRef="b1afd">
     <Graphics CenterX="2398.6533619632537" CenterY="3081.0100141003677" Width="151.3930661386022" Height="43.83077533341157" ZOrder="34333" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
   <Label TextLabel="Lung injury" GraphId="ddefc">
@@ -3122,10 +3122,10 @@
   <Label TextLabel="Severe/critical patients" GraphId="fc3d0">
     <Graphics CenterX="827.4313728269087" CenterY="3089.9104716568054" Width="244.38623745706687" Height="40.84137111969599" ZOrder="34554" FillColor="ffffff" FontWeight="Bold" FontSize="18" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Inflammasome activation &#xA;and activity " GraphId="bf3da">
+  <Label TextLabel="Inflammasome activation &#10;and activity " GraphId="bf3da">
     <Graphics CenterX="1544.602756971161" CenterY="3093.995253952119" Width="309.7668204933402" Height="70.76566125290037" ZOrder="34555" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Interferon&#xA;response" GraphId="f533d">
+  <Label TextLabel="Interferon&#10;response" GraphId="f533d">
     <Graphics CenterX="1205.2916314454856" CenterY="3091.4593283393056" Width="110.0" Height="50.209952514473116" ZOrder="34556" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
   <Label TextLabel="In Bronchoalveolar lavage fluid (BALF)" GraphId="aaebb">
@@ -3149,16 +3149,16 @@
   <Label TextLabel="In Peripheral blood mononuclear cells (PBMC)" GraphId="ade0f">
     <Graphics CenterX="833.4355871287886" CenterY="3159.1562815655616" Width="457.1288257424228" Height="70.76566125290037" ZOrder="34564" FillColor="ffffff" FontWeight="Bold" FontSize="18" Valign="Middle" Color="0000cc" />
   </Label>
-  <Label TextLabel="Common protein-protein interactions identified commonly by&#xA;two or three studies (Stukalov et al, Gordon DE et al and Li et al)" GraphId="d490b">
+  <Label TextLabel="Common protein-protein interactions identified commonly by&#10;two or three studies (Stukalov et al, Gordon DE et al and Li et al)" GraphId="d490b">
     <Graphics CenterX="2094.0" CenterY="362.0" Width="500.0" Height="43.79888268156492" ZOrder="34567" FillColor="ffffff" FontWeight="Bold" FontStyle="Italic" FontSize="14" Valign="Middle" LineThickness="2.0" />
   </Label>
   <Label TextLabel="Mediated" GraphId="b18b6">
     <Graphics CenterX="332.42416092693827" CenterY="1186.6692181822348" Width="121.35571962617806" Height="30.661563635530456" ZOrder="34572" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Negative regulation of &#xA; gene/protein expression" GraphId="b90e6">
+  <Label TextLabel=" Negative regulation of &#10; gene/protein expression" GraphId="b90e6">
     <Graphics CenterX="309.0" CenterY="1915.9342495185797" Width="267.0" Height="63.83425742773943" ZOrder="34574" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel=" Positive regulation of  &#xA; gene/protein expression" GraphId="fe8f2">
+  <Label TextLabel=" Positive regulation of  &#10; gene/protein expression" GraphId="fe8f2">
     <Graphics CenterX="309.0" CenterY="1837.7064502907806" Width="267.0" Height="54.28985588333762" ZOrder="34575" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel=" Phospho (S/T) site" GraphId="b8460">
@@ -3182,19 +3182,19 @@
   <Label TextLabel="Through ACE2 activation" GraphId="d7672">
     <Graphics CenterX="302.07693889166944" CenterY="1138.1930482536538" Width="292.5004416822582" Height="32.294017743413505" ZOrder="34597" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
-  <Label TextLabel="Elevated expression of&#xA;cytokines and chemokines" GraphId="d1a93">
+  <Label TextLabel="Elevated expression of&#10;cytokines and chemokines" GraphId="d1a93">
     <Graphics CenterX="1269.454446262957" CenterY="2364.7994151562784" Width="250.0" Height="51.50079407749581" ZOrder="34610" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Cell invasion, migration, proliferation &#xA;and innate immunity" GraphId="e6bb0">
+  <Label TextLabel="Cell invasion, migration, proliferation &#10;and innate immunity" GraphId="e6bb0">
     <Graphics CenterX="949.7519611270085" CenterY="2366.9816301044507" Width="300.49607774598303" Height="52.66050493264448" ZOrder="34611" FillColor="ffffff" FontWeight="Bold" FontSize="16" Valign="Middle" Color="ff0033" />
   </Label>
-  <Label TextLabel="Common protein-protein interactions identified commonly by&#xA;two or three studies (Stukalov et al, Gordon DE et al and Li et al)" GraphId="bea15">
+  <Label TextLabel="Common protein-protein interactions identified commonly by&#10;two or three studies (Stukalov et al, Gordon DE et al and Li et al)" GraphId="bea15">
     <Graphics CenterX="493.5" CenterY="362.0" Width="475.0" Height="58.0" ZOrder="34614" FillColor="ffffff" FontWeight="Bold" FontStyle="Italic" FontSize="14" Valign="Middle" LineThickness="2.0" />
   </Label>
   <Label TextLabel=" truncated" GraphId="bfdc5">
     <Graphics CenterX="1898.5" CenterY="1276.4622641509434" Width="83.0" Height="30.924528301886767" ZOrder="34626" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="SARS-CoV-2 protein and &#xA;host protein intereaction" GraphId="c44c2">
+  <Label TextLabel="SARS-CoV-2 protein and &#10;host protein intereaction" GraphId="c44c2">
     <Graphics CenterX="306.0" CenterY="1079.8288879197016" Width="304.0" Height="62.34222416059674" ZOrder="34628" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
   <Label TextLabel="Mediated" GraphId="f5e8c">
@@ -3224,7 +3224,7 @@
   <Label TextLabel="mRNA" GraphId="c5979">
     <Graphics CenterX="243.8628741477841" CenterY="1975.2692818098624" Width="87.26278533260549" Height="30.289585169212565" ZOrder="35834" FillColor="ffffff" FontStyle="Italic" FontSize="20" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="In patients&#xA;in ICU " GraphId="b8152">
+  <Label TextLabel="In patients&#10;in ICU " GraphId="b8152">
     <Graphics CenterX="289.4871794871792" CenterY="3044.298209977264" Width="122.0" Height="38.96007483272297" ZOrder="35835" FillColor="ffffff" FontWeight="Bold" FontSize="18" Valign="Middle" Color="ff0033" />
   </Label>
   <Shape GraphId="c1256">
@@ -3342,7 +3342,7 @@
   </Group>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d7d">
+    <bp:PublicationXref rdf:id="d7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32838362</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Virus-Host Interactome and Proteomic Survey Reveal Potential Virulence Factors Influencing SARS-CoV-2 Pathogenesis.</bp:TITLE>
@@ -3366,7 +3366,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhu T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liang Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d9f">
+    <bp:PublicationXref rdf:id="d9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32619549</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ultra-High-Throughput Clinical Proteomics Reveals Classifiers of COVID-19 Infection.</bp:TITLE>
@@ -3406,7 +3406,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sander LE</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ralser M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab7">
+    <bp:PublicationXref rdf:id="ab7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1038/s41467-020-17665-9</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beef liver L-Glutamate dehydrogenase mechanism: presteady state study of the catalytic reduction of 2.oxoglutarate by NADPH.</bp:TITLE>
@@ -3419,7 +3419,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Risler Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Iwatsubo M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bfe">
+    <bp:PublicationXref rdf:id="bfe">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1101/2020.05.09.086165</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rat prostate carcinoma 11095-A: profile of organ- and tumor-specific antigens.</bp:TITLE>
@@ -3442,7 +3442,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lubaroff DM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bonney WW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec2">
+    <bp:PublicationXref rdf:id="ec2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32132184</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis for the recognition of SARS-CoV-2 by full-length human ACE2.</bp:TITLE>
@@ -3455,7 +3455,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd5">
+    <bp:PublicationXref rdf:id="bd5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32307550</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Downregulated Gene Expression Spectrum and Immune Responses Changed During the Disease Progression in Patients With COVID-19.</bp:TITLE>
@@ -3475,7 +3475,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jin R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e05">
+    <bp:PublicationXref rdf:id="e05">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32492406</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Proteomic and Metabolomic Characterization of COVID-19 Patient Sera.</bp:TITLE>
@@ -3521,12 +3521,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c9c">
+    <bp:PublicationXref rdf:id="c9c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32979938</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evasion of Type I Interferon by SARS-CoV-2.</bp:TITLE>
@@ -3542,7 +3542,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rajsbaum R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shi PY</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad4">
+    <bp:PublicationXref rdf:id="ad4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32573711</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Platelet gene expression and function in patients with COVID-19.</bp:TITLE>
@@ -3563,7 +3563,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rondina MT</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Campbell RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d44">
+    <bp:PublicationXref rdf:id="d44">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32555321</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The ORF3a protein of SARS-CoV-2 induces apoptosis in cells.</bp:TITLE>
@@ -3581,7 +3581,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Qiu Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou X</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f9c">
+    <bp:PublicationXref rdf:id="f9c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33422265</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ORF3a of the COVID-19 virus SARS-CoV-2 blocks HOPS complex-mediated assembly of the SNARE complex required for autolysosome formation.</bp:TITLE>
@@ -3597,7 +3597,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da3">
+    <bp:PublicationXref rdf:id="da3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32733001</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Activation and evasion of type I interferon responses by SARS-CoV-2.</bp:TITLE>
@@ -3619,7 +3619,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xiang Z</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d2b">
+    <bp:PublicationXref rdf:id="d2b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32228226</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transcriptomic characteristics of bronchoalveolar lavage fluid and peripheral blood mononuclear cells in COVID-19 patients.</bp:TITLE>
@@ -3644,7 +3644,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lan K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bfc">
+    <bp:PublicationXref rdf:id="bfc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33845483</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Multilevel proteomics reveals host perturbations by SARS-CoV-2 and SARS-CoV.</bp:TITLE>
@@ -3681,7 +3681,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mann M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pichlmair A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a09">
+    <bp:PublicationXref rdf:id="a09">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32376634</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell entry mechanisms of SARS-CoV-2.</bp:TITLE>
@@ -3695,7 +3695,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Auerbach A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Li F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd7">
+    <bp:PublicationXref rdf:id="cd7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32416070</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Imbalanced Host Response to SARS-CoV-2 Drives Development of COVID-19.</bp:TITLE>
@@ -3717,7 +3717,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Albrecht RA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">tenOever BR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d40">
+    <bp:PublicationXref rdf:id="d40">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32691695</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dysregulation in Akt/mTOR/HIF-1 signaling identified by proteo-transcriptomics of SARS-CoV-2 infected cells.</bp:TITLE>
@@ -3739,7 +3739,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mirazimi A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neogi U</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="faa">
+    <bp:PublicationXref rdf:id="faa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32048163</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clinical and biochemical indexes from 2019-nCoV infected patients linked to viral loads and lung injury.</bp:TITLE>
@@ -3767,7 +3767,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jiang C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a73">
+    <bp:PublicationXref rdf:id="a73">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32511476</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Upper airway gene expression differentiates COVID-19 from other acute respiratory illnesses and reveals suppression of innate immune responses by SARS-CoV-2.</bp:TITLE>
@@ -3797,12 +3797,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kistler A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Langelier C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">severe acute respiratory syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2945</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">severe acute respiratory syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2945</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bdc">
+    <bp:PublicationXref rdf:id="bdc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32353859</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A SARS-CoV-2 protein interaction map reveals targets for drug repurposing.</bp:TITLE>
@@ -3934,7 +3934,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shoichet BK</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Krogan NJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c58">
+    <bp:PublicationXref rdf:id="c58">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32838362</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Virus-Host Interactome and Proteomic Survey Reveal Potential Virulence Factors Influencing SARS-CoV-2 Pathogenesis.</bp:TITLE>
@@ -3958,12 +3958,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhu T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liang Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">respiratory system disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001308</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">respiratory system disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001308</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf2">
+    <bp:PublicationXref rdf:id="cf2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32555321</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beef liver L-Glutamate dehydrogenase mechanism: presteady state study of the catalytic reduction of 2.oxoglutarate by NADPH.</bp:TITLE>
@@ -3978,4 +3978,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

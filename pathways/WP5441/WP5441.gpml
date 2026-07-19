@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Artemisinin inhibition of uveal melanoma" Data-Source="WikiPathways" Version="WP5441_r140923" Author="[Eweitz]" Last-Modified="20251030113932" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Artemisinin inhibition of uveal melanoma" Data-Source="WikiPathways" Version="WP5441_r140923" Author="[Eweitz]" Last-Modified="20251030113932" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Farhan et al. (2021) note: "By acting in PI3K/AKT/mTOR, a pathway with recognized importance in cancer, artemisinin was shown to be able to impair the migration, invasion, and proliferation of UM cells."  Triangles indicate an increase or decrease in the adjacent entity.
 This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC8684509__OMCL2021-9911537.012.html.</Comment>
   <BiopaxRef>b64</BiopaxRef>
@@ -8,7 +8,7 @@ This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC
     <Graphics CenterX="232.0" CenterY="181.0" Width="60.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q423650" />
   </DataNode>
-  <DataNode TextLabel="Receptor &#xA;tyrosine &#xA;kinase" GraphId="b64cb" Type="GeneProduct">
+  <DataNode TextLabel="Receptor &#10;tyrosine &#10;kinase" GraphId="b64cb" Type="GeneProduct">
     <Graphics CenterX="232.0" CenterY="43.0" Width="70.0" Height="50.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="562b00" />
     <Xref Database="WikiPathways" ID="WP5471" />
   </DataNode>
@@ -18,7 +18,7 @@ This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC
   </DataNode>
   <DataNode TextLabel="Artemisinin" GraphId="e17e3" Type="Metabolite">
     <Graphics CenterX="119.0" CenterY="185.0" Width="90.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="223316" />
+    <Xref Database="ChEBI" ID="CHEBI:223316" />
   </DataNode>
   <DataNode TextLabel="PI3K" GraphId="d0f54" Type="GeneProduct">
     <Graphics CenterX="232.0" CenterY="118.0" Width="60.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="562b00" />
@@ -130,7 +130,7 @@ This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="217.5" CenterY="240.5" Width="377.0" Height="395.0" ZOrder="16390" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Mitochondrial&#xA;potential" GraphId="d54b6">
+  <Shape TextLabel="Mitochondrial&#10;potential" GraphId="d54b6">
     <Graphics CenterX="111.5" CenterY="365.0" Width="90.0" Height="35.0" ZOrder="16392" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Rotation="0.0" />
   </Shape>
   <Shape GraphId="a8b6d">
@@ -157,7 +157,7 @@ This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC
   <Group GroupId="a2589" GraphId="a2e3d" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b64">
+    <bp:PublicationXref rdf:id="b64">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34931134</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Artemisinin Inhibits the Migration and Invasion in Uveal Melanoma via Inhibition of the PI3K/AKT/mTOR Signaling Pathway.</bp:TITLE>
@@ -169,26 +169,25 @@ This pathway diagram was derived from https://pfocr.wikipathways.org/figures/PMC
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou Z</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zheng W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">phosphatidylinositol 3-kinase-Akt signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000232</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">phosphatidylinositol 3-kinase-Akt signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000232</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">melanoma</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1909</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">melanoma</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1909</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">uveal cancer</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3479</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">uveal cancer</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:3479</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">drug pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000754</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">drug pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000754</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

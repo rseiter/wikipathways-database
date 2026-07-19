@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Overview of proinflammatory and profibrotic mediators" Data-Source="WikiPathways" Version="WP5095_r128722" Author="[RaatsS, Ariajadhav, Marvin M2, Duygudd, Eweitz]" Last-Modified="20240221020910" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Overview of proinflammatory and profibrotic mediators" Data-Source="WikiPathways" Version="WP5095_r128722" Author="[RaatsS, Ariajadhav, Marvin M2, Duygudd, Eweitz]" Last-Modified="20240221020910" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Inflammatory cytokines leading to cytokine storm after NF-kappa-B and prostaglandin activation. KEGG pathway 05171 and a paper by Robb et al. was referenced for the pathway development.</Comment>
   <BiopaxRef>f46</BiopaxRef>
   <Graphics BoardWidth="2024.0" BoardHeight="966.0688585935743" />
@@ -402,7 +402,7 @@
   <DataNode TextLabel="Prostaglandin E2" GraphId="ad276" Type="Metabolite">
     <BiopaxRef>b86</BiopaxRef>
     <Graphics CenterX="280.36186821062313" CenterY="110.37498358514759" Width="125.60735507416203" Height="25.0" ZOrder="33150" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15551" />
+    <Xref Database="ChEBI" ID="CHEBI:15551" />
   </DataNode>
   <DataNode TextLabel="Prostaglandin I2" GraphId="f81cc" Type="Metabolite">
     <BiopaxRef>b86</BiopaxRef>
@@ -709,7 +709,7 @@
   <Label TextLabel="Colony stimulating factors" GraphId="a2493">
     <Graphics CenterX="829.3672370982664" CenterY="437.6954226513549" Width="187.4682395644295" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Shared IL-2β &#xA;chain (CD122)" GraphId="a797e">
+  <Label TextLabel="Shared IL-2β &#10;chain (CD122)" GraphId="a797e">
     <Graphics CenterX="853.5148215365981" CenterY="193.17604355716884" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Type I IFN" GraphId="ae317">
@@ -733,7 +733,7 @@
   <Label TextLabel="IL-17" GraphId="cfe72">
     <Graphics CenterX="1430.4627949183296" CenterY="160.82274652147572" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Common γ chain &#xA;receptor ligands" GraphId="d16f2">
+  <Label TextLabel="Common γ chain &#10;receptor ligands" GraphId="d16f2">
     <Graphics CenterX="642.4122807017545" CenterY="191.36116152450086" Width="119.41016333938296" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Adaptive immunity" GraphId="d37b6">
@@ -754,7 +754,7 @@
   <Label TextLabel="Type II IFN" GraphId="fa820">
     <Graphics CenterX="1610.6563823351462" CenterY="159.0078644888074" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Common β chain &#xA;(CD131) receptor &#xA;ligands" GraphId="ff51a">
+  <Label TextLabel="Common β chain &#10;(CD131) receptor &#10;ligands" GraphId="ff51a">
     <Graphics CenterX="750.5559588626735" CenterY="190.4537205081673" Width="120.0" Height="45.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Cytokine storm" GraphId="a5247">
@@ -791,12 +791,12 @@
   <Group GroupId="d1f03" GraphId="f050b" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pro-inflammatory cytokine mediated pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000926</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pro-inflammatory cytokine mediated pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000926</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f46">
+    <bp:PublicationXref rdf:id="f46">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24892271</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cytokines and chemokines: At the crossroads of cell signalling and inflammatory disease.</bp:TITLE>
@@ -807,7 +807,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hurst T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pennington DJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b86">
+    <bp:PublicationXref rdf:id="b86">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32700336</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Non-steroidal anti-inflammatory drugs, prostaglandins, and COVID-19.</bp:TITLE>
@@ -820,4 +820,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

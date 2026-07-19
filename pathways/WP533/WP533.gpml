@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Lysine biosynthesis" Data-Source="WikiPathways" Version="WP533_r140489" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250831185908" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Lysine biosynthesis" Data-Source="WikiPathways" Version="WP533_r140489" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250831185908" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">S. cerevisiae synthesizes the essential amino acid L-lysine via the L-alpha-aminoadipic acid pathway instead of the diaminopmelate pathway (CITS: [10714900]).  Originally proposed to be characteristic of fungi, recent studies suggest prokaryotes also synthesize lysine via the alpha-aminoadipic acid pathway (CITS: [11029074]). Intermediates in this pathway are often incorporated into secondary metabolites.  For example, it has been well- studied that alpha-aminoadipate is required for penicillin production (CITS: [10714900]).    Regulation of the lysine biosynthetic pathway in S. cerevisiae is an interaction between general amino acid control (via Gcn4p) (CITS: [Hinnebusch]), feedback inhibition of homocitrate synthase activity by lysine (CITS: [10103047]), and induction of Lys14p by alpha-aminoadipate semialdehyde (CITS: [10975256]). 
 
 Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
@@ -71,7 +71,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   </DataNode>
   <DataNode TextLabel="(1R,2S)-homoisocitrate" GraphId="bc1b9" Type="Metabolite">
     <Graphics CenterX="785.1050420168059" CenterY="304.62184873949565" Width="135.33613445378182" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15404" />
+    <Xref Database="ChEBI" ID="CHEBI:15404" />
   </DataNode>
   <DataNode TextLabel="LYS4" GraphId="bcd" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="LYS4" />
@@ -120,7 +120,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
     <Graphics CenterX="708.8767507002783" CenterY="585.0476190476184" Width="63.333333333333336" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="CAS" ID="53-57-6" />
   </DataNode>
-  <DataNode TextLabel="(S)-2-amino-6-oxohexanoate&#x9;" GraphId="e4dd7" Type="Metabolite">
+  <DataNode TextLabel="(S)-2-amino-6-oxohexanoate&#09;" GraphId="e4dd7" Type="Metabolite">
     <Graphics CenterX="562.5840336134474" CenterY="521.008403361345" Width="162.64705882352928" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="HMDB" ID="HMDB59595" />
   </DataNode>
@@ -471,7 +471,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
   <Group GroupId="aaac2" GraphId="ea325" Style="Group" />
   <InfoBox CenterX="5.0" CenterY="578.3333333333334" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="nvb">
+    <bp:PublicationXref rdf:id="nvb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10714900</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lysine biosynthesis and metabolism in fungi.</bp:TITLE>
@@ -480,7 +480,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zabriskie TM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jackson MD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f0b">
+    <bp:PublicationXref rdf:id="f0b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11029074</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">What is characteristic of fungal lysine synthesis through the alpha-aminoadipate pathway?</bp:TITLE>
@@ -489,12 +489,12 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nishida H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nishiyama M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d19">
+    <bp:PublicationXref rdf:id="d19">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10975256</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Characterisation of a tripartite nuclear localisation sequence in the regulatory protein Lys14 of Saccharomyces cerevisiae.</bp:TITLE>
@@ -505,7 +505,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Piérard A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dubois E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f64">
+    <bp:PublicationXref rdf:id="f64">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10103047</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In Saccharomyces cerevisae, feedback inhibition of homocitrate synthase isoenzymes by lysine modulates the activation of LYS gene expression by Lys14p.</bp:TITLE>
@@ -516,18 +516,17 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Piérard A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dubois E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lysine biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000074</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lysine biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000074</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfd">
+    <bp:PublicationXref rdf:id="cfd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://biocyc.org/pathway?orgid=META&amp;id=LYSINE-AMINOAD-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">L-lysine biosynthesis IV</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://biocyc.org/pathway?orgid=META&amp;id=LYSINE-AMINOAD-PWY</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

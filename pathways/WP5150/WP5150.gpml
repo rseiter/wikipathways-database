@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Spina bifida" Data-Source="WikiPathways" Version="WP5150_r134569" Author="[XNauts, Fehrhart, Egonw, Mkutmon, Eweitz]" Last-Modified="20240722225818" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Spina bifida" Data-Source="WikiPathways" Version="WP5150_r134569" Author="[XNauts, Fehrhart, Egonw, Mkutmon, Eweitz]" Last-Modified="20240722225818" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway explains how spina bifida occurs in development. Many genes in the pathway are known risk factors for spina bifida. The shortage of nucleotides in neuroepithelial cells slows the cellular replication leading to a "retarded" neural fold development.</Comment>
   <Graphics BoardWidth="2087.1370930966727" BoardHeight="972.6923434544052" />
   <DataNode TextLabel="DNA synthesis" GraphId="a47f9">
@@ -89,7 +89,7 @@
   </DataNode>
   <DataNode TextLabel="5-Methyl dCMP(1âˆ’) residue" GraphId="fedc2" Type="Metabolite" GroupRef="a156b">
     <Graphics CenterX="1926.1386485250637" CenterY="515.1213514577863" Width="186.90471159207573" Height="31.00000000000003" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="85454" />
+    <Xref Database="ChEBI" ID="CHEBI:85454" />
   </DataNode>
   <DataNode TextLabel="5-Methyltetrahydrofolate" GraphId="fff28" Type="Metabolite" GroupRef="b58ab">
     <Graphics CenterX="542.1599481255287" CenterY="380.7810294117646" Width="186.90471159207573" Height="31.00000000000003" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -139,12 +139,12 @@
   <DataNode TextLabel="S-Adenosylhomocysteine" GraphId="b45e2" Type="Metabolite" GroupRef="a156b">
     <BiopaxRef>cf5</BiopaxRef>
     <Graphics CenterX="1739.233936932988" CenterY="515.1213514577863" Width="186.90471159207578" Height="31.00000000000003" ZOrder="32795" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <DataNode TextLabel="S-Adenosylmethionine" GraphId="b9d9c" Type="Metabolite" GroupRef="ff0a0">
     <BiopaxRef>cf5</BiopaxRef>
     <Graphics CenterX="1703.4494431829878" CenterY="667.8917503676473" Width="186.90471159207578" Height="31.00000000000003" ZOrder="32796" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="67040" />
+    <Xref Database="ChEBI" ID="CHEBI:67040" />
   </DataNode>
   <DataNode TextLabel="DNMT3a" GraphId="a0da0" Type="GeneProduct" GroupRef="db5ee">
     <Graphics CenterX="1951.3977506354786" CenterY="603.4969510085932" Width="79.99999999999999" Height="20.000000000000068" ZOrder="32797" FontSize="10" Valign="Middle" />
@@ -505,10 +505,10 @@
   <Label TextLabel="Metabolite" GraphId="dc02d">
     <Graphics CenterX="1435.2380952380954" CenterY="75.23809523809526" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="Rectangle" Color="0066ff" />
   </Label>
-  <Label TextLabel="Cellular process&#xA;or pathway" GraphId="dc7f4">
+  <Label TextLabel="Cellular process&#10;or pathway" GraphId="dc7f4">
     <Graphics CenterX="1435.2380952380952" CenterY="158.6309523809524" Width="127.61904761904785" Height="31.54761904761901" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="339900" />
   </Label>
-  <Label TextLabel="inhibition&#xA;" GraphId="e55cf">
+  <Label TextLabel="inhibition&#10;" GraphId="e55cf">
     <Graphics CenterX="1277.3463768656716" CenterY="85.72599874014287" Width="48.82023879285885" Height="18.51773182957394" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Disease" GraphId="f0963">
@@ -546,12 +546,12 @@
   <Group GroupId="c1579" GraphId="ea8ff" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered folate metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001189</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered folate metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001189</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="efd">
+    <bp:PublicationXref rdf:id="efd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16924261</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neural tube defects and folate: case far from closed.</bp:TITLE>
@@ -562,17 +562,17 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">den Heijer M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Finnell RH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spina bifida</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080016</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">spina bifida</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080016</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neural tube defect</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080074</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neural tube defect</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080074</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bf4">
+    <bp:PublicationXref rdf:id="bf4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17470131</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Toward understanding the genetic basis of neural tube defects.</bp:TITLE>
@@ -582,12 +582,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Capra V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gros P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">folate metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000140</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">folate metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000140</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf5">
+    <bp:PublicationXref rdf:id="cf5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17389618</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Twenty-four non-synonymous polymorphisms in the one-carbon metabolic pathway and risk of colorectal adenoma in the Nurses' Health Study.</bp:TITLE>
@@ -600,12 +600,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Giovannucci EL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hunter DJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb0">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="eb0">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">One-Carbon metabolism (Homo Sapiens)</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.wikipathways.org/index.php/Pathway:WP241</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Michiel Adriaens</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chris Evelo</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Egon Willighagen</bp:AUTHORS>
@@ -622,7 +622,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Garima Thakur</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jeff</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e17">
+    <bp:PublicationXref rdf:id="e17">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4001864</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of S-adenosylmethionine in DNA synthesis and haemopoiesis.</bp:TITLE>
@@ -632,7 +632,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amess JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amos RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d81">
+    <bp:PublicationXref rdf:id="d81">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8752328</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Synthesis of the osmoprotectant glycine betaine in Bacillus subtilis: characterization of the gbsAB genes.</bp:TITLE>
@@ -643,12 +643,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schmid R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bremer E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuroepithelial stem cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0002259</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuroepithelial stem cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0002259</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d89">
+    <bp:PublicationXref rdf:id="d89">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24048206</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neural tube defects, folic acid and methylation.</bp:TITLE>
@@ -660,4 +660,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

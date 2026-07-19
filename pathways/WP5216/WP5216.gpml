@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Warburg effect modulated by deubiquitinating enzymes and their substrates" Data-Source="WikiPathways" Version="WP5216_r126981" Author="[Andra, Eweitz, Egonw, Marlen m]" Last-Modified="20230712122354" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Warburg effect modulated by deubiquitinating enzymes and their substrates" Data-Source="WikiPathways" Version="WP5216_r126981" Author="[Andra, Eweitz, Egonw, Marlen m]" Last-Modified="20230712122354" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Even in the presence of oxygen, cancer cells convert glucose to lactate as their main source for energy production, instead of using the citric acid cycle and oxidative phosphorylation. This process is called the Warburg effect. This pathway shows the effects deubiquitinating enzymes (DUBs) and their substrates have. DUBs free proteins of their ubiquitin chain, so that the proteins can resume their function in the cells rather than be degraded by the ubiquitin-proteasome system (UPS). 
 The deubiquitination of VHL via OTUD6B (part of a DUB subfamily) represses HIF-1α, whereas the direct deubiquitination of HIF-1a via DUBs leads to the increased expression of GLUT1 and VEGF. The transcription factor c-Myc helps regulate gene expression involved in the glucose metabolism (e.g., GLUT1, HK2, LDHA) and is stabilised by ubiquitin-specific proteases.  The PI3K/Akt pathway is also upregulated by deubiquitination of VEGF and Akt. This entails cell growth and apoptosis regulation, as well as promoted glucose transport to cancer cells and activating mTor, which improves glycolysis.
 It is shown in this pathway, how deubiquitinating enzymes play an important role in stabilizing different proteins, acting as oncoproteins and tumor suppressors equally.
@@ -16,7 +16,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="F1,6BP" GraphId="a6169" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="471.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="32966" />
+    <Xref Database="ChEBI" ID="CHEBI:32966" />
   </DataNode>
   <DataNode TextLabel="FOXO1" GraphId="a6eaf" Type="GeneProduct">
     <Graphics CenterX="125.15188335358445" CenterY="370.52004860267317" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -24,11 +24,11 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="GA3P" GraphId="aaf68" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="541.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17138" />
+    <Xref Database="ChEBI" ID="CHEBI:17138" />
   </DataNode>
   <DataNode TextLabel="1,3-BPG" GraphId="af493" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="612.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="89363" />
+    <Xref Database="ChEBI" ID="CHEBI:89363" />
   </DataNode>
   <DataNode TextLabel="AKT1" GraphId="b007e" Type="GeneProduct">
     <Graphics CenterX="728.0" CenterY="384.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -40,7 +40,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="3PG" GraphId="b5a74" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="677.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17050" />
+    <Xref Database="ChEBI" ID="CHEBI:17050" />
   </DataNode>
   <DataNode TextLabel="USP7" GraphId="bdc4f" Type="GeneProduct">
     <Graphics CenterX="66.66360874848111" CenterY="302.80643985419255" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -113,7 +113,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="Pyruvate" GraphId="da690" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="863.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15361" />
+    <Xref Database="ChEBI" ID="CHEBI:15361" />
   </DataNode>
   <DataNode TextLabel="HIF-1α" GraphId="dbe8a" Type="GeneProduct">
     <Graphics CenterX="794.0" CenterY="574.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -125,11 +125,11 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="Lactate" GraphId="deb1c" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="931.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="24996" />
+    <Xref Database="ChEBI" ID="CHEBI:24996" />
   </DataNode>
   <DataNode TextLabel="Glucose" GraphId="defb2" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="145.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="4167" />
+    <Xref Database="ChEBI" ID="CHEBI:4167" />
   </DataNode>
   <DataNode TextLabel="OTUD6B" GraphId="df580" Type="GeneProduct" GroupRef="c9cf9">
     <Graphics CenterX="459.54999999999995" CenterY="63.400000000000034" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -149,12 +149,12 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="Pyruvate" GraphId="e5139" Type="Metabolite">
     <Graphics CenterX="103.80000000000001" CenterY="801.2999999999997" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15361" />
+    <Xref Database="ChEBI" ID="CHEBI:15361" />
   </DataNode>
   <DataNode TextLabel="PEP" GraphId="e68d5" Type="Metabolite">
     <BiopaxRef>eb3</BiopaxRef>
     <Graphics CenterX="289.0" CenterY="800.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18021" />
+    <Xref Database="ChEBI" ID="CHEBI:18021" />
   </DataNode>
   <DataNode TextLabel="G6PC" GraphId="e91bf" Type="GeneProduct">
     <Graphics CenterX="182.75" CenterY="303.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -178,7 +178,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="G6P" GraphId="f7387" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="334.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="4170" />
+    <Xref Database="ChEBI" ID="CHEBI:4170" />
   </DataNode>
   <DataNode TextLabel="VEGF" GraphId="f9fb4" Type="GeneProduct">
     <BiopaxRef>b2c</BiopaxRef>
@@ -187,15 +187,15 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   </DataNode>
   <DataNode TextLabel="Glucose" GraphId="fb4c7" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="264.0" Width="90.0" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="4167" />
+    <Xref Database="ChEBI" ID="CHEBI:4167" />
   </DataNode>
   <DataNode TextLabel="F6P" GraphId="b914e" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="402.0" Width="90.0" Height="25.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61527" />
+    <Xref Database="ChEBI" ID="CHEBI:61527" />
   </DataNode>
   <DataNode TextLabel="2PG" GraphId="c5ab2" Type="Metabolite">
     <Graphics CenterX="289.0" CenterY="739.0" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="24344" />
+    <Xref Database="ChEBI" ID="CHEBI:24344" />
   </DataNode>
   <DataNode TextLabel="FOXO1" GraphId="aa632" Type="GeneProduct">
     <Graphics CenterX="843.1518833535845" CenterY="424.52004860267317" Width="90.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" />
@@ -759,7 +759,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
   <Group GroupId="a39cd" GraphId="f0720" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb3">
+    <bp:PublicationXref rdf:id="eb3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21591214</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phosphoenolpyruvate: An end to hand-waving.</bp:TITLE>
@@ -768,12 +768,12 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Behrman EJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gopalan V</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycolysis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000640</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycolysis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000640</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b2c">
+    <bp:PublicationXref rdf:id="b2c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23216836</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">VEGFA and tumour angiogenesis.</bp:TITLE>
@@ -782,7 +782,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Claesson-Welsh L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Welsh M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="adb">
+    <bp:PublicationXref rdf:id="adb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.3390/IJMS22126173</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Regulation of Cancer Metabolism by Deubiquitinating Enzymes: The Warburg Effect</bp:TITLE>
@@ -791,7 +791,7 @@ This pathway is based on figure 3 featured in “Regulation of Cancer Metabolism
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">So-Hee Kim:
 Kwang-hyun Baek</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a18">
+    <bp:PublicationXref rdf:id="a18">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30742905</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PIK3CA in cancer: The past 30 years.</bp:TITLE>
@@ -800,11 +800,10 @@ Kwang-hyun Baek</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arafeh R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samuels Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:162</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:162</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

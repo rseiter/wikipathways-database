@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="22q11.2 copy number variation syndrome" Data-Source="WikiPathways" Version="WP4657_r142436" Author="[Fehrhart, Victoravr, Egonw, MaintBot, L Dupuis, Mlatorre, Eweitz, Ddigles]" Last-Modified="20260209062913" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="22q11.2 copy number variation syndrome" Data-Source="WikiPathways" Version="WP4657_r142436" Author="[Fehrhart, Victoravr, Egonw, MaintBot, L Dupuis, Mlatorre, Eweitz, Ddigles]" Last-Modified="20260209062913" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The 22q11.2 deletion syndrome can result in the loss of up to 46 protein-coding genes, which have wide-spread effects on human development. The loss of TBX1 is thought to be responsible for a large proportion of the 22q11.2DS phenotype, due its role in the development of the heart, thymus, thyroid, parathyroids and more.</Comment>
   <Graphics BoardWidth="3174.812467260336" BoardHeight="2228.4363807632685" />
   <DataNode TextLabel="FAM230E" Type="GeneProduct">
@@ -34,7 +34,7 @@
     <Graphics CenterX="1424.8496993987976" CenterY="2063.12625250501" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q190016" />
   </DataNode>
-  <DataNode TextLabel="ABHD17AP4&#xA;" GraphId="a399c" Type="GeneProduct">
+  <DataNode TextLabel="ABHD17AP4&#10;" GraphId="a399c" Type="GeneProduct">
     <Graphics CenterX="1043.2436017350685" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000229107" />
   </DataNode>
@@ -71,11 +71,11 @@
     <Graphics CenterX="971.9889779559185" CenterY="2009.0180360721447" Width="204.31863727454868" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:57880" />
   </DataNode>
-  <DataNode TextLabel="tRNA modification in the &#xA;nucleus and cytosol" GraphId="adac6" Type="Pathway">
+  <DataNode TextLabel="tRNA modification in the &#10;nucleus and cytosol" GraphId="adac6" Type="Pathway">
     <Graphics CenterX="1359.562504684106" CenterY="1399.558570036723" Width="162.69317244997436" Height="35.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP3561" />
   </DataNode>
-  <DataNode TextLabel="KRT18P62&#xA;" GraphId="adbbe" Type="GeneProduct">
+  <DataNode TextLabel="KRT18P62&#10;" GraphId="adbbe" Type="GeneProduct">
     <Graphics CenterX="625.4354966742419" CenterY="486.26840686956984" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000233471" />
   </DataNode>
@@ -107,7 +107,7 @@
     <Graphics CenterX="1990.0541125541138" CenterY="1384.6590909090908" Width="231.1471861471861" Height="28.950216450216942" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4443" />
   </DataNode>
-  <DataNode TextLabel="RNY1P9&#xA;" GraphId="bb3a1" Type="GeneProduct">
+  <DataNode TextLabel="RNY1P9&#10;" GraphId="bb3a1" Type="GeneProduct">
     <Graphics CenterX="2802.761674024226" CenterY="1319.68487895782" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000255156" />
   </DataNode>
@@ -123,7 +123,7 @@
     <Graphics CenterX="1410.3408055136974" CenterY="528.2038860064646" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Pfam" ID="PF00804" />
   </DataNode>
-  <DataNode TextLabel="RN7SL168P&#xA;" GraphId="bf1a3" Type="GeneProduct">
+  <DataNode TextLabel="RN7SL168P&#10;" GraphId="bf1a3" Type="GeneProduct">
     <Graphics CenterX="895.4354966742419" CenterY="486.2684068695698" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000244296" />
   </DataNode>
@@ -135,7 +135,7 @@
     <Graphics CenterX="2169.6969696969704" CenterY="1385.2813852813854" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000130669" />
   </DataNode>
-  <DataNode TextLabel="KRT18P5&#xA;" GraphId="c3c96" Type="GeneProduct">
+  <DataNode TextLabel="KRT18P5&#10;" GraphId="c3c96" Type="GeneProduct">
     <Graphics CenterX="503.24360173506943" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000236670" />
   </DataNode>
@@ -155,7 +155,7 @@
     <Graphics CenterX="1568.4090909090899" CenterY="1636.3636363636379" Width="114.09090909090921" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="Wikidata" ID="Q994741" />
   </DataNode>
-  <DataNode TextLabel="39S mitochondrial large &#xA;ribosomal subunit" GraphId="c74a9" Type="Complex">
+  <DataNode TextLabel="39S mitochondrial large &#10;ribosomal subunit" GraphId="c74a9" Type="Complex">
     <Graphics CenterX="940.4014396456271" CenterY="553.5506644518291" Width="150.20487264673307" Height="26.896456256921507" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="Complex Portal" ID="CPX-5226" />
   </DataNode>
@@ -183,7 +183,7 @@
     <Graphics CenterX="2399.4460199230757" CenterY="2036.1087315810412" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:29016" />
   </DataNode>
-  <DataNode TextLabel="RNU6-225P&#xA;" GraphId="cbab7" Type="GeneProduct">
+  <DataNode TextLabel="RNU6-225P&#10;" GraphId="cbab7" Type="GeneProduct">
     <Graphics CenterX="2532.7616740242256" CenterY="1319.6848789578203" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000207343" />
   </DataNode>
@@ -207,7 +207,7 @@
     <Graphics CenterX="1030.0601202404832" CenterY="2034.0681362725434" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:30616" />
   </DataNode>
-  <DataNode TextLabel="SMPD4P1&#xA;" GraphId="d5856" Type="GeneProduct">
+  <DataNode TextLabel="SMPD4P1&#10;" GraphId="d5856" Type="GeneProduct">
     <Graphics CenterX="773.2436017350697" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000223553" />
   </DataNode>
@@ -239,7 +239,7 @@
     <Graphics CenterX="2633.032757669108" CenterY="1588.7822018594554" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000100150" />
   </DataNode>
-  <DataNode TextLabel="SLC9A3P2&#xA;" GraphId="df799" Type="GeneProduct">
+  <DataNode TextLabel="SLC9A3P2&#10;" GraphId="df799" Type="GeneProduct">
     <Graphics CenterX="953.243601735069" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000238125" />
   </DataNode>
@@ -251,7 +251,7 @@
     <Graphics CenterX="1466.8715128972278" CenterY="333.27583263703605" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000133794" />
   </DataNode>
-  <DataNode TextLabel="FAM230G&#xA;" GraphId="e14a2" Type="GeneProduct">
+  <DataNode TextLabel="FAM230G&#10;" GraphId="e14a2" Type="GeneProduct">
     <Graphics CenterX="2260.014755644635" CenterY="1320.8680288234686" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="990099" />
     <Xref Database="Ensembl" ID="ENSG00000188280" />
   </DataNode>
@@ -263,7 +263,7 @@
     <Graphics CenterX="2399.4460199230757" CenterY="2061.10873158104" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:25094" />
   </DataNode>
-  <DataNode TextLabel="LINC00895&#xA;" GraphId="e5cac" Type="GeneProduct">
+  <DataNode TextLabel="LINC00895&#10;" GraphId="e5cac" Type="GeneProduct">
     <Graphics CenterX="1358.22619434866" CenterY="486.2684068695698" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="990099" />
     <Xref Database="Ensembl" ID="ENSG00000281548" />
   </DataNode>
@@ -279,7 +279,7 @@
     <Graphics CenterX="1055.1154895826412" CenterY="230.317956910515" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000189056" />
   </DataNode>
-  <DataNode TextLabel="IGLL4P&#xA;" GraphId="e934a" Type="GeneProduct">
+  <DataNode TextLabel="IGLL4P&#10;" GraphId="e934a" Type="GeneProduct">
     <Graphics CenterX="863.2436017350689" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000276427" />
   </DataNode>
@@ -291,11 +291,11 @@
     <Graphics CenterX="590.3174507386943" CenterY="2041.808035125582" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000198911" />
   </DataNode>
-  <DataNode TextLabel="Activation of gene expression&#xA;by SREBF (SREBP)" GraphId="ebd98" Type="Pathway">
+  <DataNode TextLabel="Activation of gene expression&#10;by SREBF (SREBP)" GraphId="ebd98" Type="Pathway">
     <Graphics CenterX="590.3174507386943" CenterY="2115.182688193801" Width="186.8053149023724" Height="30.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP2706" />
   </DataNode>
-  <DataNode TextLabel="SNORA77B&#xA;" GraphId="ec0ca" Type="GeneProduct">
+  <DataNode TextLabel="SNORA77B&#10;" GraphId="ec0ca" Type="GeneProduct">
     <Graphics CenterX="1629.8342808284192" CenterY="1320.8680288234693" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="990099" />
     <Xref Database="Ensembl" ID="ENSG00000264346" />
   </DataNode>
@@ -316,7 +316,7 @@
     <Graphics CenterX="2075.237221430817" CenterY="1998.4016225221537" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000278637" />
   </DataNode>
-  <DataNode TextLabel="RN7SL812P&#xA;" GraphId="f306c" Type="GeneProduct">
+  <DataNode TextLabel="RN7SL812P&#10;" GraphId="f306c" Type="GeneProduct">
     <Graphics CenterX="413.24360173506915" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000242876" />
   </DataNode>
@@ -336,25 +336,25 @@
     <Graphics CenterX="1313.243601735069" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000226287" />
   </DataNode>
-  <DataNode TextLabel="C22orf39&#xA;" GraphId="f6e8d" Type="GeneProduct">
+  <DataNode TextLabel="C22orf39&#10;" GraphId="f6e8d" Type="GeneProduct">
     <Graphics CenterX="805.4354966742419" CenterY="486.2684068695698" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000242259" />
   </DataNode>
-  <DataNode TextLabel="BCR(KLHL22) E3 &#xA;ubiquitin ligase complex" GraphId="f74de" Type="Complex" GroupRef="b162c">
+  <DataNode TextLabel="BCR(KLHL22) E3 &#10;ubiquitin ligase complex" GraphId="f74de" Type="Complex" GroupRef="b162c">
     <Graphics CenterX="2708.527881619141" CenterY="1408.847214388936" Width="139.4215877276779" Height="30.657997639937093" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="G protein signaling&#xA;pathways" GraphId="f8482" Type="Pathway">
+  <DataNode TextLabel="G protein signaling&#10;pathways" GraphId="f8482" Type="Pathway">
     <Graphics CenterX="357.9664723032069" CenterY="1407.4526239067072" Width="117.88629737609301" Height="28.243440233236015" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP35" />
   </DataNode>
-  <DataNode TextLabel="CCDC74BP1&#xA;" GraphId="f8634" Type="GeneProduct">
+  <DataNode TextLabel="CCDC74BP1&#10;" GraphId="f8634" Type="GeneProduct">
     <Graphics CenterX="683.2436017350695" CenterY="1943.781264499988" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="666666" />
     <Xref Database="Ensembl" ID="ENSG00000250261" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="f86ff" Type="Metabolite">
     <Graphics CenterX="2215.2767409262083" CenterY="2119.1466727310717" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15422" />
+    <Xref Database="ChEBI" ID="CHEBI:15422" />
   </DataNode>
   <DataNode TextLabel="NPRL2" GraphId="f8759" Type="GeneProduct" GroupRef="e6fb9">
     <Graphics CenterX="2492.792818204231" CenterY="1605.9480475346516" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -421,7 +421,7 @@
     <Graphics CenterX="1674.9074564506814" CenterY="603.8087402745323" Width="90.0" Height="25.0" ZOrder="33323" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000169704" />
   </DataNode>
-  <DataNode TextLabel="Translocation of SLC2A4&#xA; to the plasma membrane " GraphId="a9c32" Type="Pathway">
+  <DataNode TextLabel="Translocation of SLC2A4&#10; to the plasma membrane " GraphId="a9c32" Type="Pathway">
     <Graphics CenterX="489.6100860790932" CenterY="649.812460530646" Width="167.1688671613415" Height="25.0" ZOrder="33324" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP2777" />
   </DataNode>
@@ -543,7 +543,7 @@
     <Graphics CenterX="533.2281665502114" CenterY="604.2449435834865" Width="90.0" Height="25.0" ZOrder="33458" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000181856" />
   </DataNode>
-  <DataNode TextLabel="SEPTIN5&#xA;" GraphId="f429b" Type="GeneProduct">
+  <DataNode TextLabel="SEPTIN5&#10;" GraphId="f429b" Type="GeneProduct">
     <Comment>CDCrel-1</Comment>
     <Graphics CenterX="1479.8465994499352" CenterY="486.26840686956984" Width="90.0" Height="25.0" ZOrder="33459" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000184702" />
@@ -994,12 +994,12 @@
     <Graphics CenterX="1466.16200821182" CenterY="278.3896211243185" Width="90.0" Height="25.0" ZOrder="33609" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P51449" />
   </DataNode>
-  <DataNode TextLabel="SEPTIN5&#xA;" GraphId="de2c2" Type="GeneProduct">
+  <DataNode TextLabel="SEPTIN5&#10;" GraphId="de2c2" Type="GeneProduct">
     <Comment>CDCrel-1</Comment>
     <Graphics CenterX="1480.0941613404075" CenterY="410.8220452791725" Width="90.0" Height="25.0" ZOrder="33615" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000184702" />
   </DataNode>
-  <DataNode TextLabel="SEPTIN5&#xA;" GraphId="a483d" Type="GeneProduct">
+  <DataNode TextLabel="SEPTIN5&#10;" GraphId="a483d" Type="GeneProduct">
     <Comment>CDCrel-1</Comment>
     <Graphics CenterX="2762.2956610520027" CenterY="646.3258765340456" Width="90.0" Height="25.0" ZOrder="33619" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000184702" />
@@ -2657,23 +2657,23 @@
       <Anchor Position="0.4" Shape="None" GraphId="a3efe" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="Increased expression&#xA;in gastric and other&#xA;cancers" GraphId="a8b23">
+  <Label TextLabel="Increased expression&#10;in gastric and other&#10;cancers" GraphId="a8b23">
     <BiopaxRef>e06</BiopaxRef>
     <Graphics CenterX="783.0932649302794" CenterY="109.34852670349923" Width="121.19047619047615" Height="45.83333333333326" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="LCR22D&#xA;21,500,000" GraphId="ae4b2">
+  <Label TextLabel="LCR22D&#10;21,500,000" GraphId="ae4b2">
     <Graphics CenterX="3092.312467260336" CenterY="1888.141715932046" Width="105.0" Height="29.5" ZOrder="28672" FillColor="cccccc" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
   </Label>
-  <Label TextLabel="cell division cycle regulatory protein&#xA;cytoskeleton organization&#xA;neurotransmitter release" GraphId="b65a3">
+  <Label TextLabel="cell division cycle regulatory protein&#10;cytoskeleton organization&#10;neurotransmitter release" GraphId="b65a3">
     <Graphics CenterX="1450.5902777777787" CenterY="702.5173611111115" Width="201.25000000000057" Height="42.881944444444144" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend" GraphId="b69c3">
     <Graphics CenterX="2889.530090684254" CenterY="79.96702390766698" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="exact function &#xA;unknown" GraphId="beca6">
+  <Label TextLabel="exact function &#10;unknown" GraphId="beca6">
     <Graphics CenterX="305.7075840500388" CenterY="1372.1657544957004" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="unknown&#xA;function" GraphId="c12c8">
+  <Label TextLabel="unknown&#10;function" GraphId="c12c8">
     <Graphics CenterX="840.179955703213" CenterY="436.3233665559256" Width="62.718715393134275" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Schizophrenia risk gene" GraphId="c219e">
@@ -2685,11 +2685,11 @@
   <Label TextLabel="Neurite outgrowth" GraphId="c8fab">
     <Graphics CenterX="1989.6212121212118" CenterY="1418.1818181818192" Width="117.72727272727258" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Amino acid transporter &#xA;activity questioned" GraphId="cf727">
+  <Label TextLabel="Amino acid transporter &#10;activity questioned" GraphId="cf727">
     <BiopaxRef>b8b</BiopaxRef>
     <Graphics CenterX="2437.8848228735765" CenterY="1884.0934634058601" Width="135.9737029140013" Height="38.0863539445627" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Candidate gene for&#xA;oculo-auriculo-vertebral &#xA;spectrum (OAVS) asymmetry" GraphId="d210a">
+  <Label TextLabel="Candidate gene for&#10;oculo-auriculo-vertebral &#10;spectrum (OAVS) asymmetry" GraphId="d210a">
     <BiopaxRef>d43</BiopaxRef>
     <Graphics CenterX="1870.9140002456097" CenterY="162.9654472804399" Width="157.39499873177886" Height="56.81314623338261" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
@@ -2699,27 +2699,27 @@
   <Label TextLabel="chr22:21,465,672" GraphId="e326c">
     <Graphics CenterX="2895.7476804406056" CenterY="1892.6651160888098" Width="121.56612529002476" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="unknown function&#xA;ubiquitin carboxyl-terminal &#xA;hydrolase activity" GraphId="e3c63">
+  <Label TextLabel="unknown function&#10;ubiquitin carboxyl-terminal &#10;hydrolase activity" GraphId="e3c63">
     <Graphics CenterX="2350.050477512306" CenterY="1439.780369121974" Width="141.10389610389544" Height="38.47402597402561" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="unknown function&#xA;no information&#xA;available, yet" GraphId="ec8f2">
+  <Label TextLabel="unknown function&#10;no information&#10;available, yet" GraphId="ec8f2">
     <Graphics CenterX="2707.9630033995177" CenterY="2005.9840106695403" Width="113.23027718550124" Height="45.9044065387352" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="unclear function&#xA;possibly involved in &#xA;mitochondria function&#xA;neurodevelopment" GraphId="f35c2">
+  <Label TextLabel="unclear function&#10;possibly involved in &#10;mitochondria function&#10;neurodevelopment" GraphId="f35c2">
     <BiopaxRef>da9</BiopaxRef>
     <Graphics CenterX="925.3915910964544" CenterY="1503.642827699918" Width="127.78235779060131" Height="64.43734542456696" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Translocation" GraphId="f5249">
     <Graphics CenterX="2858.095238095238" CenterY="554.2857142857142" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="unknown function&#xA;possible candidate for&#xA;retinitis pigmentosa" GraphId="f89f6">
+  <Label TextLabel="unknown function&#10;possible candidate for&#10;retinitis pigmentosa" GraphId="f89f6">
     <BiopaxRef>a4a</BiopaxRef>
     <Graphics CenterX="1813.8228699551573" CenterY="1464.602017937219" Width="134.68609865470867" Height="55.84828101644234" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Reward-mediating &#xA;mesocorticolimbic&#xA;pathways" GraphId="d20a5">
+  <Label TextLabel="Reward-mediating &#10;mesocorticolimbic&#10;pathways" GraphId="d20a5">
     <Graphics CenterX="1098.4718195302721" CenterY="1806.8914466450067" Width="101.2443976897076" Height="40.14555140680564" ZOrder="33295" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="MIM-stimulation of an enzyme or a gene &#xA;leading to its activation or expression" GraphId="db8af">
+  <Label TextLabel="MIM-stimulation of an enzyme or a gene &#10;leading to its activation or expression" GraphId="db8af">
     <Graphics CenterX="2923.534805685098" CenterY="358.1545562849636" Width="259.3204225352091" Height="25.0" ZOrder="33296" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Data node for a micro RNA or another RNA gene" GraphId="e6b0c">
@@ -2740,7 +2740,7 @@
   <Label TextLabel="Complex" GraphId="b7bf9">
     <Graphics CenterX="2850.2792774352497" CenterY="598.5930915410469" Width="62.46331677525687" Height="25.0" ZOrder="33302" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="MIM-gap of knowledge on the &#xA;exact nature of the interaction" GraphId="d89c4">
+  <Label TextLabel="MIM-gap of knowledge on the &#10;exact nature of the interaction" GraphId="d89c4">
     <Graphics CenterX="2897.372198054797" CenterY="485.6750006418882" Width="265.53169014084375" Height="25.0" ZOrder="33303" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="MIM-transcription-translation of a gene" GraphId="e66c4">
@@ -2749,7 +2749,7 @@
   <Label TextLabel="Data node for a metabolite" GraphId="d9822">
     <Graphics CenterX="2887.784943085488" CenterY="149.18285182100783" Width="181.26733948665583" Height="25.0" ZOrder="33305" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Dashed line indicates unclear mechanism&#xA;of interaction/unclear intermediates" GraphId="b387e">
+  <Label TextLabel="Dashed line indicates unclear mechanism&#10;of interaction/unclear intermediates" GraphId="b387e">
     <Graphics CenterX="2925.445529785127" CenterY="518.1080916787048" Width="242.20774647887427" Height="25.0" ZOrder="33306" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Data node for a gene or its product" GraphId="cea3d">
@@ -2761,39 +2761,39 @@
   <Label TextLabel="MIM-binding of a compound to another" GraphId="b22da">
     <Graphics CenterX="2917.982255762974" CenterY="277.9124261144428" Width="248.18433655599475" Height="25.0" ZOrder="33309" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Synaptic transmission&#xA;at thalamocortical &#xA;glutamatergic projections&#xA;" GraphId="ff1b7">
+  <Label TextLabel="Synaptic transmission&#10;at thalamocortical &#10;glutamatergic projections&#10;" GraphId="ff1b7">
     <Comment>In mice</Comment>
     <Graphics CenterX="1231.4564547457717" CenterY="1808.7980363972013" Width="134.6097183530938" Height="45.86532066338587" ZOrder="33310" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="degradation &#xA;of ubiquitin&#xA;fusion proteins" GraphId="b6972">
+  <Label TextLabel="degradation &#10;of ubiquitin&#10;fusion proteins" GraphId="b6972">
     <Graphics CenterX="1075.4354966742421" CenterY="560.4034144626797" Width="91.94835680751159" Height="37.986250838363596" ZOrder="33412" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="nucleosome assembly&#xA;during sperm nucleus &#xA;decondensation" GraphId="c58a7">
-    <Comment></Comment>
+  <Label TextLabel="nucleosome assembly&#10;during sperm nucleus &#10;decondensation" GraphId="c58a7">
+    <Comment />
     <Graphics CenterX="801.7239694600513" CenterY="707.6547204928439" Width="121.065125428624" Height="51.533419627846385" ZOrder="33413" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Apoptosis&#xA;through &#xA;caspase &#xA;activation" GraphId="e95f7">
+  <Label TextLabel="Apoptosis&#10;through &#10;caspase &#10;activation" GraphId="e95f7">
     <Graphics CenterX="1790.184630244835" CenterY="2032.727742794416" Width="64.62974244424127" Height="63.26657528683117" ZOrder="33414" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Neurite outgrowth&#xA;in neural precursor&#xA;cells" GraphId="b7a0d">
+  <Label TextLabel="Neurite outgrowth&#10;in neural precursor&#10;cells" GraphId="b7a0d">
     <Graphics CenterX="590.473105832808" CenterY="732.7274722839275" Width="101.24439768970775" Height="42.052141158998914" ZOrder="33415" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="mitochondrial redox&#xA;homeostasis " GraphId="ba400">
+  <Label TextLabel="mitochondrial redox&#10;homeostasis " GraphId="ba400">
     <Graphics CenterX="547.2732947036175" CenterY="1392.9332619658653" Width="122.61194029850725" Height="31.902985074626713" ZOrder="33416" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Mitochondrion" GraphId="ea3cc">
     <Graphics CenterX="352.52766981144543" CenterY="637.1097608014625" Width="90.0" Height="25.0" ZOrder="33417" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="DNA unwinding &#xA;during replication &#xA;elongation " GraphId="a2bf2">
+  <Label TextLabel="DNA unwinding &#10;during replication &#10;elongation " GraphId="a2bf2">
     <Graphics CenterX="1165.435496674242" CenterY="561.7421025483558" Width="105.36217303822963" Height="43.35177733065068" ZOrder="33418" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="cell cycle-dependent&#xA;histone gene&#xA;transcription" GraphId="d8405">
+  <Label TextLabel="cell cycle-dependent&#10;histone gene&#10;transcription" GraphId="d8405">
     <Graphics CenterX="716.0114898140948" CenterY="781.2949105410328" Width="123.4197580645162" Height="61.90444758064517" ZOrder="33419" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Mesenchyme" GraphId="c18a0">
     <Graphics CenterX="2213.0406016475754" CenterY="757.8969363948662" Width="90.0" Height="25.0" ZOrder="33420" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Vesicle fusion at the &#xA;endoplasmic reticulum or Golgi&#xA; membranes" GraphId="bdfb7">
+  <Label TextLabel="Vesicle fusion at the &#10;endoplasmic reticulum or Golgi&#10; membranes" GraphId="bdfb7">
     <Graphics CenterX="1582.9128868083574" CenterY="2022.1735789498355" Width="187.50264084507037" Height="45.109154929577514" ZOrder="33421" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Asymmetric remodelling of PAA" GraphId="bde0c">
@@ -2835,7 +2835,7 @@
   <Label TextLabel="Data node for a pseudo gene" GraphId="c1239">
     <Graphics CenterX="2896.2048628625516" CenterY="199.86043131485118" Width="174.6141819418351" Height="25.0" ZOrder="33607" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Circadian &#xA;expression&#xA;cycle" GraphId="fc30e">
+  <Label TextLabel="Circadian &#10;expression&#10;cycle" GraphId="fc30e">
     <Graphics CenterX="1578.6316848983627" CenterY="290.0235667191076" Width="72.28915662650479" Height="44.628514056224844" ZOrder="33613" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="U" GraphId="f7dd6">
@@ -2856,13 +2856,13 @@
   <Label TextLabel="U" GraphId="cba37">
     <Graphics CenterX="2805.5952380952453" CenterY="659.0476190476185" Width="32.61904761904789" Height="25.0" ZOrder="33641" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="LCR22C&#xA;21,000,000" GraphId="b89f5">
+  <Label TextLabel="LCR22C&#10;21,000,000" GraphId="b89f5">
     <Graphics CenterX="2130.8734939759006" CenterY="1941.6596385542168" Width="105.0" Height="29.5" ZOrder="33653" FillColor="cccccc" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
   </Label>
-  <Label TextLabel="LCR22B&#xA;20,500,000" GraphId="af734">
+  <Label TextLabel="LCR22B&#10;20,500,000" GraphId="af734">
     <Graphics CenterX="593.873493975904" CenterY="1912.6596385542168" Width="105.0" Height="29.5" ZOrder="33654" FillColor="cccccc" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
   </Label>
-  <Label TextLabel="LCR22A&#xA;&lt;19,000,000" GraphId="fb397">
+  <Label TextLabel="LCR22A&#10;&lt;19,000,000" GraphId="fb397">
     <Graphics CenterX="133.24636805235878" CenterY="131.6179584552655" Width="105.0" Height="29.5" ZOrder="33655" FillColor="cccccc" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
   </Label>
   <Shape GraphId="a43a7" GroupRef="e5b7a">
@@ -2959,12 +2959,12 @@
   <Group GroupId="ed926" GraphId="fa6fe" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="daf">
+    <bp:PublicationXref rdf:id="daf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23454892</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Signature MicroRNA expression patterns identified in humans with 22q11.2 deletion/DiGeorge syndrome.</bp:TITLE>
@@ -2979,7 +2979,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pascual MV</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">van Oers NSC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac3">
+    <bp:PublicationXref rdf:id="ac3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10024240</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A molecular pathway revealing a genetic basis for human cardiac and craniofacial defects.</bp:TITLE>
@@ -2991,7 +2991,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thomas T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Srivastava D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d88">
+    <bp:PublicationXref rdf:id="d88">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11201742</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of a receptor mediating Nogo-66 inhibition of axonal regeneration.</bp:TITLE>
@@ -3001,7 +3001,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GrandPre T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Strittmatter SM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ede">
+    <bp:PublicationXref rdf:id="ede">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7961848</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cloning and characterization of a human phosphatidylinositol 4-kinase.</bp:TITLE>
@@ -3010,7 +3010,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wong K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cantley LC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e61">
+    <bp:PublicationXref rdf:id="e61">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29305086</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Candidate Schizophrenia Risk Gene DGCR2 Regulates Early Steps of Corticogenesis.</bp:TITLE>
@@ -3019,7 +3019,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molinard-Chenu A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dayer A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f14">
+    <bp:PublicationXref rdf:id="f14">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23455478</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ubiquitylation-dependent localization of PLK1 in mitosis.</bp:TITLE>
@@ -3038,7 +3038,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peter M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sumara I</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfa">
+    <bp:PublicationXref rdf:id="cfa">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9242461</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cloning of P2XM, a novel human P2X receptor gene regulated by p53.</bp:TITLE>
@@ -3052,7 +3052,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nakamura Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tokino T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="be5">
+    <bp:PublicationXref rdf:id="be5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12422217</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">P75 interacts with the Nogo receptor as a co-receptor for Nogo, MAG and OMgp.</bp:TITLE>
@@ -3064,7 +3064,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Segal R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">He Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fce">
+    <bp:PublicationXref rdf:id="fce">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15044604</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression analysis of the human testis-specific serine/threonine kinase (TSSK) homologues. A TSSK member is present in the equatorial segment of human sperm.</bp:TITLE>
@@ -3082,7 +3082,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Herr JC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Visconti PE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad1">
+    <bp:PublicationXref rdf:id="ad1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25084529</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Decreased DGCR8 expression and miRNA dysregulation in individuals with 22q11.2 deletion syndrome.</bp:TITLE>
@@ -3099,7 +3099,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simon TJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tassone F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f77">
+    <bp:PublicationXref rdf:id="f77">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26068709</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A novel disorder reveals clathrin heavy chain-22 is essential for human pain and touch development.</bp:TITLE>
@@ -3119,7 +3119,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Royle SJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Woods CG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd0">
+    <bp:PublicationXref rdf:id="cd0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24904170</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Specific disruption of thalamic inputs to the auditory cortex in schizophrenia models.</bp:TITLE>
@@ -3135,7 +3135,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blundon JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zakharenko SS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fdf">
+    <bp:PublicationXref rdf:id="fdf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15736167</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Retinoic acid down-regulates Tbx1 expression in vivo and in vitro.</bp:TITLE>
@@ -3146,7 +3146,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">James CT</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scambler PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ece">
+    <bp:PublicationXref rdf:id="ece">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19778628</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DGCR6L, a novel PAK4 interaction protein, regulates PAK4-mediated migration of human gastric cancer cell via LIMK1.</bp:TITLE>
@@ -3159,7 +3159,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhu G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Li F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc3">
+    <bp:PublicationXref rdf:id="cc3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24449907</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Processing of microRNA primary transcripts requires heme in mammalian cells.</bp:TITLE>
@@ -3171,7 +3171,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Weiss S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ce9">
+    <bp:PublicationXref rdf:id="ce9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14559152</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">SEPT5_v2 is a parkin-binding protein.</bp:TITLE>
@@ -3193,7 +3193,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dawson TM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wolozin B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b20">
+    <bp:PublicationXref rdf:id="b20">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29454968</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ess2 bridges transcriptional regulators and spliceosomal complexes via distinct interacting domains.</bp:TITLE>
@@ -3209,7 +3209,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nakagawa S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Makishima M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e06">
+    <bp:PublicationXref rdf:id="e06">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29719408</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of DiGeorge syndrome critical region gene 9, a long noncoding RNA, in gastric cancer.</bp:TITLE>
@@ -3220,7 +3220,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ye M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ea5">
+    <bp:PublicationXref rdf:id="ea5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23055042</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human Bop is a novel BH3-only member of the Bcl-2 protein family.</bp:TITLE>
@@ -3237,7 +3237,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pan L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tang H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bcb">
+    <bp:PublicationXref rdf:id="bcb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15621527</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Formation of MacroH2A-containing senescence-associated heterochromatin foci and senescence driven by ASF1a and HIRA.</bp:TITLE>
@@ -3258,7 +3258,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaufman PD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adams PD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c36">
+    <bp:PublicationXref rdf:id="c36">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9790763</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isolation and characterization of a human gene containing a nuclear localization signal from the critical region for velo-cardio-facial syndrome on 22q11.</bp:TITLE>
@@ -3271,7 +3271,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Skoultchi A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morrow B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f81">
+    <bp:PublicationXref rdf:id="f81">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15146457</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification and characterization of ANKK1: a novel kinase gene closely linked to DRD2 on chromosome band 11q23.1.</bp:TITLE>
@@ -3281,7 +3281,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Johnstone EC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Walton RT</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f04">
+    <bp:PublicationXref rdf:id="f04">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24675081</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MicroRNA-9 and microRNA-326 regulate human dopamine D2 receptor expression, and the microRNA-mediated expression regulation is altered by a genetic variant.</bp:TITLE>
@@ -3295,7 +3295,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shi J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Duan J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f87">
+    <bp:PublicationXref rdf:id="f87">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23231787</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hemizygous mutations in SNAP29 unmask autosomal recessive conditions and contribute to atypical findings in patients with 22q11.2DS.</bp:TITLE>
@@ -3318,7 +3318,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zackai EH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jerome-Majewska LA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="efc">
+    <bp:PublicationXref rdf:id="efc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20036641</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GABA(B) receptor subunit 1 binds to proteins affected in 22q11 deletion syndrome.</bp:TITLE>
@@ -3328,7 +3328,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deschermeier C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kornau HC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb2">
+    <bp:PublicationXref rdf:id="eb2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22140376</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Unmasking of a Recessive SCARF2 Mutation by a 22q11.12 de novo Deletion in a Patient with Van den Ende-Gupta Syndrome.</bp:TITLE>
@@ -3343,7 +3343,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Renieri A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clerici D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb2">
+    <bp:PublicationXref rdf:id="cb2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23682772</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human GGT2 does not autocleave into a functional enzyme: A cautionary tale for interpretation of microarray data on redox signaling.</bp:TITLE>
@@ -3355,7 +3355,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sherry DM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hanigan MH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fcf">
+    <bp:PublicationXref rdf:id="fcf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19247433</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chordin is a modifier of tbx1 for the craniofacial malformations of 22q11 deletion syndrome phenotypes in mouse.</bp:TITLE>
@@ -3364,7 +3364,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choi M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Klingensmith J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d2d">
+    <bp:PublicationXref rdf:id="d2d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10779340</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Facilitated nucleocytoplasmic shuttling of the Ran binding protein RanBP1.</bp:TITLE>
@@ -3373,7 +3373,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Plafker K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Macara IG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a62">
+    <bp:PublicationXref rdf:id="a62">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16799563</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An ARC/Mediator subunit required for SREBP control of cholesterol and lipid homeostasis.</bp:TITLE>
@@ -3397,7 +3397,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wagner G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Näär AM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc5">
+    <bp:PublicationXref rdf:id="dc5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23332760</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Derepression of a neuronal inhibitor due to miRNA dysregulation in a schizophrenia-related microdeletion.</bp:TITLE>
@@ -3409,7 +3409,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karayiorgou M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gogos JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e10">
+    <bp:PublicationXref rdf:id="e10">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16483939</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Localization of MCM2-7, Cdc45, and GINS to the site of DNA unwinding during eukaryotic DNA replication.</bp:TITLE>
@@ -3421,7 +3421,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Takisawa H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Walter JC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fe1">
+    <bp:PublicationXref rdf:id="fe1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10321247</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The septin CDCrel-1 binds syntaxin and inhibits exocytosis.</bp:TITLE>
@@ -3432,7 +3432,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bowser R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trimble WS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d4b">
+    <bp:PublicationXref rdf:id="d4b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9710638</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Core histones and HIRIP3, a novel histone-binding protein, directly interact with WD repeat protein HIRA.</bp:TITLE>
@@ -3446,7 +3446,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Almouzni G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lipinski M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="edc">
+    <bp:PublicationXref rdf:id="edc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29769719</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">KLHL22 activates amino-acid-dependent mTORC1 signalling to promote tumorigenesis and ageing.</bp:TITLE>
@@ -3460,7 +3460,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xie Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec6">
+    <bp:PublicationXref rdf:id="ec6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15175244</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tbx1 has a dual role in the morphogenesis of the cardiac outflow tract.</bp:TITLE>
@@ -3474,7 +3474,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lindsay EA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baldini A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e18">
+    <bp:PublicationXref rdf:id="e18">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30502085</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TRMT2A is a novel cell cycle regulator that suppresses cell proliferation.</bp:TITLE>
@@ -3487,7 +3487,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kuno A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Takahashi S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d09">
+    <bp:PublicationXref rdf:id="d09">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11705709</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Association of ZNF74 gene genotypes with age-at-onset of schizophrenia.</bp:TITLE>
@@ -3501,7 +3501,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamakawa-Kobayashi K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arinami T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="df8">
+    <bp:PublicationXref rdf:id="df8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18845538</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parkin regulates Eg5 expression by Hsp70 ubiquitination-dependent inactivation of c-Jun NH2-terminal kinase.</bp:TITLE>
@@ -3518,7 +3518,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Joshi HC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ace">
+    <bp:PublicationXref rdf:id="ace">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19011233</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Supportive evidence for reduced expression of GNB1L in schizophrenia.</bp:TITLE>
@@ -3548,7 +3548,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nawa H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Arinami T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d2e">
+    <bp:PublicationXref rdf:id="d2e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12223416</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A genetic link between Tbx1 and fibroblast growth factor signaling.</bp:TITLE>
@@ -3561,7 +3561,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lindsay EA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baldini A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e8e">
+    <bp:PublicationXref rdf:id="e8e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9063746</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">UFD1L, a developmentally expressed ubiquitination gene, is deleted in CATCH 22 syndrome.</bp:TITLE>
@@ -3580,7 +3580,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ottolenghi S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dallapiccola B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c73">
+    <bp:PublicationXref rdf:id="c73">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27813118</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MicroRNA-649 promotes HSV-1 replication by directly targeting MALT1.</bp:TITLE>
@@ -3592,7 +3592,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fad">
+    <bp:PublicationXref rdf:id="fad">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32910366</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LncRNA FAM230B Promotes Gastric Cancer Growth and Metastasis byRegulating the miR-27a-5p/TOP2A Axis.</bp:TITLE>
@@ -3608,7 +3608,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yao Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">He Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="abe">
+    <bp:PublicationXref rdf:id="abe">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9598310</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The gene encoding a cationic amino acid transporter (SLC7A4) maps to the region deleted in the velocardiofacial syndrome.</bp:TITLE>
@@ -3625,7 +3625,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Andria G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sebastio G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc9">
+    <bp:PublicationXref rdf:id="cc9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19478182</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A role for the CHC22 clathrin heavy-chain isoform in human glucose metabolism.</bp:TITLE>
@@ -3641,7 +3641,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kucherlapati R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brodsky FM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d5f">
+    <bp:PublicationXref rdf:id="d5f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24748541</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIC2 is a novel dosage-dependent regulator of cardiac development located within the distal 22q11 deletion syndrome region.</bp:TITLE>
@@ -3656,7 +3656,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bhattacharya S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scambler PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d86">
+    <bp:PublicationXref rdf:id="d86">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29393141</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LINC00037 Inhibits Proliferation of Renal Cell Carcinoma Cells in an Epidermal Growth Factor Receptor-Dependent Way.</bp:TITLE>
@@ -3667,7 +3667,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xu Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zheng W</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b49">
+    <bp:PublicationXref rdf:id="b49">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15996652</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Loss of Gbx2 results in neural crest cell patterning and pharyngeal arch artery defects in the mouse embryo.</bp:TITLE>
@@ -3676,7 +3676,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Byrd NA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Meyers EN</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e57">
+    <bp:PublicationXref rdf:id="e57">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16556915</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tbx1 affects asymmetric cardiac morphogenesis by regulating Pitx2 in the secondary heart field.</bp:TITLE>
@@ -3689,7 +3689,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Campione M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morrow BE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfc">
+    <bp:PublicationXref rdf:id="cfc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9710624</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The exon splicing silencer in human immunodeficiency virus type 1 Tat exon 3 is bipartite and acts early in spliceosome assembly.</bp:TITLE>
@@ -3699,7 +3699,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rauch D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stoltzfus CM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d7d">
+    <bp:PublicationXref rdf:id="d7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16267379</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Differential control of Bmal1 circadian transcription by REV-ERB and ROR nuclear receptors.</bp:TITLE>
@@ -3710,7 +3710,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Giguère V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cermakian N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b58">
+    <bp:PublicationXref rdf:id="b58">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18003636</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Strong evidence that GNB1L is associated with schizophrenia.</bp:TITLE>
@@ -3733,7 +3733,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">O'Donovan MC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Owen MJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ecb">
+    <bp:PublicationXref rdf:id="ecb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10601307</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The zinc finger cluster domain of RanBP2 is a specific docking site for the nuclear export factor, exportin-1.</bp:TITLE>
@@ -3745,7 +3745,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schick D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ferreira PA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="adf">
+    <bp:PublicationXref rdf:id="adf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12909588</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of claudin interactions in airway tight junctional permeability.</bp:TITLE>
@@ -3757,7 +3757,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carson JL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Johnson LG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b2c">
+    <bp:PublicationXref rdf:id="b2c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17412710</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Is COMT a susceptibility gene for schizophrenia?</bp:TITLE>
@@ -3767,7 +3767,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Owen MJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">O'Donovan MC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ab5">
+    <bp:PublicationXref rdf:id="ab5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16428860</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phosphorylation of RanGAP1 stabilizes its interaction with Ran and RanBP1.</bp:TITLE>
@@ -3778,7 +3778,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Katahira J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yoneda Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad4">
+    <bp:PublicationXref rdf:id="ad4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24067371</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CUL3 and protein kinases: insights from PLK1/KLHL22 interaction.</bp:TITLE>
@@ -3788,7 +3788,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kleiss C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sumara I</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a1b">
+    <bp:PublicationXref rdf:id="a1b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16109395</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Microarray analysis detects differentially expressed genes in the pharyngeal region of mice lacking Tbx1.</bp:TITLE>
@@ -3803,7 +3803,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ataliotis P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scambler PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d43">
+    <bp:PublicationXref rdf:id="d43">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32893956</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Candidate genes of oculo-auriculo-vertebral spectrum in 22q region: A systematic review.</bp:TITLE>
@@ -3816,7 +3816,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rosa RFM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zen PRG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a4a">
+    <bp:PublicationXref rdf:id="a4a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32454406</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comparative exome sequencing reveals novel candidate genes for retinitis pigmentosa.</bp:TITLE>
@@ -3829,7 +3829,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xiao X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang Q</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="da9">
+    <bp:PublicationXref rdf:id="da9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31276219</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">TANGO2 deficiency as a cause of neurodevelopmental delay with indirect effects on mitochondrial energy metabolism.</bp:TITLE>
@@ -3849,7 +3849,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sterky FH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Darin N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b94">
+    <bp:PublicationXref rdf:id="b94">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18469815</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Altered brain microRNA biogenesis contributes to phenotypic deficits in a 22q11-deletion mouse model.</bp:TITLE>
@@ -3867,7 +3867,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karayiorgou M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gogos JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec8">
+    <bp:PublicationXref rdf:id="ec8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31127867</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIC2, a new transcription activator of SIRT1.</bp:TITLE>
@@ -3881,7 +3881,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kim KS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hur MW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aed">
+    <bp:PublicationXref rdf:id="aed">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19745164</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tbx1 regulates proliferation and differentiation of multipotent heart progenitors.</bp:TITLE>
@@ -3892,7 +3892,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tang S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baldini A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e96">
+    <bp:PublicationXref rdf:id="e96">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17046230</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Coactivator control of cardiovascular growth and remodeling.</bp:TITLE>
@@ -3901,7 +3901,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu N</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Olson EN</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b81">
+    <bp:PublicationXref rdf:id="b81">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9700206</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Goosecoid-like, a gene deleted in DiGeorge and velocardiofacial syndromes, recognizes DNA with a bicoid-like specificity and is expressed in the developing mouse brain.</bp:TITLE>
@@ -3913,7 +3913,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oakey RJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Budarf ML</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cc6">
+    <bp:PublicationXref rdf:id="cc6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12023038</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human septin-septin interaction: CDCrel-1 partners with KIAA0202.</bp:TITLE>
@@ -3927,7 +3927,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Busse A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zieger B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c11">
+    <bp:PublicationXref rdf:id="c11">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10473610</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">GTP hydrolysis links initiation and termination of nuclear import on the nucleoporin nup358.</bp:TITLE>
@@ -3936,7 +3936,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yaseen NR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Blobel G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="abc">
+    <bp:PublicationXref rdf:id="abc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15821743</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The orphan nuclear receptor RORalpha regulates circadian transcription of the mammalian core-clock Bmal1.</bp:TITLE>
@@ -3945,7 +3945,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Akashi M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Takumi T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="af1">
+    <bp:PublicationXref rdf:id="af1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9346935</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Direct interaction of the KRAB/Cys2-His2 zinc finger protein ZNF74 with a hyperphosphorylated form of the RNA polymerase II largest subunit.</bp:TITLE>
@@ -3957,7 +3957,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vincent M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aubry M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6a">
+    <bp:PublicationXref rdf:id="e6a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17000704</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dissection of Tbx1 and Fgf interactions in mouse models of 22q11DS suggests functional redundancy.</bp:TITLE>
@@ -3973,7 +3973,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Campione M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morrow BE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b42">
+    <bp:PublicationXref rdf:id="b42">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15764604</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular cloning and characterization of a human AIF-like gene with ability to induce apoptosis.</bp:TITLE>
@@ -3985,7 +3985,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zheng J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bonanno JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b88">
+    <bp:PublicationXref rdf:id="b88">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11891283</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Genetic variation at the 22q11 PRODH2/DGCR6 locus presents an unusual pattern and increases susceptibility to schizophrenia.</bp:TITLE>
@@ -4004,7 +4004,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gogos JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karayiorgou M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bdb">
+    <bp:PublicationXref rdf:id="bdb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7882974</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Co-activation of RanGTPase and inhibition of GTP dissociation by Ran-GTP binding protein RanBP1.</bp:TITLE>
@@ -4016,7 +4016,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dong W</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ponstingl H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f88">
+    <bp:PublicationXref rdf:id="f88">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16767699</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human endothelial cell septins: SEPT11 is an interaction partner of SEPT5.</bp:TITLE>
@@ -4034,7 +4034,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huber M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zieger B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b00">
+    <bp:PublicationXref rdf:id="b00">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16399079</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crkl deficiency disrupts Fgf8 signaling in a mouse model of 22q11 deletion syndromes.</bp:TITLE>
@@ -4048,7 +4048,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Talbot A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Imamoto A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c6e">
+    <bp:PublicationXref rdf:id="c6e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8887666</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recruitment of the tinman homolog Nkx-2.5 by serum response factor activates cardiac alpha-actin gene transcription.</bp:TITLE>
@@ -4057,12 +4057,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen CY</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schwartz RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurological disorder pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000178</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurological disorder pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000178</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e8a">
+    <bp:PublicationXref rdf:id="e8a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11832950</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RanGAP mediates GTP hydrolysis without an arginine finger.</bp:TITLE>
@@ -4073,7 +4073,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wittinghofer A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vetter IR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc6">
+    <bp:PublicationXref rdf:id="dc6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30901624</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DGCR2 influences cortical thickness through a mechanism independent of schizophrenia pathogenesis.</bp:TITLE>
@@ -4100,7 +4100,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mari JJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jackowski AP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bed">
+    <bp:PublicationXref rdf:id="bed">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9731536</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">HIRA, a mammalian homologue of Saccharomyces cerevisiae transcriptional co-repressors, interacts with Pax3.</bp:TITLE>
@@ -4112,7 +4112,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lipinski M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scambler PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb0">
+    <bp:PublicationXref rdf:id="cb0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11058098</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The armadillo repeat region targets ARVCF to cadherin-based cellular junctions.</bp:TITLE>
@@ -4128,7 +4128,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Eppenberger H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Starzinski-Powitz A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="db1">
+    <bp:PublicationXref rdf:id="db1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23284264</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hematological abnormalities and 22q11.2 deletion syndrome.</bp:TITLE>
@@ -4140,7 +4140,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zen PR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Paskulin GA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aef">
+    <bp:PublicationXref rdf:id="aef">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18357469</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The human gamma-glutamyltransferase gene family.</bp:TITLE>
@@ -4151,7 +4151,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warburton D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sneddon TP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b9f">
+    <bp:PublicationXref rdf:id="b9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11543634</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The human mitochondrial ribosomal protein genes: mapping of 54 genes to the chromosomes and implications for human disorders.</bp:TITLE>
@@ -4166,12 +4166,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Watanabe K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tanaka T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">velocardiofacial syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:12583</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">velocardiofacial syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:12583</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac2">
+    <bp:PublicationXref rdf:id="ac2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8887666</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recruitment of the tinman homolog Nkx-2.5 by serum response factor activates cardiac alpha-actin gene transcription.</bp:TITLE>
@@ -4180,7 +4180,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen CY</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Schwartz RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bc5">
+    <bp:PublicationXref rdf:id="bc5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15561719</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Human THAP7 is a chromatin-associated, histone tail-binding protein that represses transcription via recruitment of HDAC3 and nuclear hormone receptor corepressor.</bp:TITLE>
@@ -4193,7 +4193,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yu J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chakravarti D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c85">
+    <bp:PublicationXref rdf:id="c85">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12909369</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Isolation of new splice isoforms, characterization and expression analysis of the human septin SEPT8 (KIAA0202).</bp:TITLE>
@@ -4207,12 +4207,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Busse A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zieger B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d4e">
+    <bp:PublicationXref rdf:id="d4e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19995937</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19995937</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Cul3-KLHL21 E3 ubiquitin ligase targets aurora B to midzone microtubules in anaphase and is required for cytokinesis.</bp:TITLE>
@@ -4227,7 +4227,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sumara I</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peter M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b0b">
+    <bp:PublicationXref rdf:id="b0b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7616957</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">RanBP1, a Ras-like nuclear G protein binding to Ran/TC4, inhibits RCC1 via Ran/TC4.</bp:TITLE>
@@ -4240,7 +4240,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ohba T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nishimoto T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f1b">
+    <bp:PublicationXref rdf:id="f1b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20122914</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hes1 expression is reduced in Tbx1 null cells and is required for the development of structures affected in 22q11 deletion syndrome.</bp:TITLE>
@@ -4257,7 +4257,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bhattacharya S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scambler PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b8b">
+    <bp:PublicationXref rdf:id="b8b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12049641</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression of solute carrier 7A4 (SLC7A4) in the plasma membrane is not sufficient to mediate amino acid transport activity.</bp:TITLE>
@@ -4270,7 +4270,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Strand D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Closs EI</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb8">
+    <bp:PublicationXref rdf:id="cb8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30368668</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Delineation of LZTR1 mutation-positive patients with Noonan syndrome and identification of LZTR1 binding to RAF1-PPP1CB complexes.</bp:TITLE>
@@ -4292,7 +4292,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kure S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aoki Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aff">
+    <bp:PublicationXref rdf:id="aff">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12533514</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tbx1 is regulated by tissue-specific forkhead proteins through a common Sonic hedgehog-responsive enhancer.</bp:TITLE>
@@ -4308,7 +4308,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamagishi C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Srivastava D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eec">
+    <bp:PublicationXref rdf:id="eec">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16251970</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The histone H3.3 chaperone HIRA is essential for chromatin assembly in the male pronucleus.</bp:TITLE>
@@ -4323,4 +4323,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

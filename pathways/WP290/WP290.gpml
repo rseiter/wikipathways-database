@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Superpathway polyamine biosynthesis" Data-Source="WikiPathways" Version="WP290_r140485" Author="[M.Braymer, MaintBot, Khanspers, Ddigles, Egonw, Eweitz]" Last-Modified="20250830074757" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Superpathway polyamine biosynthesis" Data-Source="WikiPathways" Version="WP290_r140485" Author="[M.Braymer, MaintBot, Khanspers, Ddigles, Egonw, Eweitz]" Last-Modified="20250830074757" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">In S. cerevisiae, the biosynthesis of putrescine, spermidine, and spermine begins with two intermediates from amino acid metabolism: ornithine, an intermediate of arginine biosynthesis and degradation, and S-adenosylmethionine (AdoMet), a metabolite of methionine and a ubiquitous methyl group donor for many biological reactions. At the start of the pathway, ornithine is decarboxylated to putrescine by ornithine decarboxylase (Spe1p) while S-adenosylmethionine decarboxylase (Spe2p) decarboxylates AdoMet. Spermidine synthase (Spe3p) then catalyzes the transfer of an aminopropyl group from decarboxylated AdoMet to putrescine, converting the two substrates to 5-methylthioadenosine (MTA) and spermidine, respectively. In an analogous reaction, spermidine can go on to react with decarboxylated AdoMet via spermine synthase (Spe4p) to yield spermine and another molecule of MTA. Spermidine but not spermine is essential for growth in S. cerevisiae.
 
 MTA, a major byproduct of the polyamine biosynthesis pathway, is also the principal substrate for the methionine salvage pathway. The methionine salvage pathway recycles MTA produced during polyamine biosynthesis or other cellular processes back into methionine. In S. cerevisiae, the polyamine biosynthesis pathway and the methionine salvage pathway together are estimated to account for 11-19% of the methionine used by a methionine auxotroph grown on limiting methionine.
@@ -33,13 +33,13 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
     <Graphics CenterX="141.39915966386553" CenterY="342.2408963585436" Width="127.0" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
     <Xref Database="CAS" ID="2457-80-9" />
   </DataNode>
-  <DataNode TextLabel="5'-methylthioadenosine&#xA;" GraphId="d0b" Type="Metabolite" GroupRef="e43ff">
+  <DataNode TextLabel="5'-methylthioadenosine&#10;" GraphId="d0b" Type="Metabolite" GroupRef="e43ff">
     <Graphics CenterX="424.0" CenterY="401.3333333333333" Width="126.0" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
     <Xref Database="CAS" ID="2457-80-9" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl 3-(methylsulfanyl)propylamine" GraphId="e09" Type="Metabolite">
     <Graphics CenterX="561.5" CenterY="215.0" Width="213.33333333333334" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57443" />
+    <Xref Database="ChEBI" ID="CHEBI:57443" />
   </DataNode>
   <DataNode TextLabel="putrescine" GraphId="e0b" Type="Metabolite">
     <Graphics CenterX="119.67507002801128" CenterY="208.5574229691876" Width="86.33333333333333" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -61,27 +61,27 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="f49ed" Type="Metabolite">
     <Graphics CenterX="66.52591036414569" CenterY="123.10364145658252" Width="40.83333333333337" Height="19.0" ZOrder="32770" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="fc8a9" Type="Metabolite">
     <Graphics CenterX="63.22338935574234" CenterY="165.15406162464973" Width="46.83333333333337" Height="19.0" ZOrder="32771" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="c7089" Type="Metabolite">
     <Graphics CenterX="561.5" CenterY="92.9607843137255" Width="122.5" Height="19.0" ZOrder="32772" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="b420c" Type="Metabolite">
     <Graphics CenterX="499.4166666666667" CenterY="124.96078431372544" Width="40.83333333333337" Height="19.0" ZOrder="32773" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="fae91" Type="Metabolite">
     <Graphics CenterX="502.4166666666667" CenterY="165.9607843137254" Width="46.83333333333337" Height="19.0" ZOrder="32774" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e62ff" Type="Metabolite" GroupRef="e43ff">
     <Graphics CenterX="424.0" CenterY="422.6666666666667" Width="40.83333333333337" Height="19.0" ZOrder="32775" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine biosynthesis" GraphId="ab111" Type="Pathway">
     <Graphics CenterX="561.5" CenterY="29.294117647058826" Width="195.0" Height="25.0" ZOrder="32776" FontWeight="Bold" FontSize="10" Valign="Middle" ShapeType="None" Color="14961e" />
@@ -221,23 +221,22 @@ Description adapted from [yeastgenome.org](https://pathway.yeastgenome.org/).</C
   <Group GroupId="e43ff" GraphId="f3094" Style="Group" />
   <InfoBox CenterX="481.6666666666667" CenterY="335.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f45">
+    <bp:PublicationXref rdf:id="f45">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=POLYAMSYN-YEAST-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">superpathway of polyamine biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amines and polyamines metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000211</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amines and polyamines metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000211</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

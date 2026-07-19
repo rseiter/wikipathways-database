@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Triglyceride biosynthesis" Data-Source="WikiPathways" Version="WP266_r139569" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250622053353" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Triglyceride biosynthesis" Data-Source="WikiPathways" Version="WP266_r139569" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250622053353" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Triacylglycerol (TAG) is the major lipid reserve in plants and animals. The assembly of TAG occurs in the endoplasmic reticulum (ER). Four consecutive reactions are catalyzed by ER membrane bound enzymes. The two intermediates, phosphatidate and 1,2-diacylglycerol, are also substrates for the synthesis of membrane lipids glycosylglycerides and phosphoglycerides. Thus, the last step in the pathway, catalyzed by diacylglycerol acyltransferase, is the only dedicated step in triacylglycerol synthesis.
 
 Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
@@ -18,11 +18,11 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="1,2-diacyl-sn-glycerol 3-phosphate" GraphId="b2af1" Type="Metabolite">
     <Graphics CenterX="332.759259259258" CenterY="347.9074074074071" Width="198.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29089" />
+    <Xref Database="ChEBI" ID="CHEBI:29089" />
   </DataNode>
   <DataNode TextLabel="Phosphate" GraphId="c3644" Type="Metabolite">
     <Graphics CenterX="407.75925925925924" CenterY="438.9074074074071" Width="76.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="43474" />
+    <Xref Database="ChEBI" ID="CHEBI:43474" />
   </DataNode>
   <DataNode TextLabel="SCT1" GraphId="cb880" Type="GeneProduct" GroupRef="a9daa">
     <Graphics CenterX="253.29629629629534" CenterY="102.90740740740748" Width="55.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -34,15 +34,15 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="triacyl-sn-glycerol" GraphId="cf64d" Type="Metabolite">
     <Graphics CenterX="332.6342592592575" CenterY="662.7870370370383" Width="124.25" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="64615" />
+    <Xref Database="ChEBI" ID="CHEBI:64615" />
   </DataNode>
   <DataNode TextLabel="1-acyl-sn-glycero-3-phosphocholine" GraphId="d97ed" Type="Metabolite">
     <Graphics CenterX="99.42592592592615" CenterY="606.0185185185192" Width="200.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17504" />
+    <Xref Database="ChEBI" ID="CHEBI:17504" />
   </DataNode>
   <DataNode TextLabel="1,2-diacyl-sn-glycerol" GraphId="dce5f" Type="Metabolite">
     <Graphics CenterX="332.7592592592575" CenterY="481.9074074074071" Width="126.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17815" />
+    <Xref Database="ChEBI" ID="CHEBI:17815" />
   </DataNode>
   <DataNode TextLabel="Acyl-CoA" GraphId="df041" Type="Metabolite">
     <Graphics CenterX="410.75925925925935" CenterY="100.90740740740748" Width="64.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -50,19 +50,19 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="1-acyl-sn-glycerol 3-phosphate" GraphId="f64b0" Type="Metabolite">
     <Graphics CenterX="332.634259259258" CenterY="207.90740740740748" Width="191.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16975" />
+    <Xref Database="ChEBI" ID="CHEBI:16975" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="f8051" Type="Metabolite">
     <Graphics CenterX="403.2592592592592" CenterY="388.9074074074071" Width="59.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="phosphatidylcholine" GraphId="fc4d6" Type="Metabolite">
     <Graphics CenterX="131.9861111111117" CenterY="538.8703703703709" Width="118.25" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16110" />
+    <Xref Database="ChEBI" ID="CHEBI:16110" />
   </DataNode>
   <DataNode TextLabel="sn-glycerol 3-phosphate" GraphId="fe042" Type="Metabolite">
     <Graphics CenterX="332.6342592592575" CenterY="44.65740740740741" Width="150.25" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57597" />
+    <Xref Database="ChEBI" ID="CHEBI:57597" />
   </DataNode>
   <DataNode TextLabel="GPT2" GraphId="afdf5" Type="GeneProduct" GroupRef="a9daa">
     <Graphics CenterX="253.29629629629534" CenterY="134.9074074074075" Width="55.0" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" />
@@ -252,19 +252,19 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   <Group GroupId="a9daa" GraphId="cfb24" Style="Group" />
   <InfoBox CenterX="658.3333333333334" CenterY="481.6666666666667" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fdf">
+    <bp:PublicationXref rdf:id="fdf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=NIL&amp;object=TRIGLSYN-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diacylglycerol and triacylglycerol biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yeast Pathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">triacylglycerol biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000736</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">triacylglycerol biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000736</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="yen">
+    <bp:PublicationXref rdf:id="yen">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16916618</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Synthesis, storage and degradation of neutral lipids in yeast.</bp:TITLE>
@@ -274,11 +274,10 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Athenstaedt K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Daum G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

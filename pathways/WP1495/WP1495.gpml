@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Glycine metabolism" Data-Source="WikiPathways" Version="WP1495_r139879" Author="[Essam Sharaf, Khanspers, AlexanderPico, MaintBot, Egonw, Mkutmon, Eweitz]" Last-Modified="20250709174357" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Glycine metabolism" Data-Source="WikiPathways" Version="WP1495_r139879" Author="[Essam Sharaf, Khanspers, AlexanderPico, MaintBot, Egonw, Mkutmon, Eweitz]" Last-Modified="20250709174357" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Glycine is degraded through three pathways: The glycine cleavage system (GCS); by serine hydroxymethyltransferase, and conversion to glyoxylate. In animals, the main pathway is GCS, which is essentially the reverse of the glycine synthase pathway.
 Degradation of by serine hydroxymethyltransferase happens in two steps. First, glycine is converted to serine by serine hydroxymethyl transferase. Serine is then converted to pyruvate by serine dehydratase. 
 Glycine can also be converted to glyoxylate by D-amino acid oxidase. Glyoxylate is then oxidized by hepatic lactate dehydrogenase to oxalate.
@@ -8,15 +8,15 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
   <Graphics BoardWidth="684.0" BoardHeight="447.0" />
   <DataNode TextLabel="H₂O₂" GraphId="a7732" Type="Metabolite">
     <Graphics CenterX="461.5" CenterY="256.0" Width="39.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16240" />
+    <Xref Database="ChEBI" ID="CHEBI:16240" />
   </DataNode>
   <DataNode TextLabel="Serine" GraphId="a9c4a" Type="Metabolite">
     <Graphics CenterX="103.0" CenterY="168.0" Width="80.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17115" />
+    <Xref Database="ChEBI" ID="CHEBI:17115" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="ac46e" Type="Metabolite">
     <Graphics CenterX="395.0" CenterY="379.0" Width="42.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="FAD" GraphId="b002e" Type="Metabolite">
     <Graphics CenterX="381.5" CenterY="250.0" Width="33.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -32,7 +32,7 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="e2ab1" Type="Metabolite">
     <Graphics CenterX="459.5" CenterY="311.0" Width="29.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="Pyruvate" GraphId="ed114" Type="Metabolite">
     <Graphics CenterX="103.0" CenterY="108.0" Width="80.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -273,7 +273,7 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
     <Xref Database="" ID="" />
   </Interaction>
   <Interaction GraphId="ide0d609cf">
-    <Comment></Comment>
+    <Comment />
     <Graphics ZOrder="12288" LineThickness="1.0">
       <Point X="143.0" Y="168.0" GraphRef="a9c4a" RelX="1.0" RelY="0.0" ArrowHead="Arrow" />
       <Point X="328.0" Y="213.0" GraphRef="d775a" RelX="-1.0" RelY="0.0" ArrowHead="Arrow" />
@@ -304,12 +304,12 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
   <Group GroupId="d24b2" GraphId="a2fe0" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e21">
+    <bp:PublicationXref rdf:id="e21">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23615880</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glycine metabolism in animals and humans: implications for nutrition and health.</bp:TITLE>
@@ -322,7 +322,7 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d5f">
+    <bp:PublicationXref rdf:id="d5f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9829614</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glycine.</bp:TITLE>
@@ -332,4 +332,3 @@ Description adapted from [Wikipedia](https://en.wikipedia.org/wiki/Glycine#Metab
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

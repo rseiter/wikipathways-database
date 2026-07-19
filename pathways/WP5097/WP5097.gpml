@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="CCL18 signaling" Data-Source="WikiPathways" Version="WP5097_r140127" Author="[Keshav, Egonw, Eweitz, AlexanderPico]" Last-Modified="20250731123408" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="CCL18 signaling" Data-Source="WikiPathways" Version="WP5097_r140127" Author="[Keshav, Egonw, Eweitz, AlexanderPico]" Last-Modified="20250731123408" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">A multi-cellular molecular signaling and functional network map of C-C Motif Chemokine Ligand 18 (CCL18): A chemokine with immunosuppressive and pro-tumor function</Comment>
   <Graphics BoardWidth="3643.2737127371256" BoardHeight="1578.3186547907544" />
   <DataNode TextLabel="ASAP3" GraphId="e2c29" Type="Protein" GroupRef="ea8a6">
@@ -36,7 +36,7 @@
   </DataNode>
   <DataNode TextLabel="PIP2" GraphId="f890a" Type="Metabolite">
     <Graphics CenterX="1353.6311267324854" CenterY="523.5243224584325" Width="38.0" Height="24.0" ZOrder="32782" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="37328" />
+    <Xref Database="ChEBI" ID="CHEBI:37328" />
   </DataNode>
   <DataNode TextLabel="PITPNM3" GraphId="e9f19" Type="Protein" GroupRef="d54cd">
     <Graphics CenterX="1308.0" CenterY="310.5102457464425" Width="80.0" Height="24.0" ZOrder="32784" FontWeight="Bold" FontSize="14" Valign="Middle" />
@@ -591,7 +591,7 @@
     <Graphics CenterX="2353.994764190326" CenterY="585.8981906815848" Width="64.01047161934825" Height="24.0" ZOrder="34036" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_002743.3" />
   </DataNode>
-  <DataNode TextLabel="ELMO1&#xA;" GraphId="f7620" Type="Protein">
+  <DataNode TextLabel="ELMO1&#10;" GraphId="f7620" Type="Protein">
     <Graphics CenterX="613.9411869471035" CenterY="488.23145318927607" Width="55.0" Height="24.0" ZOrder="34055" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_055615.8" />
   </DataNode>
@@ -667,7 +667,7 @@
     <Graphics CenterX="2008.2737127371256" CenterY="310.25095447591576" Width="60.0" Height="24.0" ZOrder="34130" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_000570.1" />
   </DataNode>
-  <DataNode TextLabel="RAC1&#xA;" GraphId="db789" Type="Protein">
+  <DataNode TextLabel="RAC1&#10;" GraphId="db789" Type="Protein">
     <Graphics CenterX="613.9589283031729" CenterY="572.8262723433967" Width="55.0" Height="24.0" ZOrder="34136" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_002924.1" />
   </DataNode>
@@ -779,11 +779,11 @@
     <Graphics CenterX="241.66920711448256" CenterY="1203.9868830941205" Width="60.0" Height="24.0" ZOrder="34255" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_055610.1" />
   </DataNode>
-  <DataNode TextLabel="LIMK1&#xA;" GraphId="c3000" Type="Protein">
+  <DataNode TextLabel="LIMK1&#10;" GraphId="c3000" Type="Protein">
     <Graphics CenterX="665.3774009388727" CenterY="641.5647865226105" Width="55.0" Height="24.0" ZOrder="34257" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_002305.1" />
   </DataNode>
-  <DataNode TextLabel="CFL1&#xA;" GraphId="cb9ac" Type="Protein">
+  <DataNode TextLabel="CFL1&#10;" GraphId="cb9ac" Type="Protein">
     <Graphics CenterX="665.5008577289963" CenterY="772.9145807612935" Width="55.0" Height="24.0" ZOrder="34260" FontWeight="Bold" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_005498.1" />
   </DataNode>
@@ -981,7 +981,7 @@
   </DataNode>
   <DataNode TextLabel="Histamine" GraphId="f0e62" Type="Metabolite">
     <Graphics CenterX="2907.3155633662427" CenterY="301.5243224584325" Width="81.36887326751457" Height="24.0" ZOrder="34629" FontWeight="Bold" FontSize="14" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18295" />
+    <Xref Database="ChEBI" ID="CHEBI:18295" />
   </DataNode>
   <State GraphRef="e2c29" TextLabel="AcK311" GraphId="fa7e8">
     <Graphics RelX="-0.8439584688743929" RelY="-1.0" Width="50.0" Height="18.0" ShapeType="Oval" />
@@ -2775,13 +2775,13 @@
   <Label TextLabel="Protein" GraphId="a2ad7">
     <Graphics CenterX="3238.2737127371256" CenterY="779.0" Width="74.0" Height="25.0" ZOrder="-16" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="Proliferation and &#xA;differentiation &#xA;in Tu686, 6-10B&#xA;and FaDu cells" GraphId="c3e31">
+  <Label TextLabel="Proliferation and &#10;differentiation &#10;in Tu686, 6-10B&#10;and FaDu cells" GraphId="c3e31">
     <Graphics CenterX="2934.9002950156155" CenterY="1423.9403794037926" Width="121.0" Height="74.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Lactate&#xA;production&#xA;in PC3 cells" GraphId="fb60c">
+  <Label TextLabel="Lactate&#10;production&#10;in PC3 cells" GraphId="fb60c">
     <Graphics CenterX="2315.0" CenterY="1513.75" Width="90.0" Height="62.5" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Negative regulation of hsa-miR-199a-5p &#xA;leading to the increased expression of &#xA;FZD4(towards Wnt/beta-catenin signaling) " GraphId="fceff">
+  <Label TextLabel="Negative regulation of hsa-miR-199a-5p &#10;leading to the increased expression of &#10;FZD4(towards Wnt/beta-catenin signaling) " GraphId="fceff">
     <Graphics CenterX="3337.847902097902" CenterY="1252.4125874125868" Width="261.69580419580416" Height="56.82517482517369" ZOrder="28672" FillColor="ffffff" FontSize="13" Valign="Middle" Align="Right" />
   </Label>
   <Label TextLabel="CCL18 Signaling Pathway" GraphId="a17e8">
@@ -2790,118 +2790,118 @@
   <Label TextLabel="Ligand" GraphId="ffd8c">
     <Graphics CenterX="3236.0" CenterY="443.0" Width="68.0" Height="25.0" ZOrder="28676" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="Proliferation,&#xA;migration, invasion and&#xA;EMT in HSC6 and CAL27 cells" GraphId="acdf0">
+  <Label TextLabel="Proliferation,&#10;migration, invasion and&#10;EMT in HSC6 and CAL27 cells" GraphId="acdf0">
     <Graphics CenterX="1912.1368563685628" CenterY="1500.1903794037926" Width="205.7262872628744" Height="78.5" ZOrder="28678" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Directional&#xA;migration of&#xA;MDA-MB-231&#xA;cells" GraphId="ff331">
+  <Label TextLabel="Directional&#10;migration of&#10;MDA-MB-231&#10;cells" GraphId="ff331">
     <Graphics CenterX="1263.7737127371265" CenterY="1342.4999032133164" Width="111.0" Height="76.8809523809523" ZOrder="28680" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Proliferation, and&#xA;metastasis of HSC6&#xA;oral carcinoma cells" GraphId="b8b5a">
+  <Label TextLabel="Proliferation, and&#10;metastasis of HSC6&#10;oral carcinoma cells" GraphId="b8b5a">
     <Graphics CenterX="3534.07632426115" CenterY="1513.4514737002032" Width="158.39477695195092" Height="62.97781140717871" ZOrder="28682" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Proliferation&#xA;of HSC6 and&#xA;CAL27 cells" GraphId="ef75c">
+  <Label TextLabel="Proliferation&#10;of HSC6 and&#10;CAL27 cells" GraphId="ef75c">
     <Graphics CenterX="2981.9130398109205" CenterY="1333.6203927680754" Width="102.17392037815898" Height="62.63997327143443" ZOrder="28684" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Myofibroblast&#xA;differentiation of&#xA;breast phyllodes&#xA;tumors" GraphId="ef9fd">
+  <Label TextLabel="Myofibroblast&#10;differentiation of&#10;breast phyllodes&#10;tumors" GraphId="ef9fd">
     <Graphics CenterX="947.0318135161076" CenterY="1418.1616995771508" Width="119.516201557959" Height="71.55735965328358" ZOrder="28686" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Secretion from &#xA;monocytes/macrophages&#xA;that support hematopoiesis" GraphId="bd552">
+  <Label TextLabel="Secretion from &#10;monocytes/macrophages&#10;that support hematopoiesis" GraphId="bd552">
     <Graphics CenterX="2715.2737127371224" CenterY="333.8424351405531" Width="186.0" Height="61.98594377510028" ZOrder="28688" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Switching of&#xA;CD4+CD45RO+CD25-&#xA;T cells into&#xA;CD4+CD25+Foxp3+&#xA;regulatory&#xA;T cells" GraphId="f1468">
+  <Label TextLabel="Switching of&#10;CD4+CD45RO+CD25-&#10;T cells into&#10;CD4+CD25+Foxp3+&#10;regulatory&#10;T cells" GraphId="f1468">
     <Graphics CenterX="3056.7737127371256" CenterY="1210.1903794037926" Width="147.0" Height="107.5" ZOrder="28690" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="Dissociation" GraphId="f1e69">
     <Graphics CenterX="1321.773712737128" CenterY="802.9403794037947" Width="93.0" Height="25.0" ZOrder="28692" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Invasion in &#xA;HEEC,ECA109,&#xA;KYSE30, KYSE140&#xA;KYSE510, and&#xA;TE-1 cells" GraphId="a9cde">
+  <Label TextLabel="Invasion in &#10;HEEC,ECA109,&#10;KYSE30, KYSE140&#10;KYSE510, and&#10;TE-1 cells" GraphId="a9cde">
     <Graphics CenterX="2597.7737127371256" CenterY="1414.723301214493" Width="141.0" Height="92.43415637859925" ZOrder="28694" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Tumor-associated&#xA;macrophage-induced&#xA;metastasis of&#xA;MDA-MB-231 cells" GraphId="dc0a2">
+  <Label TextLabel="Tumor-associated&#10;macrophage-induced&#10;metastasis of&#10;MDA-MB-231 cells" GraphId="dc0a2">
     <Graphics CenterX="1827.392760356172" CenterY="1418.0713317847449" Width="145.76190476190732" Height="69.73809523809541" ZOrder="28696" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration &amp; invasion&#xA;of SMMC-7721 cells" GraphId="b38eb">
+  <Label TextLabel="Migration &amp; invasion&#10;of SMMC-7721 cells" GraphId="b38eb">
     <Graphics CenterX="1497.2737127371279" CenterY="1434.557971646716" Width="150.0" Height="43.44233473980309" ZOrder="28698" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="In OS-RC-2&#xA;and ACHN&#xA;cells" GraphId="be0dd">
+  <Label TextLabel="In OS-RC-2&#10;and ACHN&#10;cells" GraphId="be0dd">
     <Graphics CenterX="2386.266126066602" CenterY="1243.0738343799449" Width="101.17977528090323" Height="59.73309004769544" ZOrder="28700" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Abrogates&#xA; chemotactic&#xA; responses &#xA; induced by&#xA; their ligands" GraphId="d5da1">
+  <Label TextLabel=" Abrogates&#10; chemotactic&#10; responses &#10; induced by&#10; their ligands" GraphId="d5da1">
     <Graphics CenterX="2181.578832146188" CenterY="309.15583651391154" Width="92.84233570762467" Height="89.56908577976586" ZOrder="28702" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Invasion and migration&#xA;of MGC-803, GES-1 and&#xA;MKN28 cells" GraphId="f0a72">
+  <Label TextLabel="Invasion and migration&#10;of MGC-803, GES-1 and&#10;MKN28 cells" GraphId="f0a72">
     <Graphics CenterX="1415.273712737128" CenterY="1514.9403794037926" Width="160.0" Height="56.0" ZOrder="28704" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="EMT in&#xA;Ishikawa&#xA;cells" GraphId="d7bf6">
+  <Label TextLabel="EMT in&#10;Ishikawa&#10;cells" GraphId="d7bf6">
     <Graphics CenterX="322.7711847267733" CenterY="1427.1336040628375" Width="83.2737127371256" Height="57.37458291909934" ZOrder="28706" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration and&#xA;tube formation&#xA;in HUVECs" GraphId="f546b">
+  <Label TextLabel="Migration and&#10;tube formation&#10;in HUVECs" GraphId="f546b">
     <Graphics CenterX="117.73084767048317" CenterY="1350.743783049344" Width="109.3543868497054" Height="54.03498375367053" ZOrder="28708" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="EMT in&#xA;MDA-MB-231&#xA;and MCF-7&#xA;cells" GraphId="c0b24">
+  <Label TextLabel="EMT in&#10;MDA-MB-231&#10;and MCF-7&#10;cells" GraphId="c0b24">
     <Graphics CenterX="241.4080410953361" CenterY="1419.3672420043677" Width="104.0" Height="76.78806584362337" ZOrder="28710" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration and &#xA;invasion of &#xA;BxPC-3 and &#xA;PANC-1 cells" GraphId="fb72c">
+  <Label TextLabel="Migration and &#10;invasion of &#10;BxPC-3 and &#10;PANC-1 cells" GraphId="fb72c">
     <Graphics CenterX="2213.645283596091" CenterY="1397.5867136669958" Width="105.25685828206952" Height="77.28873239436611" ZOrder="28712" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Enhances&#xA;ECM adherence&#xA;of MDA-MB-231&#xA;cells" GraphId="aa3d8">
+  <Label TextLabel="Enhances&#10;ECM adherence&#10;of MDA-MB-231&#10;cells" GraphId="aa3d8">
     <Graphics CenterX="851.9769476175779" CenterY="1507.0339096428925" Width="116.59353023909989" Height="69.81293952180022" ZOrder="28714" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adhesion and&#xA;F-actin&#xA;polymerization" GraphId="a72f0">
+  <Label TextLabel="Adhesion and&#10;F-actin&#10;polymerization" GraphId="a72f0">
     <Graphics CenterX="516.7040205476683" CenterY="1253.8229946815356" Width="110.0" Height="59.8765604892933" ZOrder="28716" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration of&#xA;MDA-MB-231 and&#xA;SKBR3 cells&#xA;" GraphId="aff36">
+  <Label TextLabel="Migration of&#10;MDA-MB-231 and&#10;SKBR3 cells&#10;" GraphId="aff36">
     <Graphics CenterX="516.7040205476683" CenterY="1513.7842020800576" Width="126.32395996070682" Height="54.5" ZOrder="28718" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Polymerization&#xA;of F-actin and&#xA;Cytoskeleton&#xA;reorganization&#xA;in  A549 and &#xA;H1299 cells" GraphId="af3f5">
+  <Label TextLabel="Polymerization&#10;of F-actin and&#10;Cytoskeleton&#10;reorganization&#10;in  A549 and &#10;H1299 cells" GraphId="af3f5">
     <Graphics CenterX="613.7737127371275" CenterY="1351.6659994210058" Width="109.0" Height="104.54875996557325" ZOrder="28720" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration and invasion of&#xA;PANC-1 and Capan-2 cells&#xA;Maintenance of the &#xA;Warburg effect" GraphId="fc474">
+  <Label TextLabel="Migration and invasion of&#10;PANC-1 and Capan-2 cells&#10;Maintenance of the &#10;Warburg effect" GraphId="fc474">
     <Graphics CenterX="1316.337003876373" CenterY="1419.1903794037926" Width="180.12658227848988" Height="71.5" ZOrder="28722" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Endothelial-Mesenchymal&#xA;Transformation (EndMT)&#xA;in HUVECs" GraphId="c52fb">
+  <Label TextLabel="Endothelial-Mesenchymal&#10;Transformation (EndMT)&#10;in HUVECs" GraphId="c52fb">
     <Graphics CenterX="169.908041095336" CenterY="1514.4864120019106" Width="175.0" Height="56.5497258485384" ZOrder="28724" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Induction of&#xA;EMT and stemness&#xA;in Tu686 and&#xA;FaDu cells" GraphId="d4862">
+  <Label TextLabel="Induction of&#10;EMT and stemness&#10;in Tu686 and&#10;FaDu cells" GraphId="d4862">
     <Graphics CenterX="2434.89511191408" CenterY="1506.4403794037926" Width="136.75720164609083" Height="79.0" ZOrder="28726" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="EMT in HSC6&#xA;and CAL33 cells" GraphId="ae0e6">
+  <Label TextLabel="EMT in HSC6&#10;and CAL33 cells" GraphId="ae0e6">
     <Graphics CenterX="397.52040589678904" CenterY="1521.9991463118668" Width="111.77527039709548" Height="52.257994814174495" ZOrder="28728" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration of&#xA;CaOV3 and&#xA;OVCAR3 cells" GraphId="df17f">
+  <Label TextLabel="Migration of&#10;CaOV3 and&#10;OVCAR3 cells" GraphId="df17f">
     <Graphics CenterX="784.7422396590821" CenterY="1426.719563651331" Width="113.94339622641519" Height="54.441631504922995" ZOrder="28730" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration and&#xA;invasion of&#xA;5637 bladder&#xA;cancer cells" GraphId="f8ea5">
+  <Label TextLabel="Migration and&#10;invasion of&#10;5637 bladder&#10;cancer cells" GraphId="f8ea5">
     <Graphics CenterX="2165.462966009335" CenterY="1506.6903794037926" Width="81.0" Height="68.5" ZOrder="28732" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Proliferation,&#xA;invasion and&#xA;iigration of&#xA;Skov3 cells" GraphId="e3fd4">
+  <Label TextLabel="Proliferation,&#10;invasion and&#10;iigration of&#10;Skov3 cells" GraphId="e3fd4">
     <Graphics CenterX="2883.322919369318" CenterY="1341.1913558507094" Width="99.90158673561564" Height="80.50195289383373" ZOrder="28734" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Modulation of&#xA;CXCR4 activity" GraphId="c658d">
+  <Label TextLabel="Modulation of&#10;CXCR4 activity" GraphId="c658d">
     <Graphics CenterX="1097.5" CenterY="288.64798001607807" Width="113.0" Height="45.29596003215613" ZOrder="28736" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="Nuclear" GraphId="b88c7">
     <Graphics CenterX="2061.9741346780543" CenterY="955.9164694178595" Width="62.59915611814267" Height="25.0" ZOrder="28738" FillColor="ffffff" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Gi-alpha&#xA;dependent" GraphId="f3dd1">
+  <Label TextLabel="Gi-alpha&#10;dependent" GraphId="f3dd1">
     <Graphics CenterX="1753.1584295672837" CenterY="438.2253286099344" Width="103.76943366031628" Height="42.450657219868845" ZOrder="28740" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Motility of&#xA;MDA-MB-231&#xA;cells" GraphId="e5e31">
+  <Label TextLabel="Motility of&#10;MDA-MB-231&#10;cells" GraphId="e5e31">
     <Graphics CenterX="1175.2737127371267" CenterY="1515.0141896858063" Width="98.0" Height="55.85237943597258" ZOrder="28742" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="EMT and invasion&#xA;of MDA-MB-231&#xA;and MCF-7 cells" GraphId="e5688">
+  <Label TextLabel="EMT and invasion&#10;of MDA-MB-231&#10;and MCF-7 cells" GraphId="e5688">
     <Graphics CenterX="1582.0083818388907" CenterY="1514.757132728441" Width="110.0" Height="56.36649335070297" ZOrder="28744" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="EMT in Tu686,&#xA;6-10B and &#xA;FaDu cells" GraphId="ff346">
+  <Label TextLabel="EMT in Tu686,&#10;6-10B and &#10;FaDu cells" GraphId="ff346">
     <Graphics CenterX="2670.594940384308" CenterY="1511.5025487159617" Width="105.35754470563552" Height="56.87566137566182" ZOrder="33665" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Metastasis and&#xA;EMT in Tu686,&#xA;6-10B and&#xA;FaDu cells" GraphId="a964d">
+  <Label TextLabel="Metastasis and&#10;EMT in Tu686,&#10;6-10B and&#10;FaDu cells" GraphId="a964d">
     <Graphics CenterX="1020.8370038763724" CenterY="1508.4403794037926" Width="110.87341772151012" Height="61.0" ZOrder="33673" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Proliferation &#xA;and migration&#xA;of MG63 and 143B&#xA;osteosarcoma cells" GraphId="d8633">
+  <Label TextLabel="Proliferation &#10;and migration&#10;of MG63 and 143B&#10;osteosarcoma cells" GraphId="d8633">
     <Graphics CenterX="2834.6211346069863" CenterY="1505.7481230329995" Width="124.02806499261338" Height="85.14106351550981" ZOrder="33694" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Collagen&#xA;production&#xA;in pulmonary&#xA;fibroblasts" GraphId="d4114">
+  <Label TextLabel="Collagen&#10;production&#10;in pulmonary&#10;fibroblasts" GraphId="d4114">
     <Graphics CenterX="2094.9867929059023" CenterY="1341.1851051421893" Width="96.57383966244652" Height="69.51054852320661" ZOrder="33820" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="PM" GraphId="fb8d2">
@@ -2910,40 +2910,40 @@
   <Label TextLabel="CY" GraphId="ad894">
     <Graphics CenterX="1196.9196033218097" CenterY="581.9185279434723" Width="32.0" Height="25.0" ZOrder="33840" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel="Adhesion, migration&#xA;and invasion of &#xA;MCF-7 cells" GraphId="c9441">
+  <Label TextLabel="Adhesion, migration&#10;and invasion of &#10;MCF-7 cells" GraphId="c9441">
     <Graphics CenterX="1096.0869399606395" CenterY="1415.303586950962" Width="146.17387992127897" Height="50.55660377358499" ZOrder="33860" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Receptor&#xA; internalization" GraphId="fca5e">
+  <Label TextLabel=" Receptor&#10; internalization" GraphId="fca5e">
     <Graphics CenterX="1484.1368563685628" CenterY="536.8322085072192" Width="103.7262872628744" Height="38.21634179315106" ZOrder="33923" FillColor="ffffff" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Migration&#xA;and invasion&#xA;of MDA-MB-231&#xA;cells" GraphId="e07a3">
+  <Label TextLabel="Migration&#10;and invasion&#10;of MDA-MB-231&#10;cells" GraphId="e07a3">
     <Graphics CenterX="720.9912401236669" CenterY="1507.3311204746913" Width="116.17113369386502" Height="75.21851785820263" ZOrder="33999" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Hematopoiesis&#xA;in myeloid&#xA;long-term&#xA;bone marrow&#xA;cultures" GraphId="fad9b">
+  <Label TextLabel="Hematopoiesis&#10;in myeloid&#10;long-term&#10;bone marrow&#10;cultures" GraphId="fad9b">
     <Graphics CenterX="2543.581195834072" CenterY="1338.888334998752" Width="119.38503380610655" Height="85.13089302770504" ZOrder="34003" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="Integrin clustering" GraphId="dfaa7">
     <Graphics CenterX="692.7737127371277" CenterY="353.6481258826669" Width="145.0" Height="31.41549295774655" ZOrder="34088" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Attenuation of PIP2 binding &#xA;associated activation of &#xA;Ezrin by acetylation " GraphId="f2631">
+  <Label TextLabel="Attenuation of PIP2 binding &#10;associated activation of &#10;Ezrin by acetylation " GraphId="f2631">
     <Graphics CenterX="1273.1072485815998" CenterY="413.8440169329118" Width="172.33292831105655" Height="54.1927249417659" ZOrder="34096" FillColor="ffffff" FontSize="13" Valign="Middle" Align="Right" />
   </Label>
-  <Label TextLabel="Production of&#xA;Collagen in&#xA;fibroblasts" GraphId="ad448">
+  <Label TextLabel="Production of&#10;Collagen in&#10;fibroblasts" GraphId="ad448">
     <Graphics CenterX="2008.07861328125" CenterY="1420.8593611656802" Width="99.0" Height="54.162036476224785" ZOrder="34112" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Antagonistic&#xA; activity" GraphId="c72b9">
+  <Label TextLabel=" Antagonistic&#10; activity" GraphId="c72b9">
     <Graphics CenterX="1654.2881337640194" CenterY="236.92165456234602" Width="93.4237324719611" Height="40.25064822817658" ZOrder="34132" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Invasion and&#xA;migration of&#xA;A549 and &#xA;H1299 cells" GraphId="b68db">
+  <Label TextLabel="Invasion and&#10;migration of&#10;A549 and &#10;H1299 cells" GraphId="b68db">
     <Graphics CenterX="563.2737127371274" CenterY="1150.062200598106" Width="102.0" Height="75.756357611373" ZOrder="34147" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="Induces&#xA;stem cell-like&#xA;characteristics&#xA;in HSC6, &#xA;CAL33 and&#xA;SCC15 cells" GraphId="d6a0b">
+  <Label TextLabel="Induces&#10;stem cell-like&#10;characteristics&#10;in HSC6, &#10;CAL33 and&#10;SCC15 cells" GraphId="d6a0b">
     <Graphics CenterX="457.78877761266267" CenterY="1403.1622979137526" Width="102.90838375108024" Height="107.19795402485488" ZOrder="34159" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Decreased expression &#xA; of PTEN (inhibitor of &#xA; AKT activity) regulated &#xA; by hsa-miR-21-5p " GraphId="a5387">
+  <Label TextLabel=" Decreased expression &#10; of PTEN (inhibitor of &#10; AKT activity) regulated &#10; by hsa-miR-21-5p " GraphId="a5387">
     <Graphics CenterX="275.5" CenterY="807.1640882582335" Width="163.0" Height="86.80562666409298" ZOrder="34181" FillColor="ffffff" FontSize="13" Valign="Middle" Align="Right" />
   </Label>
-  <Label TextLabel="Cytoskeleton&#xA;reorganization&#xA;in MDA-MB-231&#xA;cells" GraphId="b8efe">
+  <Label TextLabel="Cytoskeleton&#10;reorganization&#10;in MDA-MB-231&#10;cells" GraphId="b8efe">
     <Graphics CenterX="665.1875869287811" CenterY="1433.1630599736213" Width="115.82774838330715" Height="77.55463886034227" ZOrder="34267" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="PM" GraphId="d27c2">
@@ -2958,10 +2958,10 @@
   <Label TextLabel="CY" GraphId="f7176">
     <Graphics CenterX="1035.11158388074" CenterY="581.4774586846628" Width="32.0" Height="25.0" ZOrder="34277" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel="ARF6 rich&#xA;membrane&#xA;protrusions" GraphId="b63ac">
+  <Label TextLabel="ARF6 rich&#10;membrane&#10;protrusions" GraphId="b63ac">
     <Graphics CenterX="882.0313069048088" CenterY="300.0" Width="112.41919805588802" Height="60.0" ZOrder="34284" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Dissociation&#xA;and increased&#xA;ARF6 activity" GraphId="f222f">
+  <Label TextLabel="Dissociation&#10;and increased&#10;ARF6 activity" GraphId="f222f">
     <Graphics CenterX="1064.2737127371277" CenterY="423.58679495664904" Width="116.0" Height="59.29283110571089" ZOrder="34290" FillColor="ffffff" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="PM" GraphId="cc875">
@@ -2976,7 +2976,7 @@
   <Label TextLabel="CY" GraphId="f2fea">
     <Graphics CenterX="880.1115838807391" CenterY="582.4774586846629" Width="32.0" Height="25.0" ZOrder="34300" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel=" Activation of LFA-1&#xA; in polarised Th2-cells" GraphId="bdf99">
+  <Label TextLabel=" Activation of LFA-1&#10; in polarised Th2-cells" GraphId="bdf99">
     <Graphics CenterX="436.77371273712697" CenterY="312.4403794037936" Width="153.0" Height="43.0" ZOrder="34315" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="PM" GraphId="db2f2">
@@ -2985,10 +2985,10 @@
   <Label TextLabel="CY" GraphId="d910d">
     <Graphics CenterX="1505.5332120702906" CenterY="471.1979933140673" Width="32.0" Height="25.0" ZOrder="34325" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel="Release of &#xA;intracellular " GraphId="f96f2">
+  <Label TextLabel="Release of &#10;intracellular " GraphId="f96f2">
     <Graphics CenterX="1730.1584295672837" CenterY="556.404027453884" Width="103.76943366031628" Height="41.07270389981784" ZOrder="34329" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Align="Right" />
   </Label>
-  <Label TextLabel="Secretion  &#xA;in memory  &#xA;CD4+ T cells " GraphId="c95e4">
+  <Label TextLabel="Secretion  &#10;in memory  &#10;CD4+ T cells " GraphId="c95e4">
     <Graphics CenterX="2332.636856368563" CenterY="332.2201897018968" Width="89.2737127371256" Height="59.5596205962064" ZOrder="34337" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" Align="Right" />
   </Label>
   <Label TextLabel="CY" GraphId="b57d0">
@@ -2997,7 +2997,7 @@
   <Label TextLabel="NU" GraphId="bafb8">
     <Graphics CenterX="1824.5332120702906" CenterY="896.1979933140677" Width="32.0" Height="25.0" ZOrder="34343" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel=" Dissociation&#xA; and activation&#xA; of NF-kappaB" GraphId="df008">
+  <Label TextLabel=" Dissociation&#10; and activation&#10; of NF-kappaB" GraphId="df008">
     <Graphics CenterX="1072.2737127371274" CenterY="689.4403794037947" Width="106.0" Height="55.0" ZOrder="34349" FillColor="ffffff" FontSize="13" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="CY" GraphId="a1a09">
@@ -3006,13 +3006,13 @@
   <Label TextLabel="NU" GraphId="f53d1">
     <Graphics CenterX="1391.533212070293" CenterY="918.1979933140677" Width="32.0" Height="25.0" ZOrder="34355" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Color="ff00ff" />
   </Label>
-  <Label TextLabel="Post-transcriptional &#xA;regulation of &#xA;hsa-miR-98-5p " GraphId="e47af">
+  <Label TextLabel="Post-transcriptional &#10;regulation of &#10;hsa-miR-98-5p " GraphId="e47af">
     <Graphics CenterX="1594.8283223431742" CenterY="1102.252100840337" Width="132.6891001156323" Height="56.0" ZOrder="34399" FillColor="ffffff" FontSize="13" Valign="Middle" Align="Right" />
   </Label>
-  <Label TextLabel="Releasefrom&#xA;leukocytes" GraphId="d0364">
+  <Label TextLabel="Releasefrom&#10;leukocytes" GraphId="d0364">
     <Graphics CenterX="2906.2737127371256" CenterY="271.44037940379474" Width="94.0" Height="57.0" ZOrder="34413" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
-  <Label TextLabel="F-actin&#xA;polymerization&#xA;in Th2 cells" GraphId="a0c87">
+  <Label TextLabel="F-actin&#10;polymerization&#10;in Th2 cells" GraphId="a0c87">
     <Graphics CenterX="67.63685636856371" CenterY="1426.1659994210058" Width="110.72628726287257" Height="61.54875996557348" ZOrder="34415" FillColor="ffffff" FontWeight="Bold" FontSize="13" Valign="Middle" />
   </Label>
   <Label TextLabel="mRNAs" GraphId="d26e7">
@@ -3057,7 +3057,7 @@
   <Label TextLabel="Protein 2" GraphId="a578a">
     <Graphics CenterX="3249.636856368563" CenterY="734.0" Width="86.0" Height="25.0" ZOrder="34561" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="Group of genes or proteins&#xA;from a study or gene family" GraphId="d3a32">
+  <Label TextLabel="Group of genes or proteins&#10;from a study or gene family" GraphId="d3a32">
     <Graphics CenterX="3424.5" CenterY="720.4403794037949" Width="225.0" Height="57.0" ZOrder="34563" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Acetylation" GraphId="be9a1">
@@ -3090,19 +3090,19 @@
   <Label TextLabel="Reported to be PITPNM3-mediated" GraphId="ef4b7">
     <Graphics CenterX="3451.5" CenterY="996.4403794037949" Width="277.0" Height="57.0" ZOrder="34589" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Leads to through known&#xA;unknown mechanisms&#xA;(Multiple colored edges to&#xA;disctinguish the crossing edges)" GraphId="a8ae6">
+  <Label TextLabel="Leads to through known&#10;unknown mechanisms&#10;(Multiple colored edges to&#10;disctinguish the crossing edges)" GraphId="a8ae6">
     <Graphics CenterX="3450.5" CenterY="1054.9701897018974" Width="275.0" Height="86.05962059620515" ZOrder="34590" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Cytoplasm" GraphId="f3386">
     <Graphics CenterX="3486.5" CenterY="473.44037940379474" Width="96.0" Height="57.0" ZOrder="34594" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Plasma&#xA;membrane" GraphId="fe686">
+  <Label TextLabel="Plasma&#10;membrane" GraphId="fe686">
     <Graphics CenterX="3486.5" CenterY="443.44037940379474" Width="96.0" Height="57.0" ZOrder="34595" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Nucleus" GraphId="d1fc9">
     <Graphics CenterX="3486.5" CenterY="494.44037940379474" Width="96.0" Height="57.0" ZOrder="34596" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Protein transport across&#xA;cellular compartments" GraphId="a9b48">
+  <Label TextLabel="Protein transport across&#10;cellular compartments" GraphId="a9b48">
     <Graphics CenterX="3451.5" CenterY="1117.4403794037949" Width="277.0" Height="57.0" ZOrder="34598" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="PM" GraphId="f3b99">
@@ -3114,7 +3114,7 @@
   <Label TextLabel="NU" GraphId="a707e">
     <Graphics CenterX="3425.9196033218095" CenterY="495.19799331406773" Width="32.0" Height="25.0" ZOrder="34601" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" Align="Left" Color="ff00ff" />
   </Label>
-  <Label TextLabel="Leads to transcriptional or&#xA;translational regulation" GraphId="c76a3">
+  <Label TextLabel="Leads to transcriptional or&#10;translational regulation" GraphId="c76a3">
     <Graphics CenterX="3428.0" CenterY="1161.4403794037949" Width="230.0" Height="57.0" ZOrder="34603" FillColor="ffffff" FontSize="15" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Figure Legend" GraphId="a3fac">
@@ -3307,7 +3307,7 @@
   </Group>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eb8">
+    <bp:PublicationXref rdf:id="eb8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10640766</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C-C chemokine receptor 3 antagonism by the beta-chemokine macrophage inflammatory protein 4, a property strongly enhanced by an amino-terminal alanine-methionine swap.</bp:TITLE>
@@ -3325,12 +3325,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Patel VP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Graham GJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ba5">
+    <bp:PublicationXref rdf:id="ba5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23951310</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CCL18 exhibits a regulatory role through inhibition of receptor and glycosaminoglycan binding.</bp:TITLE>
@@ -3340,7 +3340,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bonvin P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Proudfoot AE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e77">
+    <bp:PublicationXref rdf:id="e77">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26244871</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CCL18-mediated down-regulation of miR98 and miR27b promotes breast cancer metastasis.</bp:TITLE>
@@ -3359,4 +3359,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

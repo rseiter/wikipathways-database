@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Biosynthesis and turnover of 1-deoxy-sphingoid bases" Data-Source="WikiPathways" Version="WP5179_r139553" Author="[RoelvO5, DeSl, Eweitz, Egonw]" Last-Modified="20250621065318" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Biosynthesis and turnover of 1-deoxy-sphingoid bases" Data-Source="WikiPathways" Version="WP5179_r139553" Author="[RoelvO5, DeSl, Eweitz, Egonw]" Last-Modified="20250621065318" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Biosynthesis and turnover of 1-deoxy-sphingoid bases (1-doexySLs). 1-Deoxysphingolipids differ structurally from canonical SLs as they lack the essential C1-OH group. Consequently, 1-deoxysphingolipids cannot be converted to complex sphingolipids and are not degraded over the canonical catabolic pathways. Further conversion of 1-deoxysphingosine is done by members of the CYP4A/F family. It is however not clear which specific genes are involved in these processes. 
 </Comment>
   <BiopaxRef>fcf</BiopaxRef>
@@ -31,7 +31,7 @@
     <Graphics CenterX="483.4633691780436" CenterY="708.836451449286" Width="125.50746072102095" Height="31.891588853761306" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="CAS" ID="193222-34-3" />
   </DataNode>
-  <DataNode TextLabel="1-Deoxyceramide&#xA;" GraphId="c8135" Type="Metabolite">
+  <DataNode TextLabel="1-Deoxyceramide&#10;" GraphId="c8135" Type="Metabolite">
     <Graphics CenterX="483.46336917804354" CenterY="610.4204567513987" Width="117.62568732200614" Height="39.59579161174322" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="LIPID MAPS" ID="LMSP0206" />
   </DataNode>
@@ -50,7 +50,7 @@
     <Graphics CenterX="992.299152575185" CenterY="708.836451449286" Width="202.63546798029665" Height="33.43965517241388" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="InChIKey" ID="KSKFOMCZXQEJBA-PXKIYYGHSA-N" />
   </DataNode>
-  <DataNode TextLabel="Sphingolipid metabolism &#xA;pathway" GraphId="d96d3" Type="Pathway">
+  <DataNode TextLabel="Sphingolipid metabolism &#10;pathway" GraphId="d96d3" Type="Pathway">
     <Graphics CenterX="160.70576174513266" CenterY="280.9872699982613" Width="205.27061108050026" Height="32.04397394136821" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4344" />
   </DataNode>
@@ -61,7 +61,7 @@
   </DataNode>
   <DataNode TextLabel="1-Deoxy-3-ketosphinganine" GraphId="feec2" Type="Metabolite">
     <Graphics CenterX="483.46336917804376" CenterY="191.98055893074115" Width="166.01724137931157" Height="41.87931034482766" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="67176" />
+    <Xref Database="ChEBI" ID="CHEBI:67176" />
   </DataNode>
   <DataNode TextLabel="Palmitoyl-CoA" GraphId="d9b0b" Type="Metabolite">
     <Graphics CenterX="483.46336917804365" CenterY="97.86880995592436" Width="90.0" Height="25.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -71,7 +71,7 @@
     <Graphics CenterX="206.01418914218564" CenterY="366.56287776390764" Width="90.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="LIPID MAPS" ID="LMFA07050289" />
   </DataNode>
-  <DataNode TextLabel="CoA (24:0)&#xA;" GraphId="addb1" Type="Metabolite" GroupRef="c80b5">
+  <DataNode TextLabel="CoA (24:0)&#10;" GraphId="addb1" Type="Metabolite" GroupRef="c80b5">
     <Graphics CenterX="116.01418914218571" CenterY="391.56287776390764" Width="90.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="LIPID MAPS" ID="LMFA07050372" />
   </DataNode>
@@ -145,7 +145,7 @@
   </DataNode>
   <DataNode TextLabel="CoA (20:0)" GraphId="e53bd" Type="Metabolite" GroupRef="c80b5">
     <Graphics CenterX="116.0141891421857" CenterY="366.56287776390764" Width="90.0" Height="25.0" ZOrder="32820" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15527" />
+    <Xref Database="ChEBI" ID="CHEBI:15527" />
   </DataNode>
   <DataNode TextLabel="CoA (26:0)" GraphId="a4428" Type="Metabolite" GroupRef="c80b5">
     <Graphics CenterX="116.01418914218573" CenterY="416.56287776390764" Width="90.0" Height="25.0" ZOrder="32822" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -348,10 +348,10 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
     <BiopaxRef>f40</BiopaxRef>
     <Graphics CenterX="652.4908869987821" CenterY="841.5635930383614" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="For more information on &#xA;specific CoA conversions " GraphId="f1913">
+  <Label TextLabel="For more information on &#10;specific CoA conversions " GraphId="f1913">
     <Graphics CenterX="159.74326384926053" CenterY="241.00999853896093" Width="177.03319387920615" Height="46.53567735263684" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Can't be degraded like the &#xA;normal sphingosine pathway &#xA;" GraphId="d9b64">
+  <Label TextLabel="Can't be degraded like the &#10;normal sphingosine pathway &#10;" GraphId="d9b64">
     <Graphics CenterX="304.3134334331548" CenterY="700.4789275595319" Width="211.77173710619198" Height="59.16666666666697" ZOrder="28684" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Group GroupId="cfe7b" GraphId="a7d35" Style="Group" />
@@ -361,7 +361,7 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
   <Group GroupId="c80b5" GraphId="fc36c" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aed">
+    <bp:PublicationXref rdf:id="aed">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31132366</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mammalian sphingoid bases: Biophysical, physiological and pathological properties.</bp:TITLE>
@@ -401,7 +401,7 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hornemann T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Silva LC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f40">
+    <bp:PublicationXref rdf:id="f40">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30790665</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quantifying 1-deoxydihydroceramides and 1-deoxyceramides in mouse nervous system tissue.</bp:TITLE>
@@ -414,7 +414,7 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hannun YA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Obeid LM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf8">
+    <bp:PublicationXref rdf:id="cf8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9068972</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The cytochrome P450 4 (CYP4) family.</bp:TITLE>
@@ -422,12 +422,12 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1997</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simpson AE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipidosis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002301</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipidosis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002301</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b2d">
+    <bp:PublicationXref rdf:id="b2d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24816681</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The revised human liver cytochrome P450 "Pie": absolute protein quantification of CYP4F and CYP3A enzymes using targeted quantitative proteomics.</bp:TITLE>
@@ -436,17 +436,17 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Michaels S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang MZ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hereditary sensory and autonomic neuropathy type 1</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0070162</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hereditary sensory and autonomic neuropathy type 1</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0070162</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b19">
+    <bp:PublicationXref rdf:id="b19">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34563520</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Metabolism of HSAN1- and T2DM-associated 1-deoxy-sphingolipids inhibits the migration of fibroblasts.</bp:TITLE>
@@ -459,12 +459,12 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">von Eckardstein A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hornemann T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000162</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000162</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fcf">
+    <bp:PublicationXref rdf:id="fcf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25947379</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1-Deoxysphingolipids Encountered Exogenously and Made de Novo: Dangerous Mysteries inside an Enigma.</bp:TITLE>
@@ -473,7 +473,7 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Duan J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Merrill AH Jr</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b32">
+    <bp:PublicationXref rdf:id="b32">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30625374</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1-Deoxysphingolipids.</bp:TITLE>
@@ -485,16 +485,15 @@ expression of the mouse orthologue Cyp4f13 but not of Cyp4a10 increased the form
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Silva LC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hornemann T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000197</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000197</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

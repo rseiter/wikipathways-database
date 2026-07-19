@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Modulation of PI3K-Akt-mTOR signaling by bioactive sphingolipids" Data-Source="WikiPathways" Version="WP5192_r135482" Author="[Jesper, AnnaVanWersch, DeSl, Eweitz, Egonw]" Last-Modified="20240916052055" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Modulation of PI3K-Akt-mTOR signaling by bioactive sphingolipids" Data-Source="WikiPathways" Version="WP5192_r135482" Author="[Jesper, AnnaVanWersch, DeSl, Eweitz, Egonw]" Last-Modified="20240916052055" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Modulation of the PI3K-Akt-mTOR signaling by bioactive sphinoglipids</Comment>
   <BiopaxRef>caf</BiopaxRef>
   <Graphics BoardWidth="1079.6987851662448" BoardHeight="1023.5" />
   <DataNode TextLabel="ROS" GraphId="a3d98" Type="Metabolite">
     <Graphics CenterX="754.466740967346" CenterY="118.93209718670082" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="PI3K" GraphId="a5ef2" Type="Protein">
     <Graphics CenterX="533.6987851662388" CenterY="463.9494096098248" Width="90.0" Height="48.96537515375144" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -25,7 +25,7 @@
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="b737a" Type="Metabolite" GroupRef="f299e">
     <Graphics CenterX="894.5968297546368" CenterY="571.8356474850124" Width="90.00000000000004" Height="25.00000000000001" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="Ras homolog enriched in the brain" GraphId="c1f4b" Type="Protein">
     <Graphics CenterX="671.2737851662409" CenterY="707.2195132940839" Width="212.7500000000025" Height="25.350000000000136" ZOrder="32768" FontSize="12" Valign="Middle" Color="ff0033" />
@@ -39,7 +39,7 @@
     <Graphics CenterX="532.5275144480078" CenterY="299.4196662474744" Width="122.0" Height="23.5" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q9NR71" />
   </DataNode>
-  <DataNode TextLabel="Hypoxia-inducible &#xA;factor-1 alpha" GraphId="c6fe8" Type="GeneProduct">
+  <DataNode TextLabel="Hypoxia-inducible &#10;factor-1 alpha" GraphId="c6fe8" Type="GeneProduct">
     <Graphics CenterX="246.25487518107897" CenterY="593.3428731847376" Width="120.45429202321492" Height="38.26781952555531" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000100644" />
   </DataNode>
@@ -47,7 +47,7 @@
     <Graphics CenterX="767.4481636192774" CenterY="316.1820971867004" Width="260.0012430939228" Height="29.50000000000043" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000170989" />
   </DataNode>
-  <DataNode TextLabel="Protein associated &#xA;with Myc" GraphId="d0bf2" Type="Protein">
+  <DataNode TextLabel="Protein associated &#10;with Myc" GraphId="d0bf2" Type="Protein">
     <Graphics CenterX="959.4445767373045" CenterY="697.7104866064867" Width="130.51322605965694" Height="32.417189952903755" ZOrder="32768" FontSize="12" Valign="Middle" Color="ff0000" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -77,7 +77,7 @@
   </DataNode>
   <DataNode TextLabel="RNS" GraphId="f0bd9" Type="Metabolite" GroupRef="f299e">
     <Graphics CenterX="894.5968297546368" CenterY="596.0353720562097" Width="90.00000000000004" Height="25.00000000000001" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="62764" />
+    <Xref Database="ChEBI" ID="CHEBI:62764" />
   </DataNode>
   <DataNode TextLabel="Sphingosine" GraphId="f2ebc" Type="Metabolite">
     <Graphics CenterX="606.698785166239" CenterY="250.93209718670067" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -107,17 +107,17 @@
     <Graphics CenterX="767.4481636192774" CenterY="392.0570971867006" Width="260.0012430939228" Height="25.75" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q99500" />
   </DataNode>
-  <DataNode TextLabel="Sphingosine &#xA;kinase 2" GraphId="fc3a2" Type="Protein">
+  <DataNode TextLabel="Sphingosine &#10;kinase 2" GraphId="fc3a2" Type="Protein">
     <Graphics CenterX="754.466740967346" CenterY="191.83693144084444" Width="90.00000000000004" Height="38.79861878453044" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000063176" />
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="d6a2c" Type="Metabolite" GroupRef="da99c">
     <Graphics CenterX="156.01434985753508" CenterY="816.3624979135642" Width="90.58112938259248" Height="25.00000000000001" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="RNS" GraphId="abec4" Type="Metabolite" GroupRef="da99c">
     <Graphics CenterX="156.014349857536" CenterY="840.2002641514332" Width="90.58112938259251" Height="22.675532475737782" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="62764" />
+    <Xref Database="ChEBI" ID="CHEBI:62764" />
   </DataNode>
   <DataNode TextLabel="Ceramide" GraphId="cb34e" Type="Metabolite">
     <Graphics CenterX="399.2208846137529" CenterY="406.22491486625995" Width="90.0" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -648,12 +648,12 @@
   <Group GroupId="f299e" GraphId="cda34" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">senile degeneration of brain</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14524</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">senile degeneration of brain</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14524</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="caf">
+    <bp:PublicationXref rdf:id="caf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30140974</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Cross-Talk Between Sphingolipids and Insulin-Like Growth Factor Signaling: Significance for Aging and Neurodegeneration.</bp:TITLE>
@@ -666,4 +666,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

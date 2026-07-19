@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Pathways of nucleic acid metabolism and innate immune sensing" Data-Source="WikiPathways" Version="WP4705_r136158" Author="[DeSl, MaintBot, Laurent, Egonw, Eweitz]" Last-Modified="20241220144102" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Pathways of nucleic acid metabolism and innate immune sensing" Data-Source="WikiPathways" Version="WP4705_r136158" Author="[DeSl, MaintBot, Laurent, Egonw, Eweitz]" Last-Modified="20241220144102" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Cytosolic DNA and RNA can lead to innate immune sensing via three paths. DNA is sensed by cGAS, which activates STING.
 RNA is sensed by MDA5 and RIG-I, which activates MAVS. An activation of STING or MAVS lead to phosphorylation of IFR3, which triggers innate immune responses.
 
@@ -9,11 +9,11 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
     <Graphics CenterX="329.89064398541905" CenterY="620.3821844655253" Width="278.2503037667068" Height="25.0" ZOrder="28678" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="DNA&#xA;replication" GraphId="dcce6" Type="Pathway">
+  <DataNode TextLabel="DNA&#10;replication" GraphId="dcce6" Type="Pathway">
     <Graphics CenterX="500.88086323270113" CenterY="148.39742703783926" Width="90.0" Height="34.16553825321596" ZOrder="28684" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP466" />
   </DataNode>
-  <DataNode TextLabel="Nucleotide&#xA;excision &#xA;repair" GraphId="b8f5a" Type="Pathway">
+  <DataNode TextLabel="Nucleotide&#10;excision &#10;repair" GraphId="b8f5a" Type="Pathway">
     <Comment>The presence of ribonucleotides in genomic DNA enhances photodimerization of adjacent pyrimidines, which are repaired by nucleotide excision repair</Comment>
     <Graphics CenterX="743.2088945537206" CenterY="234.5434249658386" Width="90.0" Height="56.65673981191219" ZOrder="28690" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP1980" />
@@ -42,7 +42,7 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
     <Graphics CenterX="562.6398971135728" CenterY="702.7310924369747" Width="90.0" Height="25.0" ZOrder="32776" FontSize="12" Valign="Middle" LineThickness="3.0" Color="009933" />
     <Xref Database="Ensembl" ID="ENSG00000171855" />
   </DataNode>
-  <DataNode TextLabel="dNTP &#xA;pools" GraphId="be32a" Type="Metabolite">
+  <DataNode TextLabel="dNTP &#10;pools" GraphId="be32a" Type="Metabolite">
     <Graphics CenterX="429.781697905182" CenterY="191.02500903190807" Width="90.0" Height="31.042594946106718" ZOrder="32778" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:61560" />
   </DataNode>
@@ -68,7 +68,7 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
     <Graphics CenterX="318.8723662437775" CenterY="544.543429844098" Width="90.0" Height="25.0" ZOrder="32788" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000184584" />
   </DataNode>
-  <DataNode TextLabel="RNase H2&#xA;subunit A" GraphId="bd993" Type="Protein" GroupRef="e9b8b">
+  <DataNode TextLabel="RNase H2&#10;subunit A" GraphId="bd993" Type="Protein" GroupRef="e9b8b">
     <Comment>Catalytic subunit</Comment>
     <Graphics CenterX="1168.3621553884716" CenterY="194.61844510928293" Width="72.50877192982443" Height="28.479532163742718" ZOrder="32790" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="O75792" />
@@ -80,7 +80,7 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
   </DataNode>
   <DataNode TextLabel="Adenosine" GraphId="a69fa" Type="Metabolite">
     <Graphics CenterX="1029.897786846941" CenterY="426.374269005849" Width="90.0" Height="25.0" ZOrder="32794" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="74411" />
+    <Xref Database="ChEBI" ID="CHEBI:74411" />
   </DataNode>
   <DataNode TextLabel="OAS1" GraphId="b6ebe" Type="Protein">
     <Graphics CenterX="917.1157776866964" CenterY="568.9809345473933" Width="90.0" Height="25.0" ZOrder="32796" FontSize="12" Valign="Middle" />
@@ -154,12 +154,12 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
     <Graphics CenterX="821.9340503964044" CenterY="189.03148291371778" Width="90.0" Height="25.0" ZOrder="32830" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q7430" />
   </DataNode>
-  <DataNode TextLabel="RNase H2&#xA;subunit B" GraphId="eb468" Type="Protein" GroupRef="e9b8b">
+  <DataNode TextLabel="RNase H2&#10;subunit B" GraphId="eb468" Type="Protein" GroupRef="e9b8b">
     <Comment>Noncatalytic subunit</Comment>
     <Graphics CenterX="1095.853383458647" CenterY="194.61844510928293" Width="72.50877192982443" Height="28.479532163742718" ZOrder="32832" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q5TBB1" />
   </DataNode>
-  <DataNode TextLabel="RNase H2&#xA;subunit C" GraphId="a030e" Type="Protein" GroupRef="e9b8b">
+  <DataNode TextLabel="RNase H2&#10;subunit C" GraphId="a030e" Type="Protein" GroupRef="e9b8b">
     <Comment>Noncatalytic subunit</Comment>
     <Graphics CenterX="1131.5258980785322" CenterY="222.94446850109568" Width="72.50877192982449" Height="28.47953216374273" ZOrder="32833" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q8TDP1" />
@@ -197,9 +197,9 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
   </DataNode>
   <DataNode TextLabel="Inosine" GraphId="a44f8" Type="Metabolite">
     <Graphics CenterX="1029.897786846941" CenterY="483.5300372142473" Width="90.0" Height="25.0" ZOrder="32860" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="82852" />
+    <Xref Database="ChEBI" ID="CHEBI:82852" />
   </DataNode>
-  <DataNode TextLabel="short&#xA;dsRNA&#xA;fragments" GraphId="c145d" Type="Rna">
+  <DataNode TextLabel="short&#10;dsRNA&#10;fragments" GraphId="c145d" Type="Rna">
     <Graphics CenterX="824.5760635747248" CenterY="673.2027646018754" Width="72.54394001494855" Height="43.11238322437925" ZOrder="32864" FontSize="12" Valign="Middle" />
     <Xref Database="Wikidata" ID="Q2819370" />
   </DataNode>
@@ -611,13 +611,13 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
   <Label TextLabel="DNA damage" GraphId="b213b">
     <Graphics CenterX="653.817082950289" CenterY="174.8455582930328" Width="90.0" Height="25.0" ZOrder="28686" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
-  <Label TextLabel="RNA &#xA;degradation" GraphId="ede18">
+  <Label TextLabel="RNA &#10;degradation" GraphId="ede18">
     <Graphics CenterX="1029.897786846941" CenterY="673.2027646018752" Width="90.0" Height="25.0" ZOrder="28688" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
   <Label TextLabel="Byproducts of DNA repair" GraphId="eb256">
     <Graphics CenterX="801.625230202579" CenterY="327.1945979128301" Width="207.6764886433397" Height="25.0" ZOrder="28692" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
-  <Label TextLabel="Ribonucleotide&#xA;excision repair" GraphId="f8358">
+  <Label TextLabel="Ribonucleotide&#10;excision repair" GraphId="f8358">
     <Graphics CenterX="933.9596112749625" CenterY="231.94761189345337" Width="95.87719298245594" Height="28.87426900584795" ZOrder="28694" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
   <Shape GraphId="f7b13">
@@ -640,12 +640,12 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
   <Group GroupId="dc7a6" GraphId="e20a5" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered DNA repair pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000292</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered DNA repair pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000292</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a96">
+    <bp:PublicationXref rdf:id="a96">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12618436</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Requirement of dimerization for RNA editing activity of adenosine deaminases acting on RNA.</bp:TITLE>
@@ -658,12 +658,12 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Murray JM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nishikura K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb7">
+    <bp:PublicationXref rdf:id="cb7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7565688</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">7565688</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression and regulation by interferon of a double-stranded-RNA-specific adenosine deaminase from human cells: evidence for two forms of the deaminase.</bp:TITLE>
@@ -672,12 +672,12 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Patterson JB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Samuel CE</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway in the innate immune response</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000819</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway in the innate immune response</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000819</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a42">
+    <bp:PublicationXref rdf:id="a42">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12368238</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mammalian retroelements.</bp:TITLE>
@@ -688,4 +688,3 @@ This pathway was inspired by Chapter 14 of the 5th edition of the book of Blau.<
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

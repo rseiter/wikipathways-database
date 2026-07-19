@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Diet-dependent trimethylamine/trimethylamine N-oxide metabolism " Data-Source="WikiPathways" Version="WP5219_r141590" Author="[Nvalenbreder, Khanspers, Eweitz, Egonw, DeSl]" Last-Modified="20251120014645" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Diet-dependent trimethylamine/trimethylamine N-oxide metabolism " Data-Source="WikiPathways" Version="WP5219_r141590" Author="[Nvalenbreder, Khanspers, Eweitz, Egonw, DeSl]" Last-Modified="20251120014645" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The host-microbiome pathway trimethylamine/trimethylamine N-oxide (TMA/TMAO) pathway which exists along the gut-heart axis. The precursors choline, l-carnitine and betaine are first microbially transformed to TMA. This metabolite is subsequently converted to TMAO by the flavin-containing monooxygenase 3.  </Comment>
   <Graphics BoardWidth="1792.0" BoardHeight="824.0" />
   <DataNode TextLabel="R07228" GraphId="b0edf" Type="Pathway">
     <Graphics CenterX="1062.8571428571408" CenterY="396.66666666666583" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="Process Mediated by &#xA;Bacterial Metabolism" GraphId="d0033" Type="Pathway">
+  <DataNode TextLabel="Process Mediated by &#10;Bacterial Metabolism" GraphId="d0033" Type="Pathway">
     <Graphics CenterX="1525.3217358772915" CenterY="39.371399176954725" Width="126.80508791619923" Height="32.59876543209878" ZOrder="32768" FillColor="ccffcc" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -96,7 +96,7 @@
   </DataNode>
   <DataNode TextLabel="H20" GraphId="b5295" Type="Metabolite">
     <Graphics CenterX="780.0" CenterY="64.0" Width="90.0" Height="25.0" ZOrder="32816" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="BET" GraphId="cc310" Type="Metabolite">
     <Graphics CenterX="1107.0" CenterY="318.0" Width="90.0" Height="25.0" ZOrder="32820" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -412,7 +412,7 @@
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bcc">
+    <bp:PublicationXref rdf:id="bcc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1007/978-3-540-77587-4_245</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Methylotrophic Bacteria in Trimethylaminuria and Bacterial Vaginosis</bp:TITLE>
@@ -422,7 +422,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warren FJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kelly DP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec6">
+    <bp:PublicationXref rdf:id="ec6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16346196</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Betaine: New Oxidant in the Stickland Reaction and Methanogenesis from Betaine and l-Alanine by a Clostridium sporogenes-Methanosarcina barkeri Coculture.</bp:TITLE>
@@ -432,7 +432,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hippe H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gottschalk G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dac">
+    <bp:PublicationXref rdf:id="dac">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33158989</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural basis of carnitine monooxygenase CntA substrate specificity, inhibition, and intersubunit electron transfer.</bp:TITLE>
@@ -446,7 +446,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cameron AD</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e45">
+    <bp:PublicationXref rdf:id="e45">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32951822</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Choline oxidases.</bp:TITLE>
@@ -454,7 +454,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2020</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gadda G</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dfe">
+    <bp:PublicationXref rdf:id="dfe">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29881379</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Betaine in Inflammation: Mechanistic Aspects and Applications.</bp:TITLE>
@@ -470,7 +470,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ren W</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peng Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fbd">
+    <bp:PublicationXref rdf:id="fbd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30097105</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Purification and Characterization of the Choline Trimethylamine-Lyase (CutC)-Activating Protein CutD.</bp:TITLE>
@@ -479,7 +479,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bodea S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Balskus EP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c96">
+    <bp:PublicationXref rdf:id="c96">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27190056</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Trimethylamine and Trimethylamine N-Oxide, a Flavin-Containing Monooxygenase 3 (FMO3)-Mediated Host-Microbiome Metabolic Axis Implicated in Health and Disease.</bp:TITLE>
@@ -489,7 +489,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phillips IR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shephard EA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bce">
+    <bp:PublicationXref rdf:id="bce">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34362844</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elucidation of an anaerobic pathway for metabolism of l-carnitine-derived γ-butyrobetaine to trimethylamine in human gut bacteria.</bp:TITLE>
@@ -500,12 +500,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bollenbach M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Balskus EP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6f">
+    <bp:PublicationXref rdf:id="e6f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23151509</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Microbial conversion of choline to trimethylamine requires a glycyl radical enzyme.</bp:TITLE>
@@ -514,7 +514,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Craciun S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Balskus EP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c2c">
+    <bp:PublicationXref rdf:id="c2c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34949826</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The microbial gbu gene cluster links cardiovascular disease risk associated with red meat consumption to microbiota L-carnitine catabolism.</bp:TITLE>
@@ -556,4 +556,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

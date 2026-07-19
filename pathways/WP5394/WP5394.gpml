@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="UDP-derived sugars synthesis in fibroblasts" Data-Source="WikiPathways" Version="WP5394_r134440" Author="[Juliablad, Ddigles, Eweitz]" Last-Modified="20240721234909" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="UDP-derived sugars synthesis in fibroblasts" Data-Source="WikiPathways" Version="WP5394_r134440" Author="[Juliablad, Ddigles, Eweitz]" Last-Modified="20240721234909" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">One of the main roles of fibroblasts is the secretion of the extracellular matrix components such as glycosaminoglycans (GAGs). This pathway describes the synthesis of GAGs precursors - five UDP-derived sugars (UDP-α-D-galactose, UDP-α-D-glucuronate, UDP-α-D-xylose, UDP-N-acetyl-α-D-galactosamine, UDP-N-α-alpha-D-glucosamine). It takes place in the cytosol, where it starts with the conversion of D-glucopyranose to D-glucopyranose 6-phosphate, after which it can either proceed via a shorter or a longer path. The shorter leads to the synthesis of UDP-α-D-galactose, UDP-α-D-glucuronate and UDP-α-D-xylose, while the longer leads to the synthesis of UDP-N-acetyl-α-D-galactosamine and UDP-N-acetyl-α-D-glucosamine. Some of the enzymes are missing in the pathway and can be a subject for future research.
 This pathway was created based on the pathway information from the MetaCyc database (see Bibliography). 
 </Comment>
@@ -45,7 +45,7 @@ This pathway was created based on the pathway information from the MetaCyc datab
   </DataNode>
   <DataNode TextLabel="UDP-α-D-glucose" GraphId="d3649" Type="Metabolite">
     <Graphics CenterX="376.65400046678116" CenterY="281.75" Width="150.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58885" />
+    <Xref Database="ChEBI" ID="CHEBI:58885" />
   </DataNode>
   <DataNode TextLabel="PGM3" GraphId="d469f" Type="GeneProduct">
     <Graphics CenterX="538.0" CenterY="763.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -69,67 +69,67 @@ This pathway was created based on the pathway information from the MetaCyc datab
   </DataNode>
   <DataNode TextLabel="UDP-α-D-galactose" GraphId="ed0fd" Type="Metabolite">
     <Graphics CenterX="144.0" CenterY="282.0" Width="150.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="66914" />
+    <Xref Database="ChEBI" ID="CHEBI:66914" />
   </DataNode>
   <DataNode TextLabel="β-D-fructofuranose 6-phosphate" GraphId="a666f" Type="Metabolite">
     <Graphics CenterX="637.9999999999999" CenterY="470.0" Width="220.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57634" />
+    <Xref Database="ChEBI" ID="CHEBI:57634" />
   </DataNode>
   <DataNode TextLabel="N-acetyl-α-D-galactosamine 1-phosphate" GraphId="a294e" Type="Metabolite">
     <Graphics CenterX="936.0" CenterY="995.0" Width="240.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61970" />
+    <Xref Database="ChEBI" ID="CHEBI:61970" />
   </DataNode>
   <DataNode TextLabel="α-D-galactosamine 1-phosphate" GraphId="d9257" Type="Metabolite">
     <Graphics CenterX="936.0" CenterY="769.0" Width="240.0" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="142399" />
+    <Xref Database="ChEBI" ID="CHEBI:142399" />
   </DataNode>
   <DataNode TextLabel="D-galactosamine 6-phosphate" GraphId="c6a88" Type="Metabolite">
     <Graphics CenterX="936.0" CenterY="581.0" Width="240.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="71674" />
+    <Xref Database="ChEBI" ID="CHEBI:71674" />
   </DataNode>
   <DataNode TextLabel="D-glucosamine 6-phosphate" GraphId="cb19d" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="581.0" Width="220.0" Height="25.0" ZOrder="32775" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58725" />
+    <Xref Database="ChEBI" ID="CHEBI:58725" />
   </DataNode>
   <DataNode TextLabel="UDP-N-acetyl-α-D-galactosamine" GraphId="b747d" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="996.0" Width="220.0" Height="25.0" ZOrder="32776" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="67138" />
+    <Xref Database="ChEBI" ID="CHEBI:67138" />
   </DataNode>
   <DataNode TextLabel="UDP-N-acetyl-α-D-glucosamine" GraphId="c0e5c" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="890.0" Width="220.0" Height="25.0" ZOrder="32777" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57705" />
+    <Xref Database="ChEBI" ID="CHEBI:57705" />
   </DataNode>
   <DataNode TextLabel="N-acetyl-α-D-glucosamine 1-phosphate" GraphId="c7eae" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="821.0" Width="220.0" Height="25.0" ZOrder="32778" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57776" />
+    <Xref Database="ChEBI" ID="CHEBI:57776" />
   </DataNode>
   <DataNode TextLabel="N-acetyl-α-D-glucosamine 6-phosphate" GraphId="bc627" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="714.0" Width="220.0" Height="25.0" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57513" />
+    <Xref Database="ChEBI" ID="CHEBI:57513" />
   </DataNode>
   <DataNode TextLabel="α-D-glucosamine 1-phosphate" GraphId="d38c0" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="646.0" Width="220.0" Height="25.0" ZOrder="32780" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58516" />
+    <Xref Database="ChEBI" ID="CHEBI:58516" />
   </DataNode>
   <DataNode TextLabel="α-D-glucose 6-phosphate" GraphId="a1e97" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="353.0" Width="150.0" Height="25.0" ZOrder="32781" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58225" />
+    <Xref Database="ChEBI" ID="CHEBI:58225" />
   </DataNode>
   <DataNode TextLabel="D-glucopyranose 6-phosphate" GraphId="b5b47" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="281.0" Width="220.0" Height="25.0" ZOrder="32782" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="4170" />
+    <Xref Database="ChEBI" ID="CHEBI:4170" />
   </DataNode>
   <DataNode TextLabel="D-glucopyranose" GraphId="b104a" Type="Metabolite">
     <Graphics CenterX="638.0" CenterY="106.0" Width="150.0" Height="25.0" ZOrder="32783" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="4167" />
+    <Xref Database="ChEBI" ID="CHEBI:4167" />
   </DataNode>
   <DataNode TextLabel="UDP-α-D-xylose" GraphId="c9fde" Type="Metabolite">
     <Graphics CenterX="376.65400046678116" CenterY="497.9295654296875" Width="150.0" Height="25.0" ZOrder="32784" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57632" />
+    <Xref Database="ChEBI" ID="CHEBI:57632" />
   </DataNode>
   <DataNode TextLabel="UDP-α-D-glucuronate" GraphId="adf1d" Type="Metabolite">
     <Graphics CenterX="376.65400046678116" CenterY="395.93341064453125" Width="150.0" Height="25.0" ZOrder="32785" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58052" />
+    <Xref Database="ChEBI" ID="CHEBI:58052" />
   </DataNode>
   <Interaction GraphId="id23a06048">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -329,21 +329,21 @@ This pathway was created based on the pathway information from the MetaCyc datab
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide sugar metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000055</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide sugar metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000055</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c11">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="c11">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-glucosamine biosynthesis I</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=UDPNAGSYN-PWY</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2007</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Keseler I</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c3a">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="c3a">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Biochemistry, Glycosaminoglycans</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://www.ncbi.nlm.nih.gov/books/NBK544295/#:~:text=The%20process%20of%20GAG%20biosynthesis,and%20UDP%2DN%2Dacetylgalactosamine.</bp:SOURCE>
@@ -351,15 +351,15 @@ This pathway was created based on the pathway information from the MetaCyc datab
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Casale J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Crane JS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ae7">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="ae7">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-α-D-xylose biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-4821&amp;ENZORG=NIL</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2005</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tissier C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="df8">
+    <bp:PublicationXref rdf:id="df8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31586394</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The MetaCyc database of metabolic pathways and enzymes - a 2019 update.</bp:TITLE>
@@ -376,13 +376,13 @@ This pathway was created based on the pathway information from the MetaCyc datab
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Subhraveti P</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Karp PD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d03">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="d03">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-glucosamine biosynthesis II</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=UDPNACETYLGALSYN-PWY</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2007</bp:YEAR>
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-glucosamine biosynthesis II</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=UDPNACETYLGALSYN-PWY</bp:SOURCE>
@@ -390,42 +390,42 @@ This pathway was created based on the pathway information from the MetaCyc datab
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fulcher CA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ying HC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fibroblast</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000057</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fibroblast</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000057</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfa">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="cfa">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-galactosamine biosynthesis I</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-5512&amp;ENZORG=TAX-9606</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2007</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fulcher CA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd4">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="bd4">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-galactosamine biosynthesis III</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-8013</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2018</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caspi R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad8">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="ad8">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-α-D-galactose biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-7344&amp;ENZORG=TAX-9606</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caspi R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a5b">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="a5b">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-N-acetyl-D-galactosamine biosynthesis II</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-5514</bp:SOURCE>
@@ -433,15 +433,15 @@ This pathway was created based on the pathway information from the MetaCyc datab
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caspi R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fulcher CA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f45">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="f45">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway: UDP-α-D-glucuronate biosynthesis (from UDP-glucose)</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://metacyc.org/META/NEW-IMAGE?type=PATHWAY&amp;object=PWY-7346</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caspi R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c7d">
+    <bp:PublicationXref rdf:id="c7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34552927</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Novel Insight Into Glycosaminoglycan Biosynthesis Based on Gene Expression Profiles.</bp:TITLE>
@@ -453,4 +453,3 @@ This pathway was created based on the pathway information from the MetaCyc datab
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

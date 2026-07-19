@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Ether lipid biosynthesis" Data-Source="WikiPathways" Version="WP5275_r142523" Author="[Conroy lipids, DeSl, Egonw, RobertMurphy, AlexanderPico, Eweitz]" Last-Modified="20260313175601" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Ether lipid biosynthesis" Data-Source="WikiPathways" Version="WP5275_r142523" Author="[Conroy lipids, DeSl, Egonw, RobertMurphy, AlexanderPico, Eweitz]" Last-Modified="20260313175601" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Ether lipid biosynthesis in humans.
 
 Ether lipids (e.g. plasmalogens), are peroxisome-derived glycerophospholipids where the hydrocarbon chain at the sn-1 position of the glycerol backbone is attached by an ether bond (single bond between carbon and oxygen atom). Ether lipids are used to form non-lamellar inverted hexagonal structures in model membranes (indicating they could facilitate membrane fusion processes). Lipid raft microdomains (cholesterol-rich membrane regions involved in cellular signaling) rely on ether lipids for their organization and stability. [PMID:28523433].
@@ -82,7 +82,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
   </DataNode>
   <DataNode TextLabel="Coenzyme A" GraphId="bef92" Type="Metabolite">
     <Graphics CenterX="416.5828498629786" CenterY="234.3776407563218" Width="58.11002043865207" Height="17.265801421110623" ZOrder="32768" FontSize="8" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15346" />
+    <Xref Database="ChEBI" ID="CHEBI:15346" />
   </DataNode>
   <DataNode TextLabel="ACAD10" GraphId="c0211" Type="Protein" GroupRef="d3281">
     <BiopaxRef>ed7</BiopaxRef>
@@ -195,7 +195,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
   <DataNode TextLabel="DHAP" GraphId="fb57a" Type="Metabolite">
     <Comment>aka dihydroxyacetone phosphate</Comment>
     <Graphics CenterX="418.4244704891296" CenterY="188.2760166574786" Width="58.11002043865207" Height="17.265801421110623" ZOrder="32768" FontSize="8" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16108" />
+    <Xref Database="ChEBI" ID="CHEBI:16108" />
   </DataNode>
   <DataNode TextLabel="Seminolipid" GraphId="fd012" Type="Metabolite">
     <Graphics CenterX="710.0934724410531" CenterY="936.5336876797231" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -215,7 +215,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
   </DataNode>
   <DataNode TextLabel="Coenzyme A" GraphId="cf187" Type="Metabolite">
     <Graphics CenterX="416.5828498629786" CenterY="650.7400475778911" Width="58.11002043865207" Height="17.265801421110623" ZOrder="32772" FontSize="8" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15346" />
+    <Xref Database="ChEBI" ID="CHEBI:15346" />
   </DataNode>
   <DataNode TextLabel="CEPT1" GraphId="dcafd" Type="GeneProduct">
     <Graphics CenterX="439.0241882914767" CenterY="853.1224185651349" Width="90.0" Height="25.0" ZOrder="32775" FontSize="12" Valign="Middle" />
@@ -366,7 +366,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
     <Xref Database="" ID="" />
   </Interaction>
   <Interaction GraphId="id5f806a7a">
-    <Comment></Comment>
+    <Comment />
     <Graphics ZOrder="12288" LineThickness="1.0">
       <Point X="732.5934724410531" Y="865.6224185651349" GraphRef="d5ec1" RelX="0.5" RelY="1.0" />
       <Point X="732.5934724410531" Y="924.0336876797231" GraphRef="fd012" RelX="0.5" RelY="-1.0" ArrowHead="mim-conversion" />
@@ -805,10 +805,10 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
     <Comment>AKA Rhizomelic chondrodysplasia punctata, type 1</Comment>
     <Graphics CenterX="754.9692681133333" CenterY="398.60595234199496" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Required for normal assembly &#xA;and functions of peroxisomes" GraphId="d61f1">
+  <Label TextLabel="Required for normal assembly &#10;and functions of peroxisomes" GraphId="d61f1">
     <Graphics CenterX="809.8249783923933" CenterY="93.87791702679357" Width="248.97579948141728" Height="39.293431287813235" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
-  <Label TextLabel="Uncertain if PexRAP is used as &#xA;transporter, catalyzer, or both." GraphId="e92e5">
+  <Label TextLabel="Uncertain if PexRAP is used as &#10;transporter, catalyzer, or both." GraphId="e92e5">
     <Graphics CenterX="606.1391333784718" CenterY="479.0770142180095" Width="251.49966147596493" Height="30.10324983073789" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="404040" />
   </Label>
   <Label TextLabel="Peroxisome" GraphId="fa1b6">
@@ -831,11 +831,11 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
     <Comment>AKA Rhizomelic chondrodysplasia punctata, type 5</Comment>
     <Graphics CenterX="853.1283000925894" CenterY="428.48494974908203" Width="90.0" Height="25.0" ZOrder="32805" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Zellweger&#xA;syndrome" GraphId="c65d7" Href="https://www.omim.org/entry/214100">
+  <Label TextLabel="Zellweger&#10;syndrome" GraphId="c65d7" Href="https://www.omim.org/entry/214100">
     <Comment>AKA PEROXISOME BIOGENESIS DISORDER 1A</Comment>
     <Graphics CenterX="753.7785200811348" CenterY="223.01940702132333" Width="90.0" Height="37.582898133372574" ZOrder="32811" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Neonatal &#xA;adrenoleukodystrophy" GraphId="b81a0" Href="https://www.omim.org/entry/601539">
+  <Label TextLabel="Neonatal &#10;adrenoleukodystrophy" GraphId="b81a0" Href="https://www.omim.org/entry/601539">
     <Comment>AKA PEROXISOME BIOGENESIS DISORDER 1B;  infantile Refsum disease</Comment>
     <Graphics CenterX="888.1747161837809" CenterY="209.05913897633093" Width="151.12839826523407" Height="37.582898133372574" ZOrder="32813" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
@@ -858,7 +858,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
   <Group GroupId="bb15e" GraphId="de2c8" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c01">
+    <bp:PublicationXref rdf:id="c01">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15687349</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of dihydroxyacetonephosphate acyltransferase in the biosynthesis of plasmalogens and nonether glycerolipids.</bp:TITLE>
@@ -871,7 +871,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thai TP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zoeller RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dff">
+    <bp:PublicationXref rdf:id="dff">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28523433</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Structural and functional roles of ether lipids</bp:TITLE>
@@ -885,7 +885,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">John M. Dean</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Irfan J. Lodhi</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b5f">
+    <bp:PublicationXref rdf:id="b5f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33239752</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An autosomal dominant neurological disorder caused by de novo variants in FAR1 resulting in uncontrolled synthesis of ether lipids.</bp:TITLE>
@@ -936,22 +936,22 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cassiman D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vaz FM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 5</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110854</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 5</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110854</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 1</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110851</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 1</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110851</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d7e">
+    <bp:PublicationXref rdf:id="d7e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33859415</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A genome-wide atlas of co-essential modules assigns function to uncharacterized genes.</bp:TITLE>
@@ -975,7 +975,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bassik MC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kundaje A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ceb">
+    <bp:PublicationXref rdf:id="ceb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8830034</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Purification and characterization of 3'-phosphoadenosine-5'-phosphosulfate:GalCer sulfotransferase from human renal cancer cells.</bp:TITLE>
@@ -987,7 +987,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kobayashi T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Makita A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a6e">
+    <bp:PublicationXref rdf:id="a6e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8399344</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ether lipid synthesis: purification and identification of alkyl dihydroxyacetone phosphate synthase from guinea-pig liver.</bp:TITLE>
@@ -998,7 +998,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Langeveld J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">van den Bosch H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="def">
+    <bp:PublicationXref rdf:id="def">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9536089</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Acyl-CoA:dihydroxyacetonephosphate acyltransferase: cloning of the human cDNA and resolution of the molecular basis in rhizomelic chondrodysplasia punctata type 2.</bp:TITLE>
@@ -1011,32 +1011,32 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Muijsers AO</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wanders RJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zellweger syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:905</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zellweger syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:905</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2580</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:2580</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 2</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110852</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 2</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110852</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 3</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110853</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">rhizomelic chondrodysplasia punctata type 3</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0110853</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c48">
+    <bp:PublicationXref rdf:id="c48">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31604315</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A bacterial light response reveals an orphan desaturase for human plasmalogen synthesis.</bp:TITLE>
@@ -1052,7 +1052,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Padmanabhan S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Elías-Arnanz M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b29">
+    <bp:PublicationXref rdf:id="b29">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20231281</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Characterization of the human LPIN1-encoded phosphatidate phosphatase isoforms.</bp:TITLE>
@@ -1061,19 +1061,19 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Han GS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Carman GM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">peroxisome biogenesis disorder 1A</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080476</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">peroxisome biogenesis disorder 1A</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0080476</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ed7">
-      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:ID>
+    <bp:PublicationXref rdf:id="ed7">
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ACAD10 encodes two orphan enzymes in the ether lipid biosynthetic and salvage pathways</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1101/2025.09.10.675409 </bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2025</bp:YEAR>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b9a">
+    <bp:PublicationXref rdf:id="b9a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15220348</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mammalian wax biosynthesis. I. Identification of two fatty acyl-Coenzyme A reductases with different substrate specificities and tissue distributions.</bp:TITLE>
@@ -1082,7 +1082,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheng JB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Russell DW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e2c">
+    <bp:PublicationXref rdf:id="e2c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32209662</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The&lt;i&gt;TMEM189&lt;/i&gt;gene encodes plasmanylethanolamine desaturase which introduces the characteristic vinyl ether double bond into plasmalogens.</bp:TITLE>
@@ -1102,7 +1102,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berger J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Watschinger K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd8">
+    <bp:PublicationXref rdf:id="bd8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10191259</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cloning and expression of a human choline/ethanolaminephosphotransferase: synthesis of phosphatidylcholine and phosphatidylethanolamine.</bp:TITLE>
@@ -1111,7 +1111,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Henneberry AL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McMaster CR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b2a">
+    <bp:PublicationXref rdf:id="b2a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10801776</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Requirement of seminolipid in spermatogenesis revealed by UDP-galactose: Ceramide galactosyltransferase-deficient mice.</bp:TITLE>
@@ -1125,7 +1125,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Suzuki K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ishizuka I</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aaf">
+    <bp:PublicationXref rdf:id="aaf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25047030</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A gatekeeper helix determines the substrate specificity of Sjögren-Larsson Syndrome enzyme fatty aldehyde dehydrogenase.</bp:TITLE>
@@ -1144,12 +1144,12 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Werner ER</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marquez JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zellweger syndrome pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001415</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zellweger syndrome pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001415</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c63">
+    <bp:PublicationXref rdf:id="c63">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">237979</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deficiency of seminolipid sulphatase activity in brain tissue of metachromatic leucodystrophy.</bp:TITLE>
@@ -1160,7 +1160,7 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Handa S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamakawa T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cae">
+    <bp:PublicationXref rdf:id="cae">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22863804</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inhibiting adipose tissue lipogenesis reprograms thermogenesis and PPARγ activation to decrease diet-induced obesity</bp:TITLE>
@@ -1179,12 +1179,12 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">John Turk</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Clay F Semenkovich</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ether lipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001138</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ether lipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001138</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a15">
+    <bp:PublicationXref rdf:id="a15">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">9459311</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ether lipid biosynthesis: isolation and molecular characterization of human dihydroxyacetonephosphate acyltransferase.</bp:TITLE>
@@ -1199,4 +1199,3 @@ Metabolic conversion missing an identifier from Rhea have been visualized with d
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Type II diabetes mellitus" Data-Source="WikiPathways" Version="WP1584_r139943" Author="[Anku, Khanspers, MaintBot, Evelo, AlexanderPico, Ddigles, Mkutmon, DeSl, Ssd1805, Egonw, Eweitz]" Last-Modified="20250713045653" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Type II diabetes mellitus" Data-Source="WikiPathways" Version="WP1584_r139943" Author="[Anku, Khanspers, MaintBot, Evelo, AlexanderPico, Ddigles, Mkutmon, DeSl, Ssd1805, Egonw, Eweitz]" Last-Modified="20250713045653" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Insulin resistance is strongly associated with type II diabetes. "Diabetogenic" factors including FFA, TNFalpha and cellular stress induce insulin resistance through inhibition of IRS1 functions. Serine/threonine phosphorylation, interaction with SOCS, regulation of the expression, modification of the cellular localization, and degradation represent the molecular mechanisms stimulated by them. Various kinases (ERK, JNK, IKKbeta, PKCzeta, PKCtheta and mTOR) are involved in this process.
 
 The development of type II diabetes requires impaired beta-cell function. Chronic hyperglycemia has been shown to induce multiple defects in beta-cells. Hyperglycemia has been proposed to lead to large amounts of reactive oxygen species (ROS) in beta-cells, with subsequent damage to cellular components including PDX-1. Loss of PDX-1, a critical regulator of insulin promoter activity, has also been proposed as an important mechanism leading to beta-cell dysfunction.
@@ -44,7 +44,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Glucose" GraphId="b11f7" Type="Metabolite">
     <Graphics CenterX="140.0" CenterY="556.0" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17234" />
+    <Xref Database="ChEBI" ID="CHEBI:17234" />
   </DataNode>
   <DataNode TextLabel="PRKCZ" GraphId="b8c9e" Type="GeneProduct">
     <Graphics CenterX="456.25" CenterY="370.0" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
@@ -130,7 +130,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
     <Graphics CenterX="499.0" CenterY="606.0" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000139515" />
   </DataNode>
-  <DataNode TextLabel="&#x9;PRKCD" GraphId="f92d0" Type="GeneProduct">
+  <DataNode TextLabel="&#09;PRKCD" GraphId="f92d0" Type="GeneProduct">
     <Graphics CenterX="486.25" CenterY="394.0" Width="60.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000163932" />
   </DataNode>
@@ -148,7 +148,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="FFA" GraphId="e303f" Type="Metabolite" GroupRef="d377f">
     <Graphics CenterX="150.0" CenterY="330.0" Width="30.0" Height="20.0" ZOrder="32772" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17234" />
+    <Xref Database="ChEBI" ID="CHEBI:17234" />
   </DataNode>
   <DataNode TextLabel="Obesity" GraphId="fcb8b">
     <Graphics CenterX="58.0" CenterY="350.0" Width="60.0" Height="25.0" ZOrder="32773" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -158,7 +158,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
     <Graphics CenterX="58.0" CenterY="79.0" Width="60.0" Height="25.0" ZOrder="32774" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q12174" />
   </DataNode>
-  <DataNode TextLabel="Maturity-onset&#xA;diabetes of the young" GraphId="d9505">
+  <DataNode TextLabel="Maturity-onset&#10;diabetes of the young" GraphId="d9505">
     <Graphics CenterX="821.0" CenterY="556.0" Width="130.0" Height="35.0" ZOrder="32775" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q663041" />
   </DataNode>
@@ -496,22 +496,22 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   <Label TextLabel="Ca²⁺ dependent" GraphId="a13ed">
     <Graphics CenterX="381.5" CenterY="549.0" Width="91.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Transient &#xA;hyperglycemia &#xA;hyperinsulinism" GraphId="ac584">
+  <Label TextLabel="Transient &#10;hyperglycemia &#10;hyperinsulinism" GraphId="ac584">
     <Graphics CenterX="820.0" CenterY="471.5" Width="100.0" Height="35.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
   <Label TextLabel="Insulin resistance" GraphId="ae200">
     <Graphics CenterX="679.0" CenterY="462.0" Width="90.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adipocyte, hepatocyte, or skeletal muscle cell&#xA; " GraphId="ae5ad">
+  <Label TextLabel="Adipocyte, hepatocyte, or skeletal muscle cell&#10; " GraphId="ae5ad">
     <Graphics CenterX="555.5" CenterY="47.0" Width="320.0" Height="30.0" ZOrder="28672" FillColor="ffffff" FontName="Arial Black" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adipocytokine signaling &#xA;pathway" GraphId="b1ee0">
+  <Label TextLabel="Adipocytokine signaling &#10;pathway" GraphId="b1ee0">
     <Graphics CenterX="388.5" CenterY="95.0" Width="117.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="ROS&#xA;&#xA;" GraphId="b4632">
+  <Label TextLabel="ROS&#10;&#10;" GraphId="b4632">
     <Graphics CenterX="369.5" CenterY="648.0" Width="35.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="+ps (serine &#xA;phosphorylation)" GraphId="c3b97">
+  <Label TextLabel="+ps (serine &#10;phosphorylation)" GraphId="c3b97">
     <Graphics CenterX="546.0" CenterY="185.0" Width="100.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
   <Label TextLabel="(hyperglycemia)" GraphId="cac9f">
@@ -526,16 +526,16 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   <Label TextLabel="DNA" GraphId="e6424">
     <Graphics CenterX="577.0" CenterY="651.0" Width="28.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Glycation, hexosamine pathway,&#xA;respiratory chain" GraphId="e9168">
+  <Label TextLabel="Glycation, hexosamine pathway,&#10;respiratory chain" GraphId="e9168">
     <Graphics CenterX="268.0" CenterY="612.5" Width="168.0" Height="39.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Adipocytokine signaling &#xA;pathway" GraphId="ee984">
+  <Label TextLabel="Adipocytokine signaling &#10;pathway" GraphId="ee984">
     <Graphics CenterX="158.0" CenterY="299.0" Width="126.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Prevention of &#xA;membrane depolarization" GraphId="f46a6">
+  <Label TextLabel="Prevention of &#10;membrane depolarization" GraphId="f46a6">
     <Graphics CenterX="164.0" CenterY="737.0" Width="132.0" Height="20.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="+py (tyrosine&#xA; phosphorylation)" GraphId="f975a">
+  <Label TextLabel="+py (tyrosine&#10; phosphorylation)" GraphId="f975a">
     <Graphics CenterX="355.0" CenterY="185.0" Width="82.0" Height="34.0" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
   <Label TextLabel="Pancreatic beta cell" GraphId="a6f58">
@@ -564,7 +564,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   <Group GroupId="d377f" GraphId="e4a4f" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f43">
+    <bp:PublicationXref rdf:id="f43">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15759102</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oxidative stress, ER stress, and the JNK pathway in type 2 diabetes.</bp:TITLE>
@@ -578,12 +578,12 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matsuhisa M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamasaki Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell of skeletal muscle</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000188</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell of skeletal muscle</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000188</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f9e">
+    <bp:PublicationXref rdf:id="f9e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11272200</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of apoptosis in pancreatic beta-cell death in diabetes.</bp:TITLE>
@@ -596,7 +596,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Berggren PO</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orrenius S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e75">
+    <bp:PublicationXref rdf:id="e75">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11078440</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Triggering and amplifying pathways of regulation of insulin secretion by glucose.</bp:TITLE>
@@ -604,27 +604,27 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2000</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Henquin JC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperglycemia</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4195</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hyperglycemia</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4195</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">hepatocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000182</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pancreatic beta cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000169</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pancreatic beta cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000169</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f81">
+    <bp:PublicationXref rdf:id="f81">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15733744</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Positive and negative regulation of insulin signaling through IRS-1 phosphorylation.</bp:TITLE>
@@ -634,21 +634,20 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Le Marchand-Brustel Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tanti JF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">adipocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000136</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">adipocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000136</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type 2 diabetes mellitus pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000208</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type 2 diabetes mellitus pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000208</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

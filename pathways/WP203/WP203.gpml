@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="De novo biosynthesis of purine nucleotides" Data-Source="WikiPathways" Version="WP203_r140403" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Mkutmon, Eweitz, Khanspers]" Last-Modified="20250817135526" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="De novo biosynthesis of purine nucleotides" Data-Source="WikiPathways" Version="WP203_r140403" Author="[M.Braymer, MaintBot, Christine Chichester, Egonw, Mkutmon, Eweitz, Khanspers]" Last-Modified="20250817135526" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Purine nucleotides participate in many aspects of cellular metabolism including the structure of DNA and RNA, serving as enzyme cofactors, functioning in cellular signaling, acting as phosphate group donors, and generating cellular energy. Maintenance of the proper balance of intracellular pools of these nucleotides is critical to normal function. This occurs through a combination of de novo biosynthesis and salvage pathways for pre-existing purine bases, nucleosides and nucleotides.
 
 The de novo biosynthetic pathway for purine nucleotides is highly conserved among organisms, but its regulation and the organization of the genes encoding the enzymes vary. This fourteen step pathway contains ten steps that branch at IMP to form AMP and GMP, each in two steps. Regulation of the pathway has been well studied in microbes such as Escherichia coli, Bacillus subtilis and Saccharomyces cerevisiae, but little is known about its regulation in higher eukaryotes (metazoa, and plants).
@@ -22,7 +22,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="IMP" GraphId="aae" Type="Metabolite">
     <Graphics CenterX="578.4999999999999" CenterY="1421.3333333333333" Width="39.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58053" />
+    <Xref Database="ChEBI" ID="CHEBI:58053" />
   </DataNode>
   <DataNode TextLabel="ADP" GraphId="ab8" Type="Metabolite" GroupRef="fab5e">
     <Graphics CenterX="505.33333333333326" CenterY="570.0" Width="39.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -30,7 +30,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="5-phospho-β-D-ribosyl-glycineamide" GraphId="ae1a4" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="334.0" Width="200.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58457" />
+    <Xref Database="ChEBI" ID="CHEBI:58457" />
   </DataNode>
   <DataNode TextLabel="ADE16" GraphId="ae4" Type="GeneProduct" GroupRef="b7aa4">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="ADE16" />
@@ -69,7 +69,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="5-phosphoribosyl-N-formylglycineamidine" GraphId="bc103" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="430.0" Width="230.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18413" />
+    <Xref Database="ChEBI" ID="CHEBI:18413" />
   </DataNode>
   <DataNode TextLabel="L-glutamine" GraphId="bdf" Type="Metabolite" GroupRef="b65e4">
     <Graphics CenterX="499.66666666666663" CenterY="478.0" Width="63.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -116,7 +116,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c5d8d" Type="Metabolite" GroupRef="e26a5">
     <Graphics CenterX="489.6666666666667" CenterY="301.1666666666667" Width="34.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="phosphate" GraphId="c65" Type="Metabolite" GroupRef="cfd4f">
     <Graphics CenterX="441.1666666666667" CenterY="1574.6666666666667" Width="68.33333333333337" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -141,7 +141,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="5-phosphoribosyl-N-formylglycineamidine" GraphId="cd91c" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="623.0" Width="230.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18413" />
+    <Xref Database="ChEBI" ID="CHEBI:18413" />
   </DataNode>
   <DataNode TextLabel="GTP" GraphId="cdd" Type="Metabolite">
     <Graphics CenterX="1124.0" CenterY="1908.333333333333" Width="38.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -158,7 +158,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="dGTP" GraphId="d0df5" Type="Metabolite">
     <Graphics CenterX="896.0" CenterY="1995.75" Width="50.75" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61429" />
+    <Xref Database="ChEBI" ID="CHEBI:61429" />
   </DataNode>
   <DataNode TextLabel="ADP" GraphId="d14" Type="Metabolite" GroupRef="e26a5">
     <Graphics CenterX="489.6666666666667" CenterY="281.6666666666667" Width="39.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -210,7 +210,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="formate" GraphId="de103" Type="Metabolite" GroupRef="d721e">
     <Graphics CenterX="1111.5" CenterY="1980.0" Width="51.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15740" />
+    <Xref Database="ChEBI" ID="CHEBI:15740" />
   </DataNode>
   <DataNode TextLabel="phosphate" GraphId="df0" Type="Metabolite" GroupRef="deebe">
     <Graphics CenterX="513.6666666666667" CenterY="1048.6666666666665" Width="65.33333333333348" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -246,7 +246,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="5-formamido-1-(5-phospho-D-ribosyl)imidazole-4-carboxamide" GraphId="e5a" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="1322.6666666666667" Width="340.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58467" />
+    <Xref Database="ChEBI" ID="CHEBI:58467" />
   </DataNode>
   <DataNode TextLabel="ADE1" GraphId="e8d" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="ADE1" />
@@ -333,9 +333,9 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
     <Graphics CenterX="732.0092529902963" CenterY="1426.7727375310299" Width="40.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="SGD" ID="S000004424" />
   </DataNode>
-  <DataNode TextLabel="5-phospho-α-D-ribose 1-diphosphate&#x9;" GraphId="f8e" Type="Metabolite">
+  <DataNode TextLabel="5-phospho-α-D-ribose 1-diphosphate&#09;" GraphId="f8e" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="26.333333333333336" Width="200.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58017" />
+    <Xref Database="ChEBI" ID="CHEBI:58017" />
   </DataNode>
   <DataNode TextLabel="RNR4" GraphId="f92" Type="GeneProduct" GroupRef="cace4">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="RNR4" />
@@ -371,59 +371,59 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="ac75a" Type="Metabolite" GroupRef="f0885">
     <Graphics CenterX="483.16666666666663" CenterY="53.0" Width="40.33333333333326" Height="20.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="5-phospho-β-D-ribosylamine" GraphId="ff163" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="182.0" Width="170.0" Height="20.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58681" />
+    <Xref Database="ChEBI" ID="CHEBI:58681" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="b464e" Type="Metabolite" GroupRef="b65e4">
     <Graphics CenterX="499.66666666666663" CenterY="497.5" Width="40.33333333333326" Height="20.0" ZOrder="32775" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="fb8e2" Type="Metabolite" GroupRef="fab5e">
     <Graphics CenterX="505.33333333333326" CenterY="589.5" Width="34.0" Height="20.0" ZOrder="32776" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c7ec8" Type="Metabolite" GroupRef="a7e2e">
     <Graphics CenterX="518.3333333333333" CenterY="752.5" Width="34.0" Height="20.0" ZOrder="32777" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="df00f" Type="Metabolite">
     <Graphics CenterX="525.1666666666667" CenterY="829.0" Width="42.333333333333485" Height="20.0" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="5-aminoimidazole ribonucleotide" GraphId="a94d2" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="794.0" Width="180.0" Height="20.0" ZOrder="32780" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="137981" />
+    <Xref Database="ChEBI" ID="CHEBI:137981" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e7ff2" Type="Metabolite">
     <Graphics CenterX="524.3333333333333" CenterY="881.5" Width="34.0" Height="20.0" ZOrder="32781" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="1-(5-phosphoribosyl)-4-carboxy-5-aminoimidazole" GraphId="d9f84" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="926.0" Width="270.0" Height="20.0" ZOrder="32782" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58564" />
+    <Xref Database="ChEBI" ID="CHEBI:58564" />
   </DataNode>
   <DataNode TextLabel="L-aspartate" GraphId="eb47a" Type="Metabolite" GroupRef="e02f4">
     <Graphics CenterX="510.66666666666663" CenterY="966.6666666666665" Width="66.66666666666674" Height="20.0" ZOrder="32783" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29991" />
+    <Xref Database="ChEBI" ID="CHEBI:29991" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="c2e4d" Type="Metabolite" GroupRef="b23cb">
     <Graphics CenterX="771.0" CenterY="1623.5" Width="42.0" Height="20.0" ZOrder="32784" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456215" />
+    <Xref Database="ChEBI" ID="CHEBI:456215" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="fb0ac" Type="Metabolite" GroupRef="deebe">
     <Graphics CenterX="513.3333333333333" CenterY="1068.5" Width="34.0" Height="20.0" ZOrder="32785" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="5'-P-ribosyl-4-(N-succinocarboxamide)-5-aminoimidazole" GraphId="ae099" Type="Metabolite">
     <Graphics CenterX="578.5" CenterY="1097.5" Width="320.0" Height="20.0" ZOrder="32786" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58443" />
+    <Xref Database="ChEBI" ID="CHEBI:58443" />
   </DataNode>
   <DataNode TextLabel="fumarate" GraphId="ab402" Type="Metabolite">
     <Graphics CenterX="516.5" CenterY="1158.5" Width="67.0" Height="20.0" ZOrder="32787" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29806" />
+    <Xref Database="ChEBI" ID="CHEBI:29806" />
   </DataNode>
   <DataNode TextLabel="THF" GraphId="fb310" Type="Metabolite">
     <Graphics CenterX="518.5" CenterY="1280.0" Width="45.0" Height="20.0" ZOrder="32788" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -431,91 +431,91 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="a1d8e" Type="Metabolite">
     <Graphics CenterX="526.1666666666666" CenterY="1391.0" Width="40.33333333333326" Height="20.0" ZOrder="32789" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="a3ad9" Type="Metabolite" GroupRef="d6451">
     <Graphics CenterX="613.0" CenterY="1485.5" Width="40.33333333333326" Height="20.0" ZOrder="32790" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="d8efa" Type="Metabolite" GroupRef="d6451">
     <Graphics CenterX="613.0" CenterY="1465.5" Width="42.0" Height="20.0" ZOrder="32791" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="df2e1" Type="Metabolite" GroupRef="a32d3">
     <Graphics CenterX="703.1753554502368" CenterY="1533.7595350936576" Width="34.0" Height="20.0" ZOrder="32792" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="e1402" Type="Metabolite" GroupRef="dc693">
     <Graphics CenterX="783.0297619047618" CenterY="1588.2142857142856" Width="40.33333333333326" Height="20.0" ZOrder="32794" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="d8815" Type="Metabolite" GroupRef="b23cb">
     <Graphics CenterX="771.1753554502368" CenterY="1684.7595350936576" Width="34.0" Height="20.0" ZOrder="32795" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="cf58b" Type="Metabolite" GroupRef="d721e">
     <Graphics CenterX="1113.1753554502368" CenterY="2002.7595350936576" Width="34.0" Height="20.0" ZOrder="32797" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="a082a" Type="Metabolite" GroupRef="d5dd9">
     <Graphics CenterX="1034.0" CenterY="2020.5" Width="40.33333333333326" Height="20.0" ZOrder="32798" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="fd8aa" Type="Metabolite" GroupRef="d5dd9">
     <Graphics CenterX="1034.1666666666667" CenterY="1999.0" Width="42.333333333333485" Height="20.0" ZOrder="32799" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="eb3e2" Type="Metabolite" GroupRef="aedb9">
     <Graphics CenterX="667.0" CenterY="1816.5" Width="40.33333333333326" Height="20.0" ZOrder="32800" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="dADP" GraphId="aa61a" Type="Metabolite">
     <Graphics CenterX="307.1753554502368" CenterY="1926.5" Width="56.0" Height="20.0" ZOrder="32801" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57667" />
+    <Xref Database="ChEBI" ID="CHEBI:57667" />
   </DataNode>
   <DataNode TextLabel="adenylo-succinate" GraphId="cdba9" Type="Metabolite">
     <Graphics CenterX="307.1753554502368" CenterY="1584.5" Width="110.0" Height="20.0" ZOrder="32802" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57567" />
+    <Xref Database="ChEBI" ID="CHEBI:57567" />
   </DataNode>
   <DataNode TextLabel="L-aspartate" GraphId="d9553" Type="Metabolite" GroupRef="cc810">
     <Graphics CenterX="530.4166666666667" CenterY="1551.5" Width="71.16666666666663" Height="20.0" ZOrder="32803" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29991" />
+    <Xref Database="ChEBI" ID="CHEBI:29991" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e0d5d" Type="Metabolite" GroupRef="cfd4f">
     <Graphics CenterX="440.1753554502368" CenterY="1594.7595350936576" Width="34.0" Height="20.0" ZOrder="32804" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="dATP" GraphId="cfb5a" Type="Metabolite">
     <Graphics CenterX="307.1753554502368" CenterY="2044.7595350936576" Width="34.0" Height="20.0" ZOrder="32805" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61404" />
+    <Xref Database="ChEBI" ID="CHEBI:61404" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="c9b12" Type="Metabolite">
     <Graphics CenterX="307.1753554502368" CenterY="1694.5" Width="42.0" Height="20.0" ZOrder="32806" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456215" />
+    <Xref Database="ChEBI" ID="CHEBI:456215" />
   </DataNode>
   <DataNode TextLabel="fumarate" GraphId="ebfe7" Type="Metabolite">
     <Graphics CenterX="253.5" CenterY="1651.5" Width="67.0" Height="20.0" ZOrder="32807" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29806" />
+    <Xref Database="ChEBI" ID="CHEBI:29806" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="e6aca" Type="Metabolite" GroupRef="a4d91">
     <Graphics CenterX="212.0" CenterY="1873.5" Width="40.33333333333326" Height="20.0" ZOrder="32810" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="formate" GraphId="e3f9e" Type="Metabolite" GroupRef="f53b8">
     <Graphics CenterX="527.5" CenterY="2003.0" Width="51.0" Height="20.0" ZOrder="32811" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15740" />
+    <Xref Database="ChEBI" ID="CHEBI:15740" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c28dc" Type="Metabolite" GroupRef="f53b8">
     <Graphics CenterX="529.1753554502368" CenterY="2025.7595350936576" Width="34.0" Height="20.0" ZOrder="32812" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="a26ab" Type="Metabolite" GroupRef="be4cd">
     <Graphics CenterX="430.0" CenterY="2065.5" Width="40.33333333333326" Height="20.0" ZOrder="32813" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="b5a63" Type="Metabolite" GroupRef="be4cd">
     <Graphics CenterX="430.16666666666674" CenterY="2044.0" Width="42.333333333333485" Height="20.0" ZOrder="32814" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="YNK1" GraphId="ef70d" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="YNK1" />
@@ -1195,14 +1195,14 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   <Group GroupId="f0885" GraphId="ff8af" Style="Group" />
   <InfoBox CenterX="20.0" CenterY="30.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f2b">
+    <bp:PublicationXref rdf:id="f2b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=DENOVOPURINE2-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">superpathway of purine nucleotides de novo biosynthesis II </bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="kp7">
+    <bp:PublicationXref rdf:id="kp7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15744050</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Revisiting purine-histidine cross-pathway regulation in Saccharomyces cerevisiae: a central role for a small molecule.</bp:TITLE>
@@ -1212,12 +1212,12 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laloo B</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Daignan-Fornier B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000012</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000012</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="x0y">
+    <bp:PublicationXref rdf:id="x0y">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11689683</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yeast AMP pathway genes respond to adenine through regulated synthesis of a metabolic intermediate.</bp:TITLE>
@@ -1229,7 +1229,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pinson B</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Daignan-Fornier B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ox6">
+    <bp:PublicationXref rdf:id="ox6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11035032</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transcriptional regulation of the yeast gmp synthesis pathway by its end products.</bp:TITLE>
@@ -1238,11 +1238,10 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Escobar-Henriques M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Daignan-Fornier B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de novo purine biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000867</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">de novo purine biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000867</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

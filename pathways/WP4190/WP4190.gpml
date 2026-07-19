@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Mevalonate arm of cholesterol biosynthesis pathway" Data-Source="WikiPathways" Version="WP4190_r142336" Author="[DeSl, Egonw, Fehrhart, L Dupuis, Mkutmon]" Last-Modified="20260125121002" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Mevalonate arm of cholesterol biosynthesis pathway" Data-Source="WikiPathways" Version="WP4190_r142336" Author="[DeSl, Egonw, Fehrhart, L Dupuis, Mkutmon]" Last-Modified="20260125121002" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway describes the mevalonate arm of the cholesterol biosynthesis pathway within different cellular regions.
 This pathway is also known as the isoprenoid pathway or HMG-CoA reductase pathway, and is an essential metabolic pathway present in eukaryotes, archaea, and some bacteria. This pathway produces two five-carbon building blocks (isopentenyl pyrophosphate (IPP) and dimethylallyl pyrophosphate (DMAPP)), which are the precursors for various isoprenoids, a compound class containing cholesterol, vitamin K, coenzyme Q10, and all steroid hormones.
 
@@ -10,7 +10,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   <DataNode TextLabel="dimethylallyl-PP" GraphId="aaf7c" Type="Metabolite">
     <Comment>AKA Dimethylallyl diphosphate</Comment>
     <Graphics CenterX="402.2033520862637" CenterY="684.1186685488855" Width="104.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57623" />
+    <Xref Database="ChEBI" ID="CHEBI:57623" />
   </DataNode>
   <DataNode TextLabel="NAD(P)H" GraphId="adc87" Type="Metabolite">
     <Graphics CenterX="348.14488138508" CenterY="407.01653427213085" Width="41.53280390020069" Height="13.553138352290034" ZOrder="32768" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -18,7 +18,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="acetoacetate" GraphId="bed41" Type="Metabolite">
     <Graphics CenterX="79.67244780535913" CenterY="177.46963303925298" Width="87.07329277112284" Height="25.000000000000004" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="13705" />
+    <Xref Database="ChEBI" ID="CHEBI:13705" />
   </DataNode>
   <DataNode TextLabel="FDFT1" GraphId="bf9be" Type="Protein">
     <Graphics CenterX="800.0093781667906" CenterY="938.9511420787371" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -31,21 +31,21 @@ View more details on which drugs are related to these reactions at [WP4189](http
   <DataNode TextLabel="HS-CoA" GraphId="cce14" Type="Metabolite">
     <Comment>Added due to information present in Rhea</Comment>
     <Graphics CenterX="350.21363383233484" CenterY="274.2050322948568" Width="41.53280390020067" Height="13.553138352290016" ZOrder="32768" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57287" />
+    <Xref Database="ChEBI" ID="CHEBI:57287" />
   </DataNode>
   <DataNode TextLabel="Acetyl-CoA" GraphId="d08e4" Type="Metabolite">
     <Graphics CenterX="149.40691740238017" CenterY="299.42089548419744" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57288" />
+    <Xref Database="ChEBI" ID="CHEBI:57288" />
   </DataNode>
   <DataNode TextLabel="NADH" GraphId="d8013" Type="Metabolite">
     <Graphics CenterX="609.726664001598" CenterY="958.9708674795124" Width="41.53280390020068" Height="13.55313835228997" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57945" />
+    <Xref Database="ChEBI" ID="CHEBI:57945" />
   </DataNode>
   <DataNode TextLabel="HMGCL" GraphId="e0598" Type="Protein">
     <Graphics CenterX="76.40705578996725" CenterY="219.68764650726666" Width="65.83333333333329" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P35914" />
   </DataNode>
-  <DataNode TextLabel="Mitochondrial &#xA;beta-oxidation of &#xA;fatty acids" GraphId="e47cb" Type="Pathway">
+  <DataNode TextLabel="Mitochondrial &#10;beta-oxidation of &#10;fatty acids" GraphId="e47cb" Type="Pathway">
     <Graphics CenterX="68.8760887161555" CenterY="80.7169141154595" Width="135.09453720020264" Height="62.531333849386954" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP5241" />
   </DataNode>
@@ -62,7 +62,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
     <Graphics CenterX="143.18331611985846" CenterY="547.0360191961146" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q03426" />
   </DataNode>
-  <DataNode TextLabel="cholesterol &#xA;synthesis" GraphId="f718f" Type="Pathway">
+  <DataNode TextLabel="cholesterol &#10;synthesis" GraphId="f718f" Type="Pathway">
     <Graphics CenterX="800.0093781667907" CenterY="1008.1184633299308" Width="100.56316500762408" Height="32.66787658802173" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP197" />
   </DataNode>
@@ -94,7 +94,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   <DataNode TextLabel="mevalonate-P" GraphId="df3ad" Type="Metabolite">
     <Comment>AKA (R)-5-phosphomevalonate</Comment>
     <Graphics CenterX="260.20335208626364" CenterY="578.9334833636999" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58146" />
+    <Xref Database="ChEBI" ID="CHEBI:58146" />
   </DataNode>
   <DataNode TextLabel="mevalonate-PP" GraphId="f89b9" Type="Metabolite">
     <Comment>AKA (R)-5-diphosphomevalonate</Comment>
@@ -103,7 +103,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="isopenthyl-PP" GraphId="aa64f" Type="Metabolite">
     <Graphics CenterX="260.20335208626364" CenterY="684.1186685488855" Width="90.0" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="128769" />
+    <Xref Database="ChEBI" ID="CHEBI:128769" />
   </DataNode>
   <DataNode TextLabel="PMVK" GraphId="bd1ff" Type="Protein">
     <Graphics CenterX="143.18331611985846" CenterY="605.9680324729508" Width="90.0" Height="25.0" ZOrder="32775" FontSize="12" Valign="Middle" />
@@ -116,19 +116,19 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="geranyl-PP" GraphId="f2c6d" Type="Metabolite">
     <Graphics CenterX="319.2033520862637" CenterY="830.0530728326868" Width="90.0" Height="25.0" ZOrder="32779" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58057" />
+    <Xref Database="ChEBI" ID="CHEBI:58057" />
   </DataNode>
   <DataNode TextLabel="famesyl-PP" GraphId="dc94f" Type="Metabolite">
     <Graphics CenterX="319.2033520862636" CenterY="947.0502086628292" Width="90.0" Height="25.0" ZOrder="32780" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="175763" />
+    <Xref Database="ChEBI" ID="CHEBI:175763" />
   </DataNode>
   <DataNode TextLabel="geranylgeranyl-PP" GraphId="bb9d6" Type="Metabolite">
     <Graphics CenterX="143.18331611985843" CenterY="947.0502086628292" Width="127.0" Height="25.0" ZOrder="32781" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58756" />
+    <Xref Database="ChEBI" ID="CHEBI:58756" />
   </DataNode>
   <DataNode TextLabel="presqualene-PP" GraphId="aaecf" Type="Metabolite">
     <Graphics CenterX="672.7683408719026" CenterY="935.1231376685938" Width="106.0" Height="25.0" ZOrder="32782" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57310" />
+    <Xref Database="ChEBI" ID="CHEBI:57310" />
   </DataNode>
   <DataNode TextLabel="squalene" GraphId="f9414" Type="Metabolite">
     <Comment>TESTCASE: correct mapping from Wikidata to ChEBI-ID (based on Rhea)</Comment>
@@ -154,7 +154,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="famesyl-PP" GraphId="f02af" Type="Metabolite">
     <Graphics CenterX="672.7683408719026" CenterY="859.6601747056303" Width="90.0" Height="25.0" ZOrder="32789" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="175763" />
+    <Xref Database="ChEBI" ID="CHEBI:175763" />
   </DataNode>
   <DataNode TextLabel="3-hydroxy-3-methylglutaryl-CoA" GraphId="ded89" Type="Metabolite">
     <Comment>Annotated with (3S) ID</Comment>
@@ -169,11 +169,11 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="Acetyl-CoA" GraphId="c77b5" Type="Metabolite">
     <Graphics CenterX="149.40691740238012" CenterY="145.64094814345304" Width="90.0" Height="25.0" ZOrder="32797" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57288" />
+    <Xref Database="ChEBI" ID="CHEBI:57288" />
   </DataNode>
   <DataNode TextLabel="acetoacetyl-CoA" GraphId="ccc2a" Type="Metabolite">
     <Graphics CenterX="375.1442237137215" CenterY="145.64094814345304" Width="110.0" Height="25.0" ZOrder="32798" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57286" />
+    <Xref Database="ChEBI" ID="CHEBI:57286" />
   </DataNode>
   <DataNode TextLabel="3-hydroxy-3-methylglutaryl-CoA" GraphId="c9642" Type="Metabolite">
     <Graphics CenterX="261.9053510914876" CenterY="218.33386265865698" Width="206.59600198955164" Height="25.0" ZOrder="32799" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -185,7 +185,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="acetoacetyl-CoA" GraphId="edf01" Type="Metabolite">
     <Graphics CenterX="800.0093781667907" CenterY="252.0353352155509" Width="110.0" Height="25.0" ZOrder="32801" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57286" />
+    <Xref Database="ChEBI" ID="CHEBI:57286" />
   </DataNode>
   <DataNode TextLabel="ACAT1" GraphId="e7795" Type="Protein">
     <Graphics CenterX="261.60982184716386" CenterY="263.25246132208156" Width="90.0" Height="25.0" ZOrder="32802" FontSize="12" Valign="Middle" />
@@ -193,7 +193,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="acetoacetate" GraphId="ccf9e" Type="Metabolite">
     <Graphics CenterX="74.87992996765098" CenterY="327.7421074341431" Width="87.07329277112285" Height="25.0" ZOrder="32803" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="13705" />
+    <Xref Database="ChEBI" ID="CHEBI:13705" />
   </DataNode>
   <DataNode TextLabel="HMGCL" GraphId="b37d5" Type="Protein">
     <Graphics CenterX="70.61984934796115" CenterY="364.2998350555532" Width="65.83333333333329" Height="25.0" ZOrder="32804" FontSize="12" Valign="Middle" />
@@ -223,14 +223,14 @@ View more details on which drugs are related to these reactions at [WP4189](http
     <Xref Database="ChEBI" ID="CHEBI:18009" />
   </DataNode>
   <DataNode TextLabel="HS-CoA" GraphId="c3b11" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="348.14488138508" CenterY="453.29518601317835" Width="41.53280390020067" Height="13.553138352290016" ZOrder="32900" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57287" />
+    <Xref Database="ChEBI" ID="CHEBI:57287" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="fb647" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="348.14488138508" CenterY="470.16646407089723" Width="41.53280390020067" Height="13.553138352290016" ZOrder="32904" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NAD(P)H" GraphId="f615c" Type="Metabolite">
     <Graphics CenterX="348.14488138508" CenterY="491.88832914392634" Width="41.53280390020069" Height="13.553138352290034" ZOrder="32906" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -241,14 +241,14 @@ View more details on which drugs are related to these reactions at [WP4189](http
     <Xref Database="ChEBI" ID="CHEBI:18009" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="d6755" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="178.7431719833706" CenterY="414.52543842987114" Width="41.53280390020067" Height="13.553138352290016" ZOrder="32910" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="ed46c" Type="Metabolite">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="178.74317198337056" CenterY="498.7134726179051" Width="41.53280390020067" Height="13.553138352290016" ZOrder="32913" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NAD(P)H" GraphId="f11bc" Type="Metabolite">
     <Graphics CenterX="737.093528562271" CenterY="962.1283672156645" Width="41.53280390020069" Height="13.553138352290034" ZOrder="32918" FontSize="8" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
@@ -260,7 +260,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="a9ec1" Type="Metabolite">
     <Graphics CenterX="609.726664001598" CenterY="980.9636717969228" Width="41.53280390020068" Height="13.55313835228997" ZOrder="32921" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <Interaction GraphId="id152d20d3">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -944,7 +944,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   <Label TextLabel="Peroxisome" GraphId="e387c">
     <Graphics CenterX="510.94409282700406" CenterY="280.1834833636992" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Endoplasmic &#xA;reticulum" GraphId="e8589">
+  <Label TextLabel="Endoplasmic &#10;reticulum" GraphId="e8589">
     <Graphics CenterX="798.534145111911" CenterY="356.26975170353484" Width="99.12590339254632" Height="29.847327868650495" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Cytosol" GraphId="eee22">
@@ -993,7 +993,7 @@ View more details on which drugs are related to these reactions at [WP4189](http
   <Group GroupId="b7ce2" GraphId="e50d1" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cd7">
+    <bp:PublicationXref rdf:id="cd7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23898905</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The increasingly complex mechanism of HMG-CoA reductase.</bp:TITLE>
@@ -1003,32 +1003,32 @@ View more details on which drugs are related to these reactions at [WP4189](http
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wiest O</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stauffacher CV</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholesterol biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000454</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholesterol biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000454</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered cholesterol biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000752</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">altered cholesterol biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000752</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000000</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000000</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isoprenoid biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000453</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isoprenoid biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000453</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholesterol biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000454</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cholesterol biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000454</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bcd">
+    <bp:PublicationXref rdf:id="bcd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23583456</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A comprehensive machine-readable view of the mammalian cholesterol biosynthesis pathway.</bp:TITLE>
@@ -1040,12 +1040,12 @@ View more details on which drugs are related to these reactions at [WP4189](http
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Griffiths WJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ghazal P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mitochondria transport pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002061</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">mitochondria transport pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002061</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cab">
+    <bp:PublicationXref rdf:id="cab">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28910500</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Is systems pharmacology ready to impact upon therapy development? A study on the cholesterol biosynthesis pathway.</bp:TITLE>
@@ -1060,11 +1060,10 @@ View more details on which drugs are related to these reactions at [WP4189](http
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Harmar AJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ghazal P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">metabolising cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000181</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">metabolising cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000181</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

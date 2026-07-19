@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Orexin receptor pathway" Data-Source="WikiPathways" Version="WP5094_r139950" Author="[Keshav, Egonw, Eweitz, Khanspers, Ash iyer]" Last-Modified="20250713051005" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Orexin receptor pathway" Data-Source="WikiPathways" Version="WP5094_r139950" Author="[Keshav, Egonw, Eweitz, Khanspers, Ash iyer]" Last-Modified="20250713051005" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Orexin-stimulated reactions involving signal transduction mechanisms and downstream effectors associated with varied physiological outcomes</Comment>
   <Graphics BoardWidth="3563.989336835549" BoardHeight="1771.4761904761926" />
   <DataNode TextLabel="2-AG" GraphId="faf9d" Type="Metabolite">
@@ -181,7 +181,7 @@
     <Graphics CenterX="1092.9262289667433" CenterY="1273.506209367534" Width="67.42597456867134" Height="28.060037782690415" ZOrder="45708" FontStyle="Italic" FontSize="14" Valign="Middle" Color="660066" />
     <Xref Database="Entrez Gene" ID="6517" />
   </DataNode>
-  <DataNode TextLabel="Glucose&#xA;metabolism" GraphId="be77e" Type="Pathway">
+  <DataNode TextLabel="Glucose&#10;metabolism" GraphId="be77e" Type="Pathway">
     <BiopaxRef>c7f</BiopaxRef>
     <Graphics CenterX="1141.361347533661" CenterY="1515.7766149376046" Width="92.55573743483728" Height="44.24240583232067" ZOrder="45709" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="" ID="" />
@@ -286,7 +286,7 @@
     <Graphics CenterX="1486.4884661098283" CenterY="1051.114220295165" Width="60.0" Height="30.0" ZOrder="45724" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_002006" />
   </DataNode>
-  <DataNode TextLabel="PI3K&#xA;Catalytic" GraphId="a1735" Type="Protein">
+  <DataNode TextLabel="PI3K&#10;Catalytic" GraphId="a1735" Type="Protein">
     <Comment>[Pubmed:18162514] have shown that Ox-A stimulates HCRTR1 and induces phosphorylation of PDK1 at Ser241 in InR1-G9 cell line.</Comment>
     <BiopaxRef>ad0</BiopaxRef>
     <BiopaxRef>d11</BiopaxRef>
@@ -506,7 +506,7 @@
     <BiopaxRef>f3e</BiopaxRef>
     <BiopaxRef>c6b</BiopaxRef>
     <Graphics CenterX="1443.5915972034604" CenterY="501.22408963585764" Width="46.0" Height="25.0" ZOrder="45758" FontSize="14" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16595" />
+    <Xref Database="ChEBI" ID="CHEBI:16595" />
   </DataNode>
   <DataNode TextLabel="Ca²⁺" GraphId="ea670" Type="Metabolite">
     <BiopaxRef>b15</BiopaxRef>
@@ -535,7 +535,7 @@
     <Graphics CenterX="1288.1392162510797" CenterY="583.2240896358555" Width="45.0" Height="25.0" ZOrder="45763" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="KEGG Compound" ID="C00076" />
   </DataNode>
-  <DataNode TextLabel="L-type&#xA;Calcium&#xA;channels&#xA;" GraphId="b6048" Type="Protein">
+  <DataNode TextLabel="L-type&#10;Calcium&#10;channels&#10;" GraphId="b6048" Type="Protein">
     <Comment>[Pubmed:18162514] have shown that Ox-A stimulates HCRTR1 and induces phosphorylation of PDK1 at Ser241 in InR1-G9 cell line.</Comment>
     <BiopaxRef>b79</BiopaxRef>
     <Graphics CenterX="1439.159079275701" CenterY="219.06645899716" Width="91.1507501412525" Height="56.81946295806631" ZOrder="45764" FillColor="ccffcc" FontSize="14" Valign="Middle" />
@@ -552,7 +552,7 @@
     <Graphics CenterX="1887.5665587417652" CenterY="917.232182739272" Width="48.186881709013846" Height="31.014331263306907" ZOrder="45766" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_954986" />
   </DataNode>
-  <DataNode TextLabel="Voltage-gated&#xA;Ca2+ and Na+&#xA;channels&#xA;" GraphId="ecd81" Type="Protein">
+  <DataNode TextLabel="Voltage-gated&#10;Ca2+ and Na+&#10;channels&#10;" GraphId="ecd81" Type="Protein">
     <Comment>[Pubmed:18162514] have shown that Ox-A stimulates HCRTR1 and induces phosphorylation of PDK1 at Ser241 in InR1-G9 cell line.</Comment>
     <Graphics CenterX="1553.1590792757015" CenterY="218.06645899716" Width="113.1507501412525" Height="56.81946295806631" ZOrder="45767" FillColor="ccffcc" FontSize="14" Valign="Middle" />
     <Xref Database="RefSeq" ID="NP_001265478" />
@@ -699,7 +699,7 @@
   </DataNode>
   <DataNode TextLabel="IP2" GraphId="ee85d" Type="Metabolite">
     <Graphics CenterX="1409.9145491330473" CenterY="446.17647058823854" Width="46.0" Height="25.0" ZOrder="45790" FontSize="14" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18156" />
+    <Xref Database="ChEBI" ID="CHEBI:18156" />
   </DataNode>
   <DataNode TextLabel="GRIN1" GraphId="bf3e8" Type="Rna">
     <Comment>[Pubmed:18573570] have shown that OxA/B stimulate HCRTR2 and induce downregulation of GRIN1 mRNA in rat primary neurons.</Comment>
@@ -1582,7 +1582,7 @@
     <Graphics CenterX="2617.2718790517" CenterY="770.3268565604752" Width="62.442053168922875" Height="23.569467619446637" ZOrder="45935" FontSize="14" Valign="Middle" Color="660066" />
     <Xref Database="Entrez Gene" ID="5595" />
   </DataNode>
-  <DataNode TextLabel="Glutamic&#xA;acid &#xA;uptake" GraphId="de2d1" Type="Metabolite">
+  <DataNode TextLabel="Glutamic&#10;acid &#10;uptake" GraphId="de2d1" Type="Metabolite">
     <BiopaxRef>e56</BiopaxRef>
     <Graphics CenterX="2695.907518365326" CenterY="412.8015183805114" Width="71.51054852320704" Height="66.20648704850282" ZOrder="45936" FontSize="14" Valign="Middle" Color="0000ff" />
     <Xref Database="KEGG Compound" ID="C00025" />
@@ -4027,14 +4027,14 @@
       <Point X="3131.006563189859" Y="711.6802721088421" ArrowHead="mim-cleavage" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="Regulation of&#xA;Mesenchymal&#xA;Stem Cell&#xA;Differentiation" GraphId="b2372">
+  <Label TextLabel="Regulation of&#10;Mesenchymal&#10;Stem Cell&#10;Differentiation" GraphId="b2372">
     <BiopaxRef>cb6</BiopaxRef>
     <Graphics CenterX="2510.6284345799086" CenterY="1552.2023809523798" Width="90.0" Height="71.5" ZOrder="44595" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="OR /&#xA;BOTH" GraphId="c6816">
+  <Label TextLabel="OR /&#10;BOTH" GraphId="c6816">
     <Graphics CenterX="1163.6392162510797" CenterY="223.22619047619105" Width="44.0" Height="42.5" ZOrder="44596" FillColor="ffffff" FontSize="12" Valign="Middle" Color="ff0000" />
   </Label>
-  <Label TextLabel="Increased &#xA;Epinephrine&#xA;secretion &#xA;from adrenal &#xA;medullary cells" GraphId="c3cb1">
+  <Label TextLabel="Increased &#10;Epinephrine&#10;secretion &#10;from adrenal &#10;medullary cells" GraphId="c3cb1">
     <Graphics CenterX="2001.4855774370556" CenterY="171.22619047619102" Width="96.0" Height="84.5" ZOrder="44597" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Right" Color="cc0000" />
   </Label>
   <Label TextLabel="Apoptosis pathway" GraphId="c0537">
@@ -4044,69 +4044,69 @@
   <Label TextLabel=" Increased expression" GraphId="d0452">
     <Graphics CenterX="3158.006563189859" CenterY="177.7149492287037" Width="260.0" Height="39.5" ZOrder="44600" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="In anoxia /&#xA;hypoglycemic&#xA;astrocytes" GraphId="bd78b">
+  <Label TextLabel="In anoxia /&#10;hypoglycemic&#10;astrocytes" GraphId="bd78b">
     <BiopaxRef>e56</BiopaxRef>
     <Graphics CenterX="2617.1046250560994" CenterY="923.726190476189" Width="100.0" Height="53.5" ZOrder="44601" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Genes transcriptionally regulated&#xA;by orexin A in GT1-7-OX1 &#xA;(hypothalamic neurons derived &#xA;HCRTR1-expressed cell line)" GraphId="b561f">
+  <Label TextLabel="Genes transcriptionally regulated&#10;by orexin A in GT1-7-OX1 &#10;(hypothalamic neurons derived &#10;HCRTR1-expressed cell line)" GraphId="b561f">
     <Graphics CenterX="3279.9617679132425" CenterY="1102.3095238095218" Width="236.0" Height="78.6190476190476" ZOrder="44602" FillColor="ffffff" FontSize="14" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Promotes&#xA;osteogenic&#xA;differentiation&#xA;&amp; mineralization" GraphId="f456c">
+  <Label TextLabel="Promotes&#10;osteogenic&#10;differentiation&#10;&amp; mineralization" GraphId="f456c">
     <Graphics CenterX="1714.6392162510806" CenterY="1699.9761904761926" Width="132.0" Height="79.0" ZOrder="44603" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="mTORC1" GraphId="d1cf7">
     <Graphics CenterX="2199.6046250560994" CenterY="830.476190476189" Width="69.0" Height="25.0" ZOrder="44604" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Potential&#xA;regulation of&#xA;hypothalamic-&#xA;pituitary-&#xA;gonadal axis" GraphId="f3274">
+  <Label TextLabel="Potential&#10;regulation of&#10;hypothalamic-&#10;pituitary-&#10;gonadal axis" GraphId="f3274">
     <Graphics CenterX="2967.752694817854" CenterY="1599.7261904761908" Width="100.0" Height="86.5" ZOrder="44605" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Lysosome v-ATPase&#xA;Pathway" GraphId="b3da7">
+  <Label TextLabel="Lysosome v-ATPase&#10;Pathway" GraphId="b3da7">
     <Graphics CenterX="2202.8719206535907" CenterY="797.726190476189" Width="153.53459119498257" Height="52.5" ZOrder="44606" FillColor="ffffff" FontSize="14" Valign="Middle" Color="ff0000" />
   </Label>
   <Label TextLabel="Legend" GraphId="c1430">
     <Graphics CenterX="3092.0065631898597" CenterY="95.5969387755105" Width="100.0" Height="41.5" ZOrder="44607" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
-  <Label TextLabel="Increased&#xA;surface&#xA;expression &#xA;in striatum" GraphId="b5356">
+  <Label TextLabel="Increased&#10;surface&#10;expression &#10;in striatum" GraphId="b5356">
     <Graphics CenterX="2563.8903393418486" CenterY="122.78571428571449" Width="87.0" Height="69.0" ZOrder="44608" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Catecholamine&#xA;biosynthesis&#xA;in adrenal&#xA;medullary cells" GraphId="e6e90">
+  <Label TextLabel="Catecholamine&#10;biosynthesis&#10;in adrenal&#10;medullary cells" GraphId="e6e90">
     <Graphics CenterX="1887.1392162510808" CenterY="1063.9761904761888" Width="100.0" Height="71.0" ZOrder="44609" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="In hypothalamic&#xA;neurons" GraphId="d17ed">
+  <Label TextLabel="In hypothalamic&#10;neurons" GraphId="d17ed">
     <Graphics CenterX="787.6392162510801" CenterY="1382.2261904761888" Width="100.0" Height="52.5" ZOrder="44610" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Neuro-&#xA;protective&#xA;effect" GraphId="ee1d7">
+  <Label TextLabel="Neuro-&#10;protective&#10;effect" GraphId="ee1d7">
     <BiopaxRef>a24</BiopaxRef>
     <BiopaxRef>d21</BiopaxRef>
     <Graphics CenterX="689.6392162510804" CenterY="637.4761904761899" Width="72.0" Height="58.0" ZOrder="44611" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Cortisol&#xA;secretion in&#xA;Adrenocortical &#xA;cells (H295R) " GraphId="bb8b0">
+  <Label TextLabel="Cortisol&#10;secretion in&#10;Adrenocortical &#10;cells (H295R) " GraphId="bb8b0">
     <BiopaxRef>a7a</BiopaxRef>
     <Graphics CenterX="2354.639216251082" CenterY="177.726190476191" Width="104.0" Height="63.5" ZOrder="44612" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Orexin-A &#xA; effect is &#xA; Gs/Gq/Gi- &#xA; dependent &#xA; Orexin-B &#xA; effect is &#xA; Gq-dependent " GraphId="e4a69">
+  <Label TextLabel=" Orexin-A &#10; effect is &#10; Gs/Gq/Gi- &#10; dependent &#10; Orexin-B &#10; effect is &#10; Gq-dependent " GraphId="e4a69">
     <BiopaxRef>b34</BiopaxRef>
     <Graphics CenterX="2207.1046250560994" CenterY="1474.9761904761888" Width="90.0" Height="121.0" ZOrder="44613" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Modulation of&#xA;Kappa opioid&#xA;receptor - Gai&#xA;signaling&#xA;&#xA;" GraphId="dcad5">
+  <Label TextLabel="Modulation of&#10;Kappa opioid&#10;receptor - Gai&#10;signaling&#10;&#10;" GraphId="dcad5">
     <BiopaxRef>b92</BiopaxRef>
     <Graphics CenterX="983.63921625108" CenterY="132.93073593073632" Width="100.0" Height="66.0" ZOrder="44614" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Studied for Orexin A and not Orexin B&#xA; Studied for Orexin B and not Orexin A&#xA; Studied for both but predominenty Orexin A dependent &#xA; Studied for both but predominenty Orexin B dependent&#xA; Studied for both and induced by both&#xA; Studied with HCRTR1 modulation and not HCRTR2&#xA; Studied with HCRTR2 modulation and not HCRTR1&#xA; Studied for both but predominenty HCRTR1 dependent &#xA; Studied for both but predominenty HCRTR2 dependent&#xA; Studied for both and dependent on both&#xA; Not studied for both and receptor dependency unknown&#xA; Based on receptor expression HCRTR1 (predominent)&#xA; Based on receptor expression HCRTR2 (predominent)&#xA; Based on receptor expression (may be both)" GraphId="a5707">
+  <Label TextLabel=" Studied for Orexin A and not Orexin B&#10; Studied for Orexin B and not Orexin A&#10; Studied for both but predominenty Orexin A dependent &#10; Studied for both but predominenty Orexin B dependent&#10; Studied for both and induced by both&#10; Studied with HCRTR1 modulation and not HCRTR2&#10; Studied with HCRTR2 modulation and not HCRTR1&#10; Studied for both but predominenty HCRTR1 dependent &#10; Studied for both but predominenty HCRTR2 dependent&#10; Studied for both and dependent on both&#10; Not studied for both and receptor dependency unknown&#10; Based on receptor expression HCRTR1 (predominent)&#10; Based on receptor expression HCRTR2 (predominent)&#10; Based on receptor expression (may be both)" GraphId="a5707">
     <Graphics CenterX="3285.4262291694545" CenterY="891.6802721088424" Width="457.16066804080947" Height="344.0" ZOrder="44615" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel=" In parvocellular &#xA; cells of PVN on &#xA; i.c.v injection " GraphId="ff6f1">
+  <Label TextLabel=" In parvocellular &#10; cells of PVN on &#10; i.c.v injection " GraphId="ff6f1">
     <Graphics CenterX="594.1392162510798" CenterY="1615.7261904761917" Width="111.0" Height="51.5" ZOrder="44616" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Secretion of&#xA;osteocalcin in &#xA;osteoblast-like&#xA;(ROB) cells" GraphId="bc946">
+  <Label TextLabel="Secretion of&#10;osteocalcin in &#10;osteoblast-like&#10;(ROB) cells" GraphId="bc946">
     <Graphics CenterX="356.4848044863674" CenterY="133.4761904761906" Width="110.0" Height="66.0" ZOrder="44617" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Adenylate&#xA;cyclase" GraphId="cff6b">
+  <Label TextLabel="Adenylate&#10;cyclase" GraphId="cff6b">
     <BiopaxRef>a7a</BiopaxRef>
     <BiopaxRef>d4c</BiopaxRef>
     <Graphics CenterX="998.1630257748963" CenterY="455.0595238095243" Width="78.0" Height="38.0" ZOrder="44618" FillColor="ccffcc" FontSize="14" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="In pre- and&#xA;differentiated &#xA;3T3-L1 adipocytes" GraphId="e4818">
+  <Label TextLabel="In pre- and&#10;differentiated &#10;3T3-L1 adipocytes" GraphId="e4818">
     <Graphics CenterX="1187.1392162510797" CenterY="1706.7261904761926" Width="120.0" Height="59.5" ZOrder="44619" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="mRNA" GraphId="ee886">
@@ -4115,22 +4115,22 @@
   <Label TextLabel="mRNA" GraphId="c9b1b">
     <Graphics CenterX="3432.0740064729716" CenterY="211.48482604841183" Width="70.0" Height="22.0" ZOrder="44625" FontStyle="Italic" FontSize="16" Valign="Middle" ShapeType="Rectangle" Color="009900" />
   </Label>
-  <Label TextLabel="In differentiated &#xA;3T3-L1 adipocytes" GraphId="d166a">
+  <Label TextLabel="In differentiated &#10;3T3-L1 adipocytes" GraphId="d166a">
     <Graphics CenterX="1072.1392162510797" CenterY="1713.2261904761926" Width="131.0" Height="46.5" ZOrder="44671" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="In subcutaneous&#xA;HCRTR1 and R2&#xA;mRNA expressing&#xA;adipose tissue&#xA;explants" GraphId="b3688">
+  <Label TextLabel="In subcutaneous&#10;HCRTR1 and R2&#10;mRNA expressing&#10;adipose tissue&#10;explants" GraphId="b3688">
     <Graphics CenterX="1265.1392162510797" CenterY="1630.9761904761917" Width="131.0" Height="89.0" ZOrder="44688" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Reduced&#xA; Glycerol release &#xA; in omental &#xA; adipose tissue " GraphId="e69ab">
+  <Label TextLabel=" Reduced&#10; Glycerol release &#10; in omental &#10; adipose tissue " GraphId="e69ab">
     <Graphics CenterX="2806.8719206536025" CenterY="1499.3809523809496" Width="112.0" Height="72.0" ZOrder="44737" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" Color="cc0000" />
   </Label>
-  <Label TextLabel="Secretion of LH &amp; &#xA;FSH gonadotropins &#xA;in Primary anterior&#xA;pituatory cells" GraphId="c30c7">
+  <Label TextLabel="Secretion of LH &amp; &#10;FSH gonadotropins &#10;in Primary anterior&#10;pituatory cells" GraphId="c30c7">
     <Graphics CenterX="804.4837540661865" CenterY="58.976190476190595" Width="133.0" Height="73.0" ZOrder="44738" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Increased HCRTR1&#xA;expression &#xA;counteracts&#xA;testosterone-&#xA;induced nuclear&#xA;transloaction of&#xA;Androgen Receptor&#xA;in LnCaP cells" GraphId="e3094">
+  <Label TextLabel="Increased HCRTR1&#10;expression &#10;counteracts&#10;testosterone-&#10;induced nuclear&#10;transloaction of&#10;Androgen Receptor&#10;in LnCaP cells" GraphId="e3094">
     <Graphics CenterX="232.0887960830135" CenterY="1673.5014005602243" Width="133.0" Height="131.94957983193308" ZOrder="44742" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Regulation of&#xA;expression of&#xA;HCRTR1/2 in&#xA;Primary anterior&#xA;pituatory cells" GraphId="d8fe3">
+  <Label TextLabel="Regulation of&#10;expression of&#10;HCRTR1/2 in&#10;Primary anterior&#10;pituatory cells" GraphId="d8fe3">
     <Graphics CenterX="352.13921625108054" CenterY="1690.9761904761917" Width="104.0" Height="93.0" ZOrder="44746" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="LH" GraphId="f88dc">
@@ -4142,79 +4142,79 @@
   <Label TextLabel="Production" GraphId="c48c3">
     <Graphics CenterX="1039.5971994443546" CenterY="1550.4404761904775" Width="84.08403361344895" Height="36.42436974789926" ZOrder="44762" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cell death&#xA;in HCRTR1-&#xA;transfected&#xA;CHO-K1 cells&#xA;" GraphId="eb13a">
+  <Label TextLabel="Cell death&#10;in HCRTR1-&#10;transfected&#10;CHO-K1 cells&#10;" GraphId="eb13a">
     <Graphics CenterX="944.1392162510799" CenterY="1701.2261904761926" Width="131.0" Height="80.5" ZOrder="44847" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Release&#xA; from ER" GraphId="ca1f7">
+  <Label TextLabel=" Release&#10; from ER" GraphId="ca1f7">
     <Graphics CenterX="1325.6392162510797" CenterY="478.72619047619145" Width="70.0" Height="41.5" ZOrder="44866" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Cholecystokinin&#xA;secretion in&#xA;STC-1 cells" GraphId="fd2f3">
+  <Label TextLabel="Cholecystokinin&#10;secretion in&#10;STC-1 cells" GraphId="fd2f3">
     <BiopaxRef>b9e</BiopaxRef>
     <Graphics CenterX="2084.199863151347" CenterY="138.2261904761906" Width="98.0" Height="52.5" ZOrder="44895" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Growth&#xA;Hormone&#xA;secretion in&#xA;somatotropes" GraphId="a8504">
+  <Label TextLabel="Growth&#10;Hormone&#10;secretion in&#10;somatotropes" GraphId="a8504">
     <BiopaxRef>d4d</BiopaxRef>
     <Graphics CenterX="2166.8665298180103" CenterY="130.38095238095252" Width="98.0" Height="66.19047619047615" ZOrder="44899" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Testosterone&#xA;secretion in&#xA;testicular cells" GraphId="d8f04">
+  <Label TextLabel="Testosterone&#10;secretion in&#10;testicular cells" GraphId="d8f04">
     <BiopaxRef>dfb</BiopaxRef>
     <Graphics CenterX="2766.295101246631" CenterY="185.89285714285774" Width="104.0" Height="52.5" ZOrder="44903" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Apoptosis in&#xA; OX1R+ HT29-D4, &#xA; SK-N-MC, C6 &amp;&#xA; CHO cell lines" GraphId="e6121">
+  <Label TextLabel=" Apoptosis in&#10; OX1R+ HT29-D4, &#10; SK-N-MC, C6 &amp;&#10; CHO cell lines" GraphId="e6121">
     <BiopaxRef>f32</BiopaxRef>
     <Graphics CenterX="2888.425630995708" CenterY="947.1190476190461" Width="111.0" Height="83.00000000000054" ZOrder="44913" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Sustained &#xA; HCRTR1-ARRB2&#xA; interaction &#xA; prolonged&#xA; MAPK1/3&#xA; activation&#xA; in HEK-293T&#xA; HCRTR1+ cells" GraphId="d3ae3">
+  <Label TextLabel=" Sustained &#10; HCRTR1-ARRB2&#10; interaction &#10; prolonged&#10; MAPK1/3&#10; activation&#10; in HEK-293T&#10; HCRTR1+ cells" GraphId="d3ae3">
     <Graphics CenterX="188.5093869608648" CenterY="1022.3452380952373" Width="120.0" Height="137.5" ZOrder="44923" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Increased&#xA;glucose&#xA;utilization in&#xA;hypothalamic&#xA;neurons" GraphId="a1342">
+  <Label TextLabel="Increased&#10;glucose&#10;utilization in&#10;hypothalamic&#10;neurons" GraphId="a1342">
     <BiopaxRef>c11</BiopaxRef>
     <Graphics CenterX="650.6392162510804" CenterY="729.9761904761891" Width="86.0" Height="81.0" ZOrder="44932" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Activation&#xA;of PDH and &#xA;Suppresion&#xA;of lactate &#xA;production&#xA;in adipocytes" GraphId="fe496">
+  <Label TextLabel="Activation&#10;of PDH and &#10;Suppresion&#10;of lactate &#10;production&#10;in adipocytes" GraphId="fe496">
     <Graphics CenterX="740.6392162510805" CenterY="1539.9761904761876" Width="100.0" Height="97.0" ZOrder="44946" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="In cortical&#xA;neurons" GraphId="dd1ff">
+  <Label TextLabel="In cortical&#10;neurons" GraphId="dd1ff">
     <Graphics CenterX="2559.119077998903" CenterY="1466.2261904761888" Width="82.5" Height="46.5" ZOrder="44976" FillColor="ffffff" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel=" Regulation&#xA; of receptor&#xA; internalization" GraphId="d26fd">
+  <Label TextLabel=" Regulation&#10; of receptor&#10; internalization" GraphId="d26fd">
     <Graphics CenterX="327.74748219896577" CenterY="885.8452380952375" Width="95.0" Height="62.5" ZOrder="45052" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Regulation of&#xA;expression of&#xA;HCRTR1/2 in&#xA;leuteal cells" GraphId="ed19b">
+  <Label TextLabel="Regulation of&#10;expression of&#10;HCRTR1/2 in&#10;leuteal cells" GraphId="ed19b">
     <Graphics CenterX="177.63921625108048" CenterY="1551.976190476189" Width="96.0" Height="67.0" ZOrder="45063" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Decreased&#xA;Progesterone&#xA;secretion by&#xA;luteal cells" GraphId="b454a">
+  <Label TextLabel="Decreased&#10;Progesterone&#10;secretion by&#10;luteal cells" GraphId="b454a">
     <Graphics CenterX="2262.2712917227827" CenterY="177.52380952381026" Width="94.0" Height="64.0" ZOrder="45066" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="Receptor internalization and recycling" GraphId="e4b06">
     <Graphics CenterX="258.50938696086473" CenterY="317.5952380952393" Width="299.0" Height="35.0" ZOrder="45069" FillColor="ccffff" FontSize="14" Valign="Middle" ShapeType="Rectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Regulation of&#xA;expression of&#xA;HCRTR1 in&#xA;INS-1 cells" GraphId="e2a87">
+  <Label TextLabel="Regulation of&#10;expression of&#10;HCRTR1 in&#10;INS-1 cells" GraphId="e2a87">
     <Graphics CenterX="289.6392162510806" CenterY="1551.976190476189" Width="96.0" Height="65.0" ZOrder="45092" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="Activation&#xA;of PDH and&#xA;Mitochondrial&#xA;glucose&#xA;oxidation in&#xA;Hep3B/G2 cells" GraphId="f1b93">
+  <Label TextLabel="Activation&#10;of PDH and&#10;Mitochondrial&#10;glucose&#10;oxidation in&#10;Hep3B/G2 cells" GraphId="f1b93">
     <Graphics CenterX="795.1392162510801" CenterY="1686.9761904761908" Width="100.0" Height="101.0" ZOrder="45197" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Reduced&#xA; alpha-MSH&#xA; release in&#xA; ARC  primary&#xA; neurons" GraphId="c51b9">
+  <Label TextLabel=" Reduced&#10; alpha-MSH&#10; release in&#10; ARC  primary&#10; neurons" GraphId="c51b9">
     <Graphics CenterX="1839.4909682726347" CenterY="127.8571428571447" Width="91.70350404310739" Height="80.7619047619047" ZOrder="45217" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="NRF2 pathway" GraphId="d2101">
     <Graphics CenterX="2844.0147777964485" CenterY="1087.7738095238074" Width="99.24887690926698" Height="40.5" ZOrder="45220" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel=" Genes&#xA; regulated&#xA; by SGK1 " GraphId="cb045">
+  <Label TextLabel=" Genes&#10; regulated&#10; by SGK1 " GraphId="cb045">
     <Graphics CenterX="3317.1522441037196" CenterY="1199.1904761904743" Width="82.0" Height="60.0" ZOrder="45307" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" Color="cc0000" />
   </Label>
-  <Label TextLabel="In hypothalamic&#xA;neurons" GraphId="d6321">
+  <Label TextLabel="In hypothalamic&#10;neurons" GraphId="d6321">
     <Graphics CenterX="841.6392162510803" CenterY="1568.2261904761901" Width="100.0" Height="52.5" ZOrder="45336" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="In hypothalamic&#xA;neurons" GraphId="d4716">
+  <Label TextLabel="In hypothalamic&#10;neurons" GraphId="d4716">
     <Graphics CenterX="3060.3133085294976" CenterY="1335.999999999998" Width="117.65546218489362" Height="40.38095238095237" ZOrder="45341" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="In anoxia /&#xA;hypoglycemic&#xA;astrocytes" GraphId="a6dd7">
+  <Label TextLabel="In anoxia /&#10;hypoglycemic&#10;astrocytes" GraphId="a6dd7">
     <BiopaxRef>e56</BiopaxRef>
     <Graphics CenterX="2677.3380294976077" CenterY="1557.607142857141" Width="100.0" Height="60.5" ZOrder="45367" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
-  <Label TextLabel="SRC &#xA;family" GraphId="fc1c7">
+  <Label TextLabel="SRC &#10;family" GraphId="fc1c7">
     <BiopaxRef>b57</BiopaxRef>
     <Graphics CenterX="2826.829692441559" CenterY="397.7916666666674" Width="61.61904761904589" Height="43.369047619047706" ZOrder="45466" FillColor="ccffcc" FontSize="14" Valign="Middle" ShapeType="Rectangle" />
   </Label>
@@ -4242,13 +4242,13 @@
   <Label TextLabel=" Protein activity inhibition" GraphId="f07ce">
     <Graphics CenterX="3370.506563189859" CenterY="675.7159776752485" Width="235.0" Height="39.5" ZOrder="45516" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel=" Leads to through known&#xA; or unknown mechanisms&#xA; (Multiple colored edges&#xA; are used to delineate&#xA; the interconnectivity&#xA; across crossing edges)" GraphId="c1d8f">
+  <Label TextLabel=" Leads to through known&#10; or unknown mechanisms&#10; (Multiple colored edges&#10; are used to delineate&#10; the interconnectivity&#10; across crossing edges)" GraphId="c1d8f">
     <Graphics CenterX="3384.006563189859" CenterY="559.680272108845" Width="260.0" Height="140.0" ZOrder="45524" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Protein" GraphId="fa375">
     <Graphics CenterX="3351.1970393803363" CenterY="295.1802721088442" Width="74.0" Height="22.0" ZOrder="45525" FillColor="ccffcc" FontSize="16" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel=" Protein family/specific&#xA; subunits or isozymes&#xA; not reported in studies" GraphId="e22ac">
+  <Label TextLabel=" Protein family/specific&#10; subunits or isozymes&#10; not reported in studies" GraphId="e22ac">
     <Graphics CenterX="3158.006563189859" CenterY="296.57261066877396" Width="260.0" Height="69.78467711985968" ZOrder="45526" FillColor="ffffff" FontSize="18" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel=" Protein phosphosite &amp; residue" GraphId="c1f17">
@@ -4278,10 +4278,10 @@
   <Label TextLabel="Protein" GraphId="a612f">
     <Graphics CenterX="3351.1970393803363" CenterY="177.7149492287037" Width="74.0" Height="22.0" ZOrder="45545" FontSize="16" Valign="Middle" ShapeType="Rectangle" Color="660066" />
   </Label>
-  <Label TextLabel=" Receptor &#xA; hypersensitization" GraphId="b201b">
+  <Label TextLabel=" Receptor &#10; hypersensitization" GraphId="b201b">
     <Graphics CenterX="1694.6392162510806" CenterY="252.97619047619105" Width="120.0" Height="45.0" ZOrder="45547" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Right" Color="cc0000" />
   </Label>
-  <Label TextLabel="Anti-inflammatory&#xA;response of orexin&#xA;in Intracerebral&#xA;hemorrhage" GraphId="f7a0a">
+  <Label TextLabel="Anti-inflammatory&#10;response of orexin&#10;in Intracerebral&#10;hemorrhage" GraphId="f7a0a">
     <Graphics CenterX="1871.7344543462875" CenterY="1703.2619047619064" Width="132.0" Height="65.76190476190465" ZOrder="45577" FillColor="ffffff" FontSize="12" Valign="Middle" Color="cc0000" />
   </Label>
   <Label TextLabel="Protein" GraphId="e3552">
@@ -4363,19 +4363,19 @@
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Mitochondria" />
     <Graphics CenterX="2885.741621969186" CenterY="550.7142857142874" Width="112.0" Height="122.0" ZOrder="44594" FontSize="12" Valign="Middle" ShapeType="Mitochondria" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Modulation of&#xA;excitatory &#xA;transmission in&#xA;cerebral cortex" GraphId="b4254">
+  <Shape TextLabel="Modulation of&#10;excitatory &#10;transmission in&#10;cerebral cortex" GraphId="b4254">
     <Graphics CenterX="2559.1190779989033" CenterY="1698.5398002778197" Width="112.87061564549101" Height="72.40282166925206" ZOrder="44627" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="b3203">
     <Graphics CenterX="3059.969835280611" CenterY="1229.1979644582273" Width="166.66123805905772" Height="173.66617887876885" ZOrder="44641" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Potential activation&#xA;of HPA axis through&#xA;CRF and AVP neuron&#xA;stimulation" GraphId="b0baf">
+  <Shape TextLabel="Potential activation&#10;of HPA axis through&#10;CRF and AVP neuron&#10;stimulation" GraphId="b0baf">
     <Graphics CenterX="532.6392162510806" CenterY="1699.7824812965855" Width="146.0" Height="81.38741835921337" ZOrder="44678" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Reduced pro-glucagon&#xA;biosynthesis in&#xA;glucagon-producing&#xA;InR1-G9 cells" GraphId="ff190">
+  <Shape TextLabel="Reduced pro-glucagon&#10;biosynthesis in&#10;glucagon-producing&#10;InR1-G9 cells" GraphId="ff190">
     <Graphics CenterX="1453.6392162510795" CenterY="1700.2525065217371" Width="176.0" Height="72.4473679089283" ZOrder="44691" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Adreno-cortico&#xA;steroidogenesis&#xA;in H295R cells" GraphId="af888">
+  <Shape TextLabel="Adreno-cortico&#10;steroidogenesis&#10;in H295R cells" GraphId="af888">
     <Graphics CenterX="2231.1966757962055" CenterY="1706.4919073770022" Width="112.0" Height="57.96856619836353" ZOrder="44730" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="c2891">
@@ -4764,10 +4764,10 @@
   <Shape GraphId="a9453">
     <Graphics CenterX="429.7005637890668" CenterY="359.95868347338927" Width="15.0" Height="15.0" ZOrder="45012" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="4.71238898038469" />
   </Shape>
-  <Shape TextLabel="Increased&#xA;Glucose/&#xA;stimulated&#xA;insulin&#xA;secretion in&#xA;INS-1 cells" GraphId="cb2c3">
+  <Shape TextLabel="Increased&#10;Glucose/&#10;stimulated&#10;insulin&#10;secretion in&#10;INS-1 cells" GraphId="cb2c3">
     <Graphics CenterX="894.6392162510799" CenterY="122.47619047619064" Width="100.0" Height="104.0" ZOrder="45018" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Adiponectin&#xA;secretion in&#xA;adipocytes" GraphId="d3aca">
+  <Shape TextLabel="Adiponectin&#10;secretion in&#10;adipocytes" GraphId="d3aca">
     <Graphics CenterX="449.6392162510809" CenterY="139.47619047619082" Width="100.0" Height="66.0" ZOrder="45021" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="aaad2">
@@ -4782,7 +4782,7 @@
   <Shape GraphId="c366d">
     <Graphics CenterX="571.3303929004682" CenterY="221.73774509804593" Width="13.0" Height="13.0" ZOrder="45026" FillColor="66ff00" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Increased&#xA;glucose&#xA;uptake in&#xA;adipocytes" GraphId="a96eb">
+  <Shape TextLabel="Increased&#10;glucose&#10;uptake in&#10;adipocytes" GraphId="a96eb">
     <Graphics CenterX="603.6392162510805" CenterY="158.97619047619105" Width="80.0" Height="80.0" ZOrder="45027" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Right" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="cf097">
@@ -4821,7 +4821,7 @@
   <Shape GraphId="c1497">
     <Graphics CenterX="1880.3196112293238" CenterY="189.4992997199003" Width="13.0" Height="13.0" ZOrder="45068" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Increased&#xA;Neuropeptide Y&#xA;production and&#xA;regulation of&#xA;feeding&#xA;behavior" GraphId="dd825">
+  <Shape TextLabel="Increased&#10;Neuropeptide Y&#10;production and&#10;regulation of&#10;feeding&#10;behavior" GraphId="dd825">
     <Graphics CenterX="2036.0074482553875" CenterY="1688.0311391480545" Width="110.0" Height="98.89010265627257" ZOrder="45074" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="c3658">
@@ -4836,10 +4836,10 @@
   <Shape GraphId="d736f">
     <Graphics CenterX="762.3303929004678" CenterY="180.49929971990053" Width="13.0" Height="13.0" ZOrder="45084" FillColor="66ff00" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Reduced&#xA;glucagon&#xA;secretion in&#xA;glucagon-&#xA;producing&#xA;InR1-G9 cells" GraphId="ae48d">
+  <Shape TextLabel="Reduced&#10;glucagon&#10;secretion in&#10;glucagon-&#10;producing&#10;InR1-G9 cells" GraphId="ae48d">
     <Graphics CenterX="1929.1392162510815" CenterY="126.97619047619058" Width="107.0" Height="93.0" ZOrder="45086" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Pro-survival /&#xA;anti-apoptotic&#xA;functions in&#xA;INS-1 cells &amp;&#xA;BGC-823 gastric&#xA;cancer cells" GraphId="a2b22">
+  <Shape TextLabel="Pro-survival /&#10;anti-apoptotic&#10;functions in&#10;INS-1 cells &amp;&#10;BGC-823 gastric&#10;cancer cells" GraphId="a2b22">
     <BiopaxRef>dce</BiopaxRef>
     <BiopaxRef>c7d</BiopaxRef>
     <Graphics CenterX="1591.9287888111091" CenterY="1688.4072899596986" Width="101.42085487994154" Height="102.1378010329995" ZOrder="45088" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
@@ -4856,7 +4856,7 @@
   <Shape GraphId="b34aa">
     <Graphics CenterX="2710.9862778960187" CenterY="229.30882352942444" Width="13.0" Height="13.0" ZOrder="45097" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Inhibition of&#xA;osteoblastogenesis&#xA;and augmentation&#xA;of bone formation" GraphId="f070e">
+  <Shape TextLabel="Inhibition of&#10;osteoblastogenesis&#10;and augmentation&#10;of bone formation" GraphId="f070e">
     <Graphics CenterX="2686.4395913766475" CenterY="1699.7461176198663" Width="130.0" Height="78.47348896204055" ZOrder="45099" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="d9eaf">
@@ -4874,7 +4874,7 @@
   <Shape GraphId="f5591">
     <Graphics CenterX="2489.4719597366893" CenterY="1490.9166666666645" Width="15.0" Height="15.0" ZOrder="45106" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="4.711358637020043" />
   </Shape>
-  <Shape TextLabel="Hepatocyte&#xA;proliferation" GraphId="e2419">
+  <Shape TextLabel="Hepatocyte&#10;proliferation" GraphId="e2419">
     <BiopaxRef>d11</BiopaxRef>
     <Graphics CenterX="1534.0793770187574" CenterY="1563.843407432084" Width="100.0" Height="35.10365519641644" ZOrder="45110" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
@@ -4917,7 +4917,7 @@
   <Shape GraphId="c9db0">
     <Graphics CenterX="2136.795801884301" CenterY="1134.700980392159" Width="15.0" Height="15.0" ZOrder="45145" FillColor="33ff00" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="4.71238898038469" />
   </Shape>
-  <Shape TextLabel="Pro-survival /&#xA;anti-apoptotic &#xA;functions in&#xA;SGC-7901 cells" GraphId="a65d9">
+  <Shape TextLabel="Pro-survival /&#10;anti-apoptotic &#10;functions in&#10;SGC-7901 cells" GraphId="a65d9">
     <Graphics CenterX="1356.6536691938836" CenterY="1551.9072899596922" Width="112.87061564549101" Height="71.1378010329995" ZOrder="45151" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="d707c">
@@ -4932,7 +4932,7 @@
   <Shape GraphId="d9242">
     <Graphics CenterX="1313.3303927216534" CenterY="1158.020308123253" Width="15.0" Height="15.0" ZOrder="45155" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Cortisol&#xA;secretion&#xA;in H295R&#xA;cells" GraphId="af8ed">
+  <Shape TextLabel="Cortisol&#10;secretion&#10;in H295R&#10;cells" GraphId="af8ed">
     <BiopaxRef>c1d</BiopaxRef>
     <Graphics CenterX="2087.8327849969182" CenterY="1611.9761904761917" Width="81.45631988163768" Height="81.0" ZOrder="45160" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
@@ -4969,7 +4969,7 @@
   <Shape GraphId="dbca1">
     <Graphics CenterX="2906.0815161700157" CenterY="1658.0063025210095" Width="15.0" Height="15.0" ZOrder="45181" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="4.71238898038469" />
   </Shape>
-  <Shape TextLabel="Proliferation /&#xA;anti-apoptotic&#xA;functions in&#xA;H295R cells" GraphId="e95fc">
+  <Shape TextLabel="Proliferation /&#10;anti-apoptotic&#10;functions in&#10;H295R cells" GraphId="e95fc">
     <BiopaxRef>be9</BiopaxRef>
     <Graphics CenterX="1646.9287888111096" CenterY="1553.4072899596922" Width="101.42085487994154" Height="70.1378010329995" ZOrder="45184" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
@@ -4991,10 +4991,10 @@
   <Shape GraphId="b3476">
     <Graphics CenterX="750.3303929004679" CenterY="221.73774509804593" Width="13.0" Height="13.0" ZOrder="45193" FillColor="66ff00" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Increased&#xA;glucose &#xA;uptake in&#xA;Hep3B &amp; &#xA;HepG2 cells" GraphId="c9cf5">
+  <Shape TextLabel="Increased&#10;glucose &#10;uptake in&#10;Hep3B &amp; &#10;HepG2 cells" GraphId="c9cf5">
     <Graphics CenterX="719.7400565872148" CenterY="151.97619047619082" Width="84.0" Height="80.0" ZOrder="45194" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Repression &#xA;of satiety" GraphId="a249c">
+  <Shape TextLabel="Repression &#10;of satiety" GraphId="a249c">
     <Graphics CenterX="1792.2020879444922" CenterY="1439.8198681323538" Width="85.12981040515412" Height="40.089945329253695" ZOrder="45213" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="dc0d0">
@@ -5027,7 +5027,7 @@
   <Shape GraphId="afda2">
     <Graphics CenterX="3131.8434205742933" CenterY="1353.8298319327766" Width="15.0" Height="15.0" ZOrder="45312" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Regulation of&#xA;lipogenesis &#xA;and lipolysis" GraphId="c4e30">
+  <Shape TextLabel="Regulation of&#10;lipogenesis &#10;and lipolysis" GraphId="c4e30">
     <Graphics CenterX="2754.408546624757" CenterY="1615.5292397660833" Width="125.0" Height="61.60818713450135" ZOrder="45313" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="c85d0">
@@ -5054,7 +5054,7 @@
   <Shape GraphId="f4625">
     <Graphics CenterX="1438.4827414078604" CenterY="1623.440476190477" Width="15.0" Height="15.0" ZOrder="45322" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="4.711358637020043" />
   </Shape>
-  <Shape TextLabel="Regulation&#xA;of leptin&#xA;secretion in&#xA;adipocytes" GraphId="dd2d4">
+  <Shape TextLabel="Regulation&#10;of leptin&#10;secretion in&#10;adipocytes" GraphId="dd2d4">
     <Graphics CenterX="524.6392162510806" CenterY="139.47619047619082" Width="100.0" Height="66.0" ZOrder="45327" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="f5207">
@@ -5084,7 +5084,7 @@
   <Shape GraphId="f1645">
     <Graphics CenterX="3405.6529443838162" CenterY="1324.8298319327766" Width="15.0" Height="15.0" ZOrder="45346" FillColor="ff9999" FontSize="12" Valign="Middle" ShapeType="Triangle" Rotation="1.5707963267948966" />
   </Shape>
-  <Shape TextLabel="Regulation of &#xA;neuron survival&#xA;following &#xA;hypoxic&#xA;injury" GraphId="b0ae7">
+  <Shape TextLabel="Regulation of &#10;neuron survival&#10;following &#10;hypoxic&#10;injury" GraphId="b0ae7">
     <Graphics CenterX="2695.6522441037214" CenterY="559.6217219598924" Width="101.0" Height="85.23023747489806" ZOrder="45351" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="ef1af">
@@ -5096,7 +5096,7 @@
   <Shape GraphId="fecc7">
     <Graphics CenterX="2559.6046250560994" CenterY="1313.4761904761888" Width="71.0" Height="156.0" ZOrder="45356" FontSize="12" Valign="Middle" ShapeType="Rectangle" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Mitochondrial&#xA;biogenesis&#xA;and brown fat&#xA;adipogenesis" GraphId="d8030">
+  <Shape TextLabel="Mitochondrial&#10;biogenesis&#10;and brown fat&#10;adipogenesis" GraphId="d8030">
     <Graphics CenterX="2415.4171673668034" CenterY="1698.9669598113896" Width="100.0" Height="75.87560418674929" ZOrder="45376" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
   <Shape GraphId="b213b">
@@ -5291,10 +5291,10 @@
   <Shape TextLabel="Gastroprotection" GraphId="c20a1">
     <Graphics CenterX="439.9548668471077" CenterY="1570.4761904761901" Width="114.0" Height="36.0" ZOrder="45491" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Incorporation&#xA;of glucose&#xA;to NEFA in&#xA;adipocytes" GraphId="ee306">
+  <Shape TextLabel="Incorporation&#10;of glucose&#10;to NEFA in&#10;adipocytes" GraphId="ee306">
     <Graphics CenterX="833.9416123789266" CenterY="640.9761904761899" Width="92.0" Height="59.0" ZOrder="45493" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="Triglyceride&#xA;production" GraphId="fe681">
+  <Shape TextLabel="Triglyceride&#10;production" GraphId="fe681">
     <BiopaxRef>aaa</BiopaxRef>
     <Graphics CenterX="836.6498046605788" CenterY="771.9761904761892" Width="85.82677165354353" Height="45.0" ZOrder="45495" FontSize="12" Valign="Middle" ShapeType="None" Color="cc0000" Rotation="0.0" />
   </Shape>
@@ -5631,7 +5631,7 @@
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d77">
+    <bp:PublicationXref rdf:id="d77">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31667577</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A-induced inhibition of leptin expression and secretion in adipocytes reducing plasma leptin levels and hypothalamic leptin resistance.</bp:TITLE>
@@ -5647,7 +5647,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kim JI</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Song DK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c6b">
+    <bp:PublicationXref rdf:id="c6b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28487995</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">C-terminus of OX2R significantly affects downstream signaling pathways.</bp:TITLE>
@@ -5660,7 +5660,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bai B</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c42">
+    <bp:PublicationXref rdf:id="c42">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26170736</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Involvement of Heme Oxygenase-1 in Orexin-A-induced Angiogenesis in Vascular Endothelial Cells.</bp:TITLE>
@@ -5673,7 +5673,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bae SK</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bae MK</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="abf">
+    <bp:PublicationXref rdf:id="abf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27237973</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">G-protein-dependency of orexin/hypocretin receptor signalling in recombinant Chinese hamster ovary cells.</bp:TITLE>
@@ -5681,7 +5681,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2016</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kukkonen JP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b15">
+    <bp:PublicationXref rdf:id="b15">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12673048</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin-B augments voltage-gated L-type Ca(2+) current via protein kinase C-mediated signalling pathway in ovine somatotropes.</bp:TITLE>
@@ -5694,7 +5694,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ueta Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a26">
+    <bp:PublicationXref rdf:id="a26">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11549701</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression and coupling characteristics of the CRH and orexin type 2 receptors in human fetal adrenals.</bp:TITLE>
@@ -5706,7 +5706,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jaffe RB</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hillhouse EW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fb0">
+    <bp:PublicationXref rdf:id="fb0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23349191</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitigation of murine focal cerebral ischemiaby the hypocretin/orexin system is associated with reduced inflammation.</bp:TITLE>
@@ -5723,12 +5723,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Giffard RG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xie XS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to the brain and nervous system</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000059</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway pertinent to the brain and nervous system</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000059</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fa6">
+    <bp:PublicationXref rdf:id="fa6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31091547</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of RF-amid Related Peptide-3 (RFRP-3) in Inhibitory Effect of Orexin A on Reproductive Function in the Animal Model of Male Wistar Rats.</bp:TITLE>
@@ -5737,12 +5737,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hefshejanni JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Khazali H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurotransmitter metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000407</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurotransmitter metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000407</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f3e">
+    <bp:PublicationXref rdf:id="f3e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18599270</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The signalling profile of recombinant human orexin-2 receptor.</bp:TITLE>
@@ -5755,7 +5755,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Conner AC</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Randeva HS</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e71">
+    <bp:PublicationXref rdf:id="e71">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30207631</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A Suppresses Oxidized LDL Induced Endothelial Cell Inflammation via MAPK p38 and NF-ÃŽÂºB Signaling Pathway.</bp:TITLE>
@@ -5768,7 +5768,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shang D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Du Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eea">
+    <bp:PublicationXref rdf:id="eea">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26220343</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression and potential role of the peptide orexin-A in prostate cancer.</bp:TITLE>
@@ -5787,7 +5787,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Costagliola A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vittoria A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b79">
+    <bp:PublicationXref rdf:id="b79">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24068427</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin-A activates hypothalamic AMP-activated protein kinase signaling through a CaÃ‚Â²Ã¢ï¿½Âº-dependent mechanism involving voltage-gated L-type calcium channel.</bp:TITLE>
@@ -5804,7 +5804,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen JG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d32">
+    <bp:PublicationXref rdf:id="d32">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24515297</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A-mediated stimulation of 3ÃŽÂ²-HSD expression and testosterone production through MAPK signaling pathways in primary rat Leydig cells.</bp:TITLE>
@@ -5817,7 +5817,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ju S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cea">
+    <bp:PublicationXref rdf:id="cea">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24333629</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A and B in vitro modify orexins receptors expression and gonadotropins secretion of anterior pituitary cells of proestrous rats.</bp:TITLE>
@@ -5827,7 +5827,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lux Lantos VA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Libertun C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a7a">
+    <bp:PublicationXref rdf:id="a7a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11158046</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A stimulates cortisol secretion from human adrenocortical cells through activation of the adenylate cyclase-dependent signaling cascade.</bp:TITLE>
@@ -5839,7 +5839,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Aragona F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nussdorfer GG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b72">
+    <bp:PublicationXref rdf:id="b72">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10884055</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Centrally administered orexin/hypocretin activates HPA axis in rats.</bp:TITLE>
@@ -5853,7 +5853,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shibuya I</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yamashita H</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f9f">
+    <bp:PublicationXref rdf:id="f9f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22550093</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OX1 orexin/hypocretin receptor signaling through arachidonic acid and endocannabinoid release.</bp:TITLE>
@@ -5863,7 +5863,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">JÃƒÂ¤ntti MH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kukkonen JP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c1d">
+    <bp:PublicationXref rdf:id="c1d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26064108</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Effect of Orexin-A on Cortisol Secretion in H295R Cells via p70S6K/4EBP1 Signaling Pathway.</bp:TITLE>
@@ -5873,7 +5873,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhao Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dfb">
+    <bp:PublicationXref rdf:id="dfb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14764632</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin 1 receptor messenger ribonucleic acid expression and stimulation of testosterone secretion by orexin-A in rat testis.</bp:TITLE>
@@ -5891,7 +5891,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DiÃƒÂ©guez C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tena-Sempere M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bd6">
+    <bp:PublicationXref rdf:id="bd6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33613258</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin-A/Hypocretin-1 Controls the VTA-NAc Mesolimbic Pathway via Endocannabinoid-Mediated Disinhibition of Dopaminergic Neurons in Obese Mice.</bp:TITLE>
@@ -5907,12 +5907,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Di Marzo V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cristino L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c7d">
+    <bp:PublicationXref rdf:id="c7d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24382962</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A Affects INS-1 Rat Insulinoma Cell Proliferation via Orexin Receptor 1 and the AKT Signaling Pathway.</bp:TITLE>
@@ -5925,7 +5925,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shen Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c91">
+    <bp:PublicationXref rdf:id="c91">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22652455</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">OX2R activation induces PKC-mediated ERK and CREB phosphorylation.</bp:TITLE>
@@ -5934,7 +5934,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Guo Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Feng P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c18">
+    <bp:PublicationXref rdf:id="c18">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29413903</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin A but not orexin B regulates lipid metabolism and leptin secretion in isolated porcine adipocytes.</bp:TITLE>
@@ -5948,7 +5948,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mikula R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nowak KW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d3b">
+    <bp:PublicationXref rdf:id="d3b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11299310</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Visualizing differences in ligand-induced beta-arrestin-GFP interactions and trafficking between three recently characterized G protein-coupled receptors.</bp:TITLE>
@@ -5962,7 +5962,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Milligan G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wilson S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b57">
+    <bp:PublicationXref rdf:id="b57">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18198212</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A hallmark of immunoreceptor, the tyrosine-based inhibitory motif ITIM, is present in the G protein-coupled receptor OX1R for orexins and drives apoptosis: a novel mechanism.</bp:TITLE>
@@ -5974,7 +5974,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gratio V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Laburthe M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d3e">
+    <bp:PublicationXref rdf:id="d3e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28667055</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Increased activity of the orexin system in the paraventricular nucleus contributes to salt-sensitive hypertension.</bp:TITLE>
@@ -5990,7 +5990,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chen QH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shan Z</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="df3">
+    <bp:PublicationXref rdf:id="df3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11435939</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Orexin receptors couple to Ca2+ channels different from store-operated Ca2+ channels.</bp:TITLE>
@@ -6001,4 +6001,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

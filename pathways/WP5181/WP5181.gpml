@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Roles of ceramides in development of insulin resistance" Data-Source="WikiPathways" Version="WP5181_r134495" Author="[GiangNguyen126, Eweitz, LucHooglugt, DeSl, Egonw]" Last-Modified="20240722052954" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Roles of ceramides in development of insulin resistance" Data-Source="WikiPathways" Version="WP5181_r134495" Author="[GiangNguyen126, Eweitz, LucHooglugt, DeSl, Egonw]" Last-Modified="20240722052954" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Ceramides and insulin resistance are connectedd. Ceramides are accumulated in tissues due to an excess of saturated fatty acids. In obese subjects, the amount of ceramides found in skeletal muscles is nearly double that of healthy subjects. 
 
 Ceramides are produced mostly by the sphingolipid pathway. Besides the sphingolipid pathway, ceramides are also produced by the hydrolysis of sphingomyelin with the catalysis of nSMase2. 
@@ -22,7 +22,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
   </DataNode>
   <DataNode TextLabel="ROS" GraphId="a3352" Type="Metabolite">
     <Graphics CenterX="1401.5000000000016" CenterY="603.9999999999989" Width="54.33333333333306" Height="25.0" ZOrder="28672" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="26523" />
+    <Xref Database="ChEBI" ID="CHEBI:26523" />
   </DataNode>
   <DataNode TextLabel="Oxidative stress response" GraphId="d40b1" Type="Pathway">
     <Graphics CenterX="1401.5000000000014" CenterY="529.75" Width="196.91097724230258" Height="30.5" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" Color="14961e" />
@@ -610,7 +610,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
   <Label TextLabel="Pathway" GraphId="c93f8">
     <Graphics CenterX="1687.9651162790703" CenterY="415.61046511627865" Width="71.49999999999989" Height="20.499999999999986" ZOrder="32868" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="Rectangle" Color="009930" />
   </Label>
-  <Shape TextLabel="&#xA;Skeletal muscle cell       " GraphId="f38fd">
+  <Shape TextLabel="&#10;Skeletal muscle cell       " GraphId="f38fd">
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Cell" />
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="957.3333333333333" CenterY="659.8333333333333" Width="1258.0" Height="719.6666666666665" ZOrder="-14" FontSize="12" Align="Right" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
@@ -644,7 +644,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
   </Group>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b94">
+    <bp:PublicationXref rdf:id="b94">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33738905</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neutral sphingomyelinase-2 and cardiometabolic diseases.</bp:TITLE>
@@ -658,12 +658,12 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ahmad R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Prentki M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type 2 diabetes mellitus pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000208</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">type 2 diabetes mellitus pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000208</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e8e">
+    <bp:PublicationXref rdf:id="e8e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20182627</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Role of reactive oxygen species in the progression of type 2 diabetes and atherosclerosis.</bp:TITLE>
@@ -674,7 +674,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matsuhisa M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Matsuoka TA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fa4">
+    <bp:PublicationXref rdf:id="fa4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">33033337</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neutral sphingomyelinase 2 regulates inflammatory responses in monocytes/macrophages induced by TNF-α.</bp:TITLE>
@@ -690,17 +690,17 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hannun YA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ahmad R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">insulin signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000143</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">insulin signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000143</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell of skeletal muscle</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000188</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cell of skeletal muscle</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000188</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f70">
+    <bp:PublicationXref rdf:id="f70">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4722436</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Palmitoyl-coenzyme A synthetase. Mechanism of reaction.</bp:TITLE>
@@ -711,7 +711,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Brandes R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shapiro B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a48">
+    <bp:PublicationXref rdf:id="a48">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24037260</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Localisation of AMPK Î³ subunits in cardiac and skeletal muscles.</bp:TITLE>
@@ -732,22 +732,22 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Watkins H</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Redwood C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">atherosclerosis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1936</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">atherosclerosis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1936</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">diabetes mellitus</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9351</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">obesity</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9970</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">obesity</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9970</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dc4">
+    <bp:PublicationXref rdf:id="dc4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23349544</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Plasma ceramides target skeletal muscle in type 2 diabetes.</bp:TITLE>
@@ -755,7 +755,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kirwan JP</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f3b">
+    <bp:PublicationXref rdf:id="f3b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29290500</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Palmitic and Oleic Acid: The Yin and Yang of Fatty Acids in Type 2 Diabetes Mellitus.</bp:TITLE>
@@ -771,7 +771,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barroso E</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vázquez-Carrera M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d8b">
+    <bp:PublicationXref rdf:id="d8b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19553926</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Association of the CPT1B gene with skeletal muscle fat infiltration in Afro-Caribbean men.</bp:TITLE>
@@ -789,7 +789,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wheeler VW</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zmuda JM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c62">
+    <bp:PublicationXref rdf:id="c62">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26078196</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting endoplasmic reticulum stress in insulin resistance.</bp:TITLE>
@@ -805,7 +805,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barroso E</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vázquez-Carrera M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb8">
+    <bp:PublicationXref rdf:id="cb8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23329830</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Oleic acid stimulates complete oxidation of fatty acids through protein kinase A-dependent activation of SIRT1-PGC1Î± complex.</bp:TITLE>
@@ -820,7 +820,7 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Xiang YK</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Puigserver P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6b">
+    <bp:PublicationXref rdf:id="e6b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25814122</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting sphingolipid metabolism in the treatment of obesity/type 2 diabetes.</bp:TITLE>
@@ -842,4 +842,3 @@ On the other hand, oleic acid inhibits the downregulation of AMPK caused by palm
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

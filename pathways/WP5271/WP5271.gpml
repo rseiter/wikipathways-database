@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Bacterial ceramide synthesis" Data-Source="WikiPathways" Version="WP5271_r125877" Author="[Conroy lipids, Egonw, AlexanderPico, Eweitz, DeSl]" Last-Modified="20230316105255" Organism="Caulobacter vibrioides">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Bacterial ceramide synthesis" Data-Source="WikiPathways" Version="WP5271_r125877" Author="[Conroy lipids, Egonw, AlexanderPico, Eweitz, DeSl]" Last-Modified="20230316105255" Organism="Caulobacter vibrioides">
   <Comment Source="WikiPathways-description">This pathway depicts the bacterial ceramide synthesis; bacteria are known to produces various groups of sphingolipids. This lipid class holds several physiological functions. In the human microbiome, commensal and pathogenic bacteria use sphingolipids to mimic the inflammatory system of the host.
 
 Several key eukaryotic ceramide synthesis enzymes have no bacterial homologue, which creates a challenge in understanding their biosynthetic pathway(s).
@@ -32,7 +32,7 @@ This pathway uses the example of C. Vibriodes (supported by BridgeDb and Ensembl
   </DataNode>
   <DataNode TextLabel="L-Serine" GraphId="e58c9" Type="Metabolite">
     <Graphics CenterX="124.9087651598677" CenterY="244.19155821974476" Width="70.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17115" />
+    <Xref Database="ChEBI" ID="CHEBI:17115" />
   </DataNode>
   <DataNode TextLabel="N-acyl-3-oxosphinganine" GraphId="e9b19" Type="Metabolite">
     <Graphics CenterX="219.08333333333337" CenterY="462.0449283351709" Width="150.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -60,11 +60,11 @@ This pathway uses the example of C. Vibriodes (supported by BridgeDb and Ensembl
   </DataNode>
   <DataNode TextLabel="CoA" GraphId="aa1fc" Type="Metabolite">
     <Graphics CenterX="124.9087651598677" CenterY="406.7279492833519" Width="70.0" Height="25.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15346" />
+    <Xref Database="ChEBI" ID="CHEBI:15346" />
   </DataNode>
   <DataNode TextLabel="CoA" GraphId="ecd49" Type="Metabolite">
     <Graphics CenterX="124.9087651598677" CenterY="132.7279492833519" Width="70.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15346" />
+    <Xref Database="ChEBI" ID="CHEBI:15346" />
   </DataNode>
   <Interaction GraphId="id1a3d2efe">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -158,12 +158,12 @@ This pathway uses the example of C. Vibriodes (supported by BridgeDb and Ensembl
   </Interaction>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000162</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">sphingolipid biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000162</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bcd">
+    <bp:PublicationXref rdf:id="bcd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34969973</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Convergent evolution of bacterial ceramide synthesis.</bp:TITLE>
@@ -183,7 +183,7 @@ This pathway uses the example of C. Vibriodes (supported by BridgeDb and Ensembl
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Campopiano DJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Klein EA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e3e">
+    <bp:PublicationXref rdf:id="e3e">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29863195</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sphingolipid biosynthesis in man and microbes</bp:TITLE>
@@ -193,12 +193,10 @@ This pathway uses the example of C. Vibriodes (supported by BridgeDb and Ensembl
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Teresa M. Dunn</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dominic J. Campopiano</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">lipid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000010</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-
-

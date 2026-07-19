@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Aerobic glycolysis - augmented" Data-Source="WikiPathways" Version="WP4628_r140635" Author="[KJanssen, Egonw, AlexanderPico, DeSl, MaintBot, L Dupuis, Eweitz, Finterly, Khanspers, Ash iyer]" Last-Modified="20250922081826" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Aerobic glycolysis - augmented" Data-Source="WikiPathways" Version="WP4628_r140635" Author="[KJanssen, Egonw, AlexanderPico, DeSl, MaintBot, L Dupuis, Eweitz, Finterly, Khanspers, Ash iyer]" Last-Modified="20250922081826" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Glycolysis converts glucose, C₆H₁₂O₆, into pyruvate, CH₃COCOO- and H⁺. The free energy released in this process is used to form the ATP and NADH.
 This pathway shows changed glycolytic fluxes during the Warburg effect. It is an extended version of the glycolysis pathway ([WP534](https://www.wikipathways.org/index.php/Pathway:WP534)), and describes content in the computer model of the corresponding supplement, and the article of [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/25009227). Passive transport of oxygen and lactic acid into the cell is depicted using dashed arrows, which may differ from the original computer model. 
 
@@ -12,11 +12,11 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="d5702" Type="Metabolite" GroupRef="bb8f7">
     <Graphics CenterX="875.5379382797615" CenterY="750.9061717737211" Width="30.87379335120606" Height="17.243483875910115" ZOrder="38179" FontWeight="Bold" FontSize="9" Valign="Middle" ShapeType="Oval" Color="cc00cc" />
-    <Xref Database="ChEBI" ID="15422" />
+    <Xref Database="ChEBI" ID="CHEBI:15422" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="ee4ab" Type="Metabolite" GroupRef="bb8f7">
     <Graphics CenterX="875.5379382797615" CenterY="768.1496556496312" Width="30.87379335120606" Height="17.243483875910144" ZOrder="38180" FontWeight="Bold" FontSize="9" Valign="Middle" ShapeType="Oval" Color="cc00cc" />
-    <Xref Database="ChEBI" ID="16027" />
+    <Xref Database="ChEBI" ID="CHEBI:16027" />
   </DataNode>
   <DataNode TextLabel="H" GraphId="ef8b4" Type="Metabolite" GroupRef="c6e5a">
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
@@ -52,7 +52,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
     <Graphics CenterX="416.8216775710315" CenterY="455.2802469135804" Width="100.0" Height="20.0" ZOrder="38189" FontSize="10" Valign="Middle" Color="0000ff" />
     <Xref Database="HMDB" ID="HMDB0001112" />
   </DataNode>
-  <DataNode TextLabel="PGK&#xA;" GraphId="b9cbd" Type="GeneProduct">
+  <DataNode TextLabel="PGK&#10;" GraphId="b9cbd" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="Pgk1" />
     <Graphics CenterX="278.7147719890303" CenterY="557.43276277768" Width="60.0" Height="20.0" ZOrder="38190" FontSize="10" Valign="Middle" />
     <Xref Database="Entrez Gene" ID="5230" />
@@ -75,7 +75,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
     <Graphics CenterX="278.7147719890302" CenterY="263.09247281001984" Width="60.0" Height="20.0" ZOrder="38194" FontSize="10" Valign="Middle" />
     <Xref Database="Entrez Gene" ID="2821" />
   </DataNode>
-  <DataNode TextLabel="LDH&#xA;" GraphId="ca23f" Type="GeneProduct">
+  <DataNode TextLabel="LDH&#10;" GraphId="ca23f" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="Ldha" />
     <Graphics CenterX="278.7147719890302" CenterY="831.9664100389343" Width="60.0" Height="20.0" ZOrder="38195" FontSize="10" Valign="Middle" />
     <Xref Database="Entrez Gene" ID="3939" />
@@ -173,7 +173,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
     <Graphics CenterX="416.8216775710315" CenterY="385.8975308641977" Width="100.0" Height="20.0" ZOrder="38216" FontSize="10" Valign="Middle" Color="0000ff" />
     <Xref Database="HMDB" ID="HMDB0001058" />
   </DataNode>
-  <DataNode TextLabel="PGM&#xA;" GraphId="d214c" Type="GeneProduct">
+  <DataNode TextLabel="PGM&#10;" GraphId="d214c" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="Pgam2" />
     <Graphics CenterX="278.7147719890302" CenterY="629.7277786232573" Width="60.0" Height="20.0" ZOrder="38217" FontSize="10" Valign="Middle" />
     <Xref Database="Entrez Gene" ID="5224" />
@@ -928,7 +928,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
   <Label TextLabel="x 12.5" GraphId="c4d5c" GroupRef="a854d">
     <Graphics CenterX="645.0626587885336" CenterY="818.18017687549" Width="33.33510074231087" Height="16.211558854719293" ZOrder="28672" FillColor="ffffff" FontSize="9" Valign="Middle" />
   </Label>
-  <Label TextLabel="Applies to PKA &#xA;and PKL; does &#xA;not apply to PKM" GraphId="d3a74">
+  <Label TextLabel="Applies to PKA &#10;and PKL; does &#10;not apply to PKM" GraphId="d3a74">
     <Graphics CenterX="121.94835770125962" CenterY="670.0119871848196" Width="103.24665856622111" Height="47.58234397787031" ZOrder="28672" FillColor="ffffff" FontStyle="Italic" FontSize="10" Valign="Middle" />
   </Label>
   <Label TextLabel="Cytosol" GraphId="d5023">
@@ -970,13 +970,13 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
   <Label TextLabel="Stimulation" GraphId="a71ed">
     <Graphics CenterX="1130.940995915451" CenterY="183.35437586063884" Width="90.0" Height="25.0" ZOrder="33127" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Catalysis&#xA;" GraphId="eff2a">
+  <Label TextLabel="Catalysis&#10;" GraphId="eff2a">
     <Graphics CenterX="1126.3189740816697" CenterY="211.8862835818065" Width="90.0" Height="25.0" ZOrder="33128" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
   <Label TextLabel="Conversion" GraphId="e8797">
     <Graphics CenterX="1130.8136979720848" CenterY="243.07082255635416" Width="90.0" Height="25.0" ZOrder="33130" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Branch pathway originating&#xA;from glycolysis" GraphId="e3cd1">
+  <Label TextLabel="Branch pathway originating&#10;from glycolysis" GraphId="e3cd1">
     <Graphics CenterX="1175.4827519024489" CenterY="363.417510943803" Width="128.29633605492634" Height="25.0" ZOrder="33132" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Glycolytic metabolite" GraphId="ac695">
@@ -988,31 +988,31 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
   <Label TextLabel="Metabolite only in supplement" GraphId="c0878">
     <Graphics CenterX="1176.80896092871" CenterY="458.851089996908" Width="128.29633605492634" Height="25.0" ZOrder="33138" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Enzyme or process &#xA;only in supplement" GraphId="c3023">
+  <Label TextLabel="Enzyme or process &#10;only in supplement" GraphId="c3023">
     <Graphics CenterX="1177.1085102020968" CenterY="583.0702368413611" Width="128.29633605492634" Height="25.0" ZOrder="33140" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Metabolites; color-coded&#xA;for better visualization" GraphId="f6d9b">
+  <Label TextLabel="Metabolites; color-coded&#10;for better visualization" GraphId="f6d9b">
     <Graphics CenterX="1178.2614357233022" CenterY="685.9027876386683" Width="128.29633605492634" Height="25.0" ZOrder="33145" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Effector of the reaction&#xA;pointed at" GraphId="b3a17">
+  <Label TextLabel="Effector of the reaction&#10;pointed at" GraphId="b3a17">
     <Graphics CenterX="1156.5270882636014" CenterY="278.8490356767593" Width="111.92935280305772" Height="25.0" ZOrder="33147" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Conversion of a&#xA;catalyzing chemical" GraphId="f9d8c">
+  <Label TextLabel="Conversion of a&#10;catalyzing chemical" GraphId="f9d8c">
     <Graphics CenterX="1156.5048165486792" CenterY="318.6120653364658" Width="111.92935280305772" Height="25.0" ZOrder="33149" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Metabolite fixed in&#xA;computer model" GraphId="e9113">
+  <Label TextLabel="Metabolite fixed in&#10;computer model" GraphId="e9113">
     <Graphics CenterX="1177.5236390552259" CenterY="427.1075883201217" Width="128.29633605492634" Height="25.0" ZOrder="33151" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Metabolite only in article figure" GraphId="baaa1">
     <Graphics CenterX="1186.3303964506233" CenterY="485.8101543243936" Width="147.33920709875338" Height="25.0" ZOrder="33157" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Metabolite in supplement &#xA;and article figure, not model" GraphId="c6c92">
+  <Label TextLabel="Metabolite in supplement &#10;and article figure, not model" GraphId="c6c92">
     <Graphics CenterX="1183.1074059579698" CenterY="512.0245748043142" Width="140.89322611344633" Height="32.90066530566377" ZOrder="33158" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Enzyme or process&#xA;only in article figure" GraphId="fa29e">
+  <Label TextLabel="Enzyme or process&#10;only in article figure" GraphId="fa29e">
     <Graphics CenterX="1177.1085102020968" CenterY="611.8790142708281" Width="128.29633605492634" Height="25.0" ZOrder="33160" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Enzyme or process in &#xA;supplement and article figure, &#xA;not model" GraphId="f761d">
+  <Label TextLabel="Enzyme or process in &#10;supplement and article figure, &#10;not model" GraphId="f761d">
     <Graphics CenterX="1180.664267889391" CenterY="645.4762380333419" Width="135.40785142951515" Height="33.00949454697204" ZOrder="33162" FillColor="ffffff" FontSize="10" Valign="Middle" Align="Left" />
   </Label>
   <Label TextLabel="Legend" GraphId="a67ab">
@@ -1117,17 +1117,17 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
   <Group GroupId="fbd90" GraphId="f8b30" Style="Group" />
   <InfoBox CenterX="673.9666666666667" CenterY="316.3" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">gluconeogenesis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000641</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">gluconeogenesis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000641</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000605</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cancer pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000605</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="db4">
+    <bp:PublicationXref rdf:id="db4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0716730510</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Biochemistry</bp:TITLE>
@@ -1137,7 +1137,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tymoczko JL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Stryer L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="efd">
+    <bp:PublicationXref rdf:id="efd">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22628558</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A mitochondrial pyruvate carrier required for pyruvate uptake in yeast, Drosophila, and humans.</bp:TITLE>
@@ -1160,7 +1160,7 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Thummel CS</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rutter J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f5f">
+    <bp:PublicationXref rdf:id="f5f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">4729424</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pyruvate kinase. Classes of regulatory isoenzymes in mammalian tissues.</bp:TITLE>
@@ -1171,12 +1171,12 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marco R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sols A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycolysis/gluconeogenesis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000025</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycolysis/gluconeogenesis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000025</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6d">
+    <bp:PublicationXref rdf:id="e6d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25009227</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Quantitative determinants of aerobic glycolysis identify flux through the enzyme GAPDH as a limiting step.</bp:TITLE>
@@ -1196,4 +1196,3 @@ Referred article: [Shestov et al., 2014](https://www.ncbi.nlm.nih.gov/pubmed/250
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

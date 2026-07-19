@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Pentose pathway, non-oxidative branch" Data-Source="WikiPathways" Version="WP379_r135907" Author="[M.Braymer, MaintBot, Ddigles, Egonw, DeSl, Eweitz, Khanspers]" Last-Modified="20241127015141" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Pentose pathway, non-oxidative branch" Data-Source="WikiPathways" Version="WP379_r135907" Author="[M.Braymer, MaintBot, Ddigles, Egonw, DeSl, Eweitz, Khanspers]" Last-Modified="20241127015141" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">The reactions of the non-oxidative branch of the pentose phosphate pathway are reversible and are important for generating ribose-5-phosphate, which is required for the biosynthesis of several biomolecules, including RNA and DNA.
 The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pathway is linked through two enzymes of the non-oxidative branch of the pentose phosphate pathway, transketolase (Tkl1p and Tkl2p) and transaldolase (Tal1p). The ability of these enzymes to convert one type of sugar into another allows them to convert the byproduct of one pathway into the substrate of another pathway in order to meet the metabolic needs of the cell. For example, if the cell needs ribose 5-phosphate, glyceraldehyde 3-phosphate and fructose 6-phosphate will be converted to ribose 5-phosphate. If the cell needs NADPH or ATP more than ribose 5-phosphate, ribose 5-phosphate will be converted to glyceraldehyde 3-phosphate and fructose 6-phosphate for use by the oxidative branch of the pentose phosphate pathway or glycolysis, respectively.</Comment>
   <BiopaxRef>cfb</BiopaxRef>
@@ -26,7 +26,7 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
   </DataNode>
   <DataNode TextLabel="D-xylulose 5-phosphate" GraphId="c6227" Type="Metabolite">
     <Graphics CenterX="268.0" CenterY="503.0" Width="122.0" Height="25.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57737" />
+    <Xref Database="ChEBI" ID="CHEBI:57737" />
   </DataNode>
   <DataNode TextLabel="glyceraldehyde-3-phosphate" GraphId="c7d" Type="Metabolite">
     <Graphics CenterX="377.4293236127967" CenterY="622.623734305387" Width="140.0" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -47,7 +47,7 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
   </DataNode>
   <DataNode TextLabel="xylulose-5-phosphate" GraphId="dfc" Type="Metabolite" GroupRef="bf483">
     <Graphics CenterX="385.66666666666663" CenterY="194.0" Width="130.0" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57737" />
+    <Xref Database="ChEBI" ID="CHEBI:57737" />
   </DataNode>
   <DataNode TextLabel="TAL1" GraphId="e2c" Type="GeneProduct" GroupRef="ef0b2">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="TAL1" />
@@ -65,11 +65,11 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
   </DataNode>
   <DataNode TextLabel="β-D-fructofuranose 6-phosphate" GraphId="ed5bd" Type="Metabolite">
     <Graphics CenterX="262.5" CenterY="576.0" Width="153.0" Height="25.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57634" />
+    <Xref Database="ChEBI" ID="CHEBI:57634" />
   </DataNode>
   <DataNode TextLabel="D-ribose 5-phosphate" GraphId="f3b" Type="Metabolite" GroupRef="bf483">
     <Graphics CenterX="195.66666666666669" CenterY="194.0" Width="130.0" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="78346" />
+    <Xref Database="ChEBI" ID="CHEBI:78346" />
   </DataNode>
   <DataNode TextLabel="RPE1" GraphId="f53" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="RPE1" />
@@ -183,17 +183,17 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
   <Group GroupId="a806c" GraphId="e081d" />
   <InfoBox CenterX="11.666666666666666" CenterY="51.666666666666664" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pentose phosphate pathway - non-oxidative phase</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000574</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pentose phosphate pathway - non-oxidative phase</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000574</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cfb">
+    <bp:PublicationXref rdf:id="cfb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11298766</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Central carbon metabolism of Saccharomyces cerevisiae explored by biosynthetic fractional (13)C labeling of common amino acids.</bp:TITLE>
@@ -206,14 +206,14 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sauer U</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Szyperski T</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c80">
+    <bp:PublicationXref rdf:id="c80">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=NONOXIPENT-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pentose phosphate pathway (non-oxidative branch)</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastGenome</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a3a">
+    <bp:PublicationXref rdf:id="a3a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15960801</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Large-scale 13C-flux analysis reveals mechanistic principles of metabolic network robustness to null mutations in yeast.</bp:TITLE>
@@ -225,4 +225,3 @@ The flow of glucose 6-phosphate through glycolysis and the pentose phosphate pat
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

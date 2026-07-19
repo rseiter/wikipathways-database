@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Amino acid conjugation of benzoic acid" Data-Source="WikiPathways" Version="WP521_r140874" Author="[Lore, Thomas, MaintBot, Susan, Pieter Giesbertz, MartijnVanIersel, Mkutmon, DeSl, Fehrhart, Eweitz]" Last-Modified="20251030004524" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Amino acid conjugation of benzoic acid" Data-Source="WikiPathways" Version="WP521_r140874" Author="[Lore, Thomas, MaintBot, Susan, Pieter Giesbertz, MartijnVanIersel, Mkutmon, DeSl, Fehrhart, Eweitz]" Last-Modified="20251030004524" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Despite being the first conjugation reaction demonstrated in humans, amino acid conjugation as a route of metabolism of xenobiotic carboxylic acids is not well characterised. This is principally due to the small number and limited structural diversity of xenobiotic substrates for amino acid conjugation. Unlike CYP and uridine 5′-diphosphate glucuronosyltransferase, which are localised in the endoplasmic reticulum, the enzymes of amino acid conjugation reside in mitochondria. Unique among drug metabolism pathways, amino acid conjugation involves initial formation of a xenobiotic acyl-CoA thioester that is then conjugated principally with glycine in humans. 
 
 Exogenously administered benzoic acid is metabolised to hippuric acid with a conjugation reaction in humans (as discovered in the first metabolism study in humans).</Comment>
@@ -51,7 +51,7 @@ Exogenously administered benzoic acid is metabolised to hippuric acid with a con
   </DataNode>
   <DataNode TextLabel="Benzoic acid" GraphId="f08c7" Type="Metabolite">
     <Graphics CenterX="175.0" CenterY="49.666666666666664" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="3333ff" />
-    <Xref Database="ChEBI" ID="30746" />
+    <Xref Database="ChEBI" ID="CHEBI:30746" />
   </DataNode>
   <DataNode TextLabel="Benzoyl-CoA" GraphId="f4d6d" Type="Metabolite">
     <Graphics CenterX="176.04469664741154" CenterY="323.4136189602226" Width="80.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -64,7 +64,7 @@ Exogenously administered benzoic acid is metabolised to hippuric acid with a con
   <DataNode TextLabel="Benzoyl-AMP" GraphId="f8b3c" Type="Metabolite">
     <Comment>Benzoic acid AMP ester</Comment>
     <Graphics CenterX="175.0" CenterY="179.66666666666666" Width="126.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="3333ff" />
-    <Xref Database="ChEBI" ID="156046" />
+    <Xref Database="ChEBI" ID="CHEBI:156046" />
   </DataNode>
   <Interaction GraphId="a3b44">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -150,12 +150,12 @@ Exogenously administered benzoic acid is metabolised to hippuric acid with a con
   <Group GroupId="fcfe4" GraphId="d1438" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycine metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000440</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d2f">
+    <bp:PublicationXref rdf:id="d2f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17428148</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Amino acid conjugation: contribution to the metabolism and toxicity of xenobiotic carboxylic acids.</bp:TITLE>
@@ -165,11 +165,10 @@ Exogenously administered benzoic acid is metabolised to hippuric acid with a con
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Sykes MJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Miners JO</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xenobiotic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001229</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">xenobiotic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001229</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Female steroid hormones in cardiomyocyte energy metabolism" Data-Source="WikiPathways" Version="WP5318_r140089" Author="[Mehaa, Natalie.v, Lianatyrrell, Egonw, Andra, AlexanderPico, Eweitz]" Last-Modified="20250725010935" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Female steroid hormones in cardiomyocyte energy metabolism" Data-Source="WikiPathways" Version="WP5318_r140089" Author="[Mehaa, Natalie.v, Lianatyrrell, Egonw, Andra, AlexanderPico, Eweitz]" Last-Modified="20250725010935" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">This pathway depicts the effect of estrogen and progesterone on energy metabolism in cardiomyocytes.</Comment>
   <Graphics BoardWidth="2429.74995972007" BoardHeight="1526.1354196176171" />
   <DataNode TextLabel="ATP Export" GraphId="ba666" Type="Pathway">
@@ -51,7 +51,7 @@
     <Graphics CenterX="410.97728172558107" CenterY="1169.6710109408523" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP623" />
   </DataNode>
-  <DataNode TextLabel="Triglyceride Formation and&#xA;Storage in Lipid Droplets" GraphId="e42a4" Type="Pathway">
+  <DataNode TextLabel="Triglyceride Formation and&#10;Storage in Lipid Droplets" GraphId="e42a4" Type="Pathway">
     <BiopaxRef>d2a</BiopaxRef>
     <Graphics CenterX="1122.3659524736559" CenterY="1354.0760768793652" Width="168.9039787792624" Height="39.54946015603567" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4131" />
@@ -59,7 +59,7 @@
   <DataNode TextLabel="Cyclic GMP" GraphId="e42b4" Type="Metabolite">
     <BiopaxRef>f51</BiopaxRef>
     <Graphics CenterX="1575.7499999999989" CenterY="1412.4166666666663" Width="101.83333333333347" Height="23.16666666666697" ZOrder="32768" FontSize="12" Valign="Middle" />
-    <Xref Database="ChEBI" ID="16356" />
+    <Xref Database="ChEBI" ID="CHEBI:16356" />
   </DataNode>
   <DataNode TextLabel="Apob-lipoprotein" GraphId="e6695" Type="Protein">
     <BiopaxRef>ad4</BiopaxRef>
@@ -78,7 +78,7 @@
   <DataNode TextLabel="Tamoxifen" GraphId="fcf11" Type="Metabolite">
     <BiopaxRef>f1b</BiopaxRef>
     <Graphics CenterX="1388.3333333333321" CenterY="956.7571404519929" Width="95.16666666666674" Height="20.500000000000114" ZOrder="32768" FontSize="12" Valign="Middle" />
-    <Xref Database="ChEBI" ID="41774" />
+    <Xref Database="ChEBI" ID="CHEBI:41774" />
   </DataNode>
   <DataNode TextLabel="ERa" GraphId="fe8e6" Type="Protein">
     <Graphics CenterX="2129.9305132545524" CenterY="1262.9362454881127" Width="90.0" Height="34.586903559329855" ZOrder="32770" FontSize="12" Valign="Middle" ShapeType="Oval" />
@@ -202,7 +202,7 @@
   </DataNode>
   <DataNode TextLabel="cAMP" GraphId="de993" Type="Metabolite">
     <Graphics CenterX="2127.287201177113" CenterY="1150.4037095746753" Width="90.0" Height="25.0" ZOrder="33122" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
-    <Xref Database="ChEBI" ID="17489" />
+    <Xref Database="ChEBI" ID="CHEBI:17489" />
   </DataNode>
   <DataNode TextLabel="PPARα" GraphId="db6f4" Type="Protein">
     <BiopaxRef>bfc</BiopaxRef>
@@ -251,7 +251,7 @@
     <Graphics CenterX="2286.178740031994" CenterY="1133.561135001321" Width="139.16666666666683" Height="35.16666666666675" ZOrder="33146" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
-  <DataNode TextLabel="acadm&#xA;" GraphId="bde9d" Type="GeneProduct">
+  <DataNode TextLabel="acadm&#10;" GraphId="bde9d" Type="GeneProduct">
     <BiopaxRef>bfc</BiopaxRef>
     <Graphics CenterX="1234.3309237942842" CenterY="1073.982792310495" Width="96.65384615384619" Height="28.840080971659845" ZOrder="33148" FontStyle="Italic" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000117054" />
@@ -295,7 +295,7 @@
   </DataNode>
   <DataNode TextLabel="Superoxide radical" GraphId="cfa71" Type="Metabolite">
     <Graphics CenterX="769.9887732028064" CenterY="509.78535252282865" Width="116.51578580149993" Height="24.710012210011882" ZOrder="33198" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18421" />
+    <Xref Database="ChEBI" ID="CHEBI:18421" />
   </DataNode>
   <DataNode TextLabel="SOD2" GraphId="f7531" Type="GeneProduct">
     <Graphics CenterX="890.3958372347289" CenterY="547.62575254064" Width="90.0" Height="25.0" ZOrder="33200" FontSize="12" Valign="Middle" />
@@ -329,7 +329,7 @@
     <Graphics CenterX="2379.501345087506" CenterY="1056.8334557863354" Width="40.49722926512993" Height="30.262765149233537" ZOrder="33214" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000181856" />
   </DataNode>
-  <DataNode TextLabel="Glucocoticoid response elements&#xA;" GraphId="e2ecd">
+  <DataNode TextLabel="Glucocoticoid response elements&#10;" GraphId="e2ecd">
     <Graphics CenterX="1506.0247552625003" CenterY="1051.5409125441824" Width="202.8579545454548" Height="25.0" ZOrder="33216" FontSize="12" Valign="Middle" />
     <Xref Database="Pathway Commons" ID="P04150" />
   </DataNode>
@@ -977,7 +977,7 @@
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f1b">
+    <bp:PublicationXref rdf:id="f1b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22375075</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estrogen receptor alpha interacts with mitochondrial protein HADHB and affects beta-oxidation activity.</bp:TITLE>
@@ -987,12 +987,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Du Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d2a">
+    <bp:PublicationXref rdf:id="d2a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34127848</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PPAR control of metabolism and cardiovascular functions.</bp:TITLE>
@@ -1002,7 +1002,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Butruille L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Staels B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b4d">
+    <bp:PublicationXref rdf:id="b4d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25624346</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Estrogen-related receptor α (ERRα) and ERRγ are essential coordinators of cardiac metabolism and function.</bp:TITLE>
@@ -1017,7 +1017,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Patel VV</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pei L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ad4">
+    <bp:PublicationXref rdf:id="ad4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28095410</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cardiomyocyte Regulation of Systemic Lipid Metabolism by the Apolipoprotein B-Containing Lipoproteins in Drosophila.</bp:TITLE>
@@ -1029,12 +1029,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wang W</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lim HY</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiac muscle cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000746</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">cardiac muscle cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000746</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="be4">
+    <bp:PublicationXref rdf:id="be4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16423895</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Muscle GLUT4 regulation by estrogen receptors ERbeta and ERalpha.</bp:TITLE>
@@ -1045,7 +1045,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Warner M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gustafsson JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b43">
+    <bp:PublicationXref rdf:id="b43">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16709632</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Functions of AMP-activated protein kinase in adipose tissue.</bp:TITLE>
@@ -1055,7 +1055,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Foufelle F</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ferré P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f51">
+    <bp:PublicationXref rdf:id="f51">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26756635</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glucose Transporters in Cardiac Metabolism and Hypertrophy.</bp:TITLE>
@@ -1064,7 +1064,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shao D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tian R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cca">
+    <bp:PublicationXref rdf:id="cca">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">32807225</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The MAPK and AMPK signalings: interplay and implication in targeted cancer therapy.</bp:TITLE>
@@ -1075,7 +1075,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yap J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hu J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ac0">
+    <bp:PublicationXref rdf:id="ac0">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16055512</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PGC-1 upregulation via estrogen receptors: a common mechanism of salutary effects of estrogen and flutamide onheart function after trauma-hemorrhage.</bp:TITLE>
@@ -1089,7 +1089,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bland KI</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chaudry IH</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bfc">
+    <bp:PublicationXref rdf:id="bfc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18664618</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Transcriptional control of energy homeostasis by the estrogen-related receptors.</bp:TITLE>
@@ -1099,4 +1099,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Glutamate biosynthesis superpathway" Data-Source="WikiPathways" Version="WP191_r140777" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Mkutmon, Eweitz, Khanspers]" Last-Modified="20251026050821" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Glutamate biosynthesis superpathway" Data-Source="WikiPathways" Version="WP191_r140777" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Mkutmon, Eweitz, Khanspers]" Last-Modified="20251026050821" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">The utilization of ammonia to synthesize glutamate occurs through two pathways in most microorganisms. In the first pathway, glutamate is synthesized through the reductive amination of -ketoglutarate by glutamate dehydrogenase. Two NADPH-dependent glutamate dehydrogenases exist in S. cerevisiae: Gdh1p and Gdh3p. GDH1 is highly expressed when either ethanol or glucose is used as the carbon source, whereas GDH3 is glucose-repressed and induced only in ethanol. The second route of glutamate biosynthesis involves the combined action of glutamine synthetase (Gln1p) and glutamate synthase (Glt1p). In the first step, glutamate reacts with a molecule of ammonia in a reaction catalyzed by Gln1p to form glutamine. In the second, glutamine reacts with -ketoglutarate via Glt1p to form two molecules of glutamate, resulting in a net gain of one for each glutamate molecule that enters the pathway.
 Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   <BiopaxRef>nsu</BiopaxRef>
@@ -7,43 +7,43 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   <Graphics BoardWidth="620.0" BoardHeight="403.8333333333333" />
   <DataNode TextLabel="NH₃" GraphId="b2fed" Type="Metabolite" GroupRef="ee265">
     <Graphics CenterX="468.0000000000001" CenterY="161.25" Width="38.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28938" />
+    <Xref Database="ChEBI" ID="CHEBI:28938" />
   </DataNode>
   <DataNode TextLabel="isocitrate" GraphId="b33ad" Type="Metabolite">
     <Graphics CenterX="124.66666666666669" CenterY="64.03333333333333" Width="75.33333333333333" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15562" />
+    <Xref Database="ChEBI" ID="CHEBI:15562" />
   </DataNode>
   <DataNode TextLabel="NAD" GraphId="baa06" Type="Metabolite">
     <Graphics CenterX="280.3333333333333" CenterY="332.0" Width="40.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <DataNode TextLabel="NADP" GraphId="c0972" Type="Metabolite" GroupRef="d46d4">
     <Graphics CenterX="436.9999999999999" CenterY="252.03333333333336" Width="51.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="ca31d" Type="Metabolite" GroupRef="b390d">
     <Graphics CenterX="62.60000000000005" CenterY="148.03333333333333" Width="38.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="NH₃" GraphId="ccc29" Type="Metabolite" GroupRef="c81ef">
     <Graphics CenterX="263.99999999999994" CenterY="107.0" Width="38.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28938" />
+    <Xref Database="ChEBI" ID="CHEBI:28938" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="e0889" Type="Metabolite" GroupRef="d46d4">
     <Graphics CenterX="436.9999999999999" CenterY="232.03333333333336" Width="38.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="2-oxoglutarate" GraphId="e8ff9" Type="Metabolite">
     <Graphics CenterX="124.6666666666667" CenterY="220.66666666666666" Width="80.0" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16810" />
+    <Xref Database="ChEBI" ID="CHEBI:16810" />
   </DataNode>
   <DataNode TextLabel="2-oxoglutarate" GraphId="f32ea" Type="Metabolite">
     <Graphics CenterX="550.0" CenterY="150.7" Width="80.0" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16810" />
+    <Xref Database="ChEBI" ID="CHEBI:16810" />
   </DataNode>
   <DataNode TextLabel="NADP" GraphId="f4cec" Type="Metabolite">
     <Graphics CenterX="60.00000000000006" CenterY="100.66666666666667" Width="51.333333333333336" Height="19.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="bc7" Type="Metabolite" GroupRef="c81ef">
     <Graphics CenterX="263.99999999999994" CenterY="88.0" Width="37.333333333333336" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -101,7 +101,7 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="f64ca" Type="Metabolite" GroupRef="e3b77">
     <Graphics CenterX="269.0" CenterY="296.75" Width="28.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="NADPH" GraphId="f79" Type="Metabolite" GroupRef="b390d">
     <Graphics CenterX="62.4666666666667" CenterY="169.36666666666667" Width="47.066666666666606" Height="19.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -122,11 +122,11 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e0a56" Type="Metabolite" GroupRef="ee265">
     <Graphics CenterX="468.0" CenterY="141.75" Width="28.0" Height="20.0" ZOrder="32769" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e7187" Type="Metabolite" GroupRef="b28c0">
     <Graphics CenterX="265.0" CenterY="184.83333333333337" Width="28.0" Height="20.0" ZOrder="32772" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id464d410b">
     <Graphics ConnectorType="Segmented" ZOrder="12288" LineThickness="1.0">
@@ -263,14 +263,14 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
   <Group GroupId="d46d4" GraphId="f5e7e" Style="Group" />
   <InfoBox CenterX="8.333333333333334" CenterY="308.3333333333333" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a52">
+    <bp:PublicationXref rdf:id="a52">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-13</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">superpathway of glutamate biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="nsu">
+    <bp:PublicationXref rdf:id="nsu">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8672488</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Expression and gene disruption analysis of the isocitrate dehydrogenase family in yeast.</bp:TITLE>
@@ -279,16 +279,15 @@ Source: [yeastgenome.org](https://pathway.yeastgenome.org/)</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhao WN</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">McAlister-Henn L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutamic acid/glutamate biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001262</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glutamic acid/glutamate biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001262</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

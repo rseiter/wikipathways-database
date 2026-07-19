@@ -1,20 +1,20 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="17p13.3 (YWHAE) copy number variation" Data-Source="WikiPathways" Version="WP5376_r140825" Author="[Ninagerrekens, AlexanderPico, Fehrhart, Khanspers, Jmillanacosta, Eweitz, Egonw]" Last-Modified="20251029105410" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="17p13.3 (YWHAE) copy number variation" Data-Source="WikiPathways" Version="WP5376_r140825" Author="[Ninagerrekens, AlexanderPico, Fehrhart, Khanspers, Jmillanacosta, Eweitz, Egonw]" Last-Modified="20251029105410" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The 17p13.3 deletion or duplication ranging from chr17:1250000 to chr17:1300000, affects YWHAE gene. The YWHAE gene plays a role in a lot of different processes and is closely related to many diseases. </Comment>
   <Graphics BoardWidth="1595.3333333333321" BoardHeight="826.1904761904755" />
   <DataNode TextLabel="Tyrosine" GraphId="a59fc" Type="Metabolite">
     <Graphics CenterX="238.6067728744041" CenterY="338.51743683041724" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18186" />
+    <Xref Database="ChEBI" ID="CHEBI:18186" />
   </DataNode>
   <DataNode TextLabel="Dopamine" GraphId="aac03" Type="Metabolite">
     <Graphics CenterX="399.0338709677416" CenterY="452.67970011685105" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18243" />
+    <Xref Database="ChEBI" ID="CHEBI:18243" />
   </DataNode>
   <DataNode TextLabel="Noradrenaline" GraphId="b6292" Type="Metabolite">
     <Graphics CenterX="399.0338709677416" CenterY="534.890322580646" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="33569" />
+    <Xref Database="ChEBI" ID="CHEBI:33569" />
   </DataNode>
-  <DataNode TextLabel="Cytoplasmic &#xA;dynein complex" GraphId="b9013" Type="Complex">
+  <DataNode TextLabel="Cytoplasmic &#10;dynein complex" GraphId="b9013" Type="Complex">
     <Graphics CenterX="938.1444114012015" CenterY="291.1576164723971" Width="108.65881742534285" Height="29.574957023982403" ZOrder="32768" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" />
     <Xref Database="BioCyc" ID="GO:0005868" />
   </DataNode>
@@ -31,7 +31,7 @@
     <Graphics CenterX="1215.6589223325527" CenterY="145.9476384708292" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q9GZM8" />
   </DataNode>
-  <DataNode TextLabel="YWHAE&#xA;" GraphId="ce3ca" Type="Protein" GroupRef="a6c47">
+  <DataNode TextLabel="YWHAE&#10;" GraphId="ce3ca" Type="Protein" GroupRef="a6c47">
     <Graphics CenterX="82.27772741045754" CenterY="161.937663215631" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62258" />
   </DataNode>
@@ -62,7 +62,7 @@
   </DataNode>
   <DataNode TextLabel="L-Dopa" GraphId="f996d" Type="Metabolite">
     <Graphics CenterX="399.0338709677416" CenterY="338.51743683041724" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15765" />
+    <Xref Database="ChEBI" ID="CHEBI:15765" />
   </DataNode>
   <DataNode TextLabel="DISC1" GraphId="fa176" Type="Protein">
     <Graphics CenterX="1065.1870129233034" CenterY="208.54028808974684" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -76,7 +76,7 @@
     <Graphics CenterX="1215.6589223325527" CenterY="213.86614181576925" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q14204" />
   </DataNode>
-  <DataNode TextLabel="YWHAE&#xA;" GraphId="c03a9" Type="Protein" GroupRef="eb524">
+  <DataNode TextLabel="YWHAE&#10;" GraphId="c03a9" Type="Protein" GroupRef="eb524">
     <Graphics CenterX="198.06530042129302" CenterY="161.937663215631" Width="90.0" Height="25.0" ZOrder="32771" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62258" />
   </DataNode>
@@ -84,7 +84,7 @@
     <Graphics CenterX="198.065300421293" CenterY="186.937663215631" Width="90.0" Height="25.0" ZOrder="32772" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P61981" />
   </DataNode>
-  <DataNode TextLabel="YWHAE&#xA;" GraphId="d1cfe" Type="Protein" GroupRef="aedf2">
+  <DataNode TextLabel="YWHAE&#10;" GraphId="d1cfe" Type="Protein" GroupRef="aedf2">
     <Graphics CenterX="313.80897190978567" CenterY="163.66681888095357" Width="90.0" Height="25.0" ZOrder="32774" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62258" />
   </DataNode>
@@ -92,7 +92,7 @@
     <Graphics CenterX="313.8089719097857" CenterY="187.3334855476202" Width="90.0" Height="25.0" ZOrder="32775" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q04917" />
   </DataNode>
-  <DataNode TextLabel="YWHAE&#xA;" GraphId="fedc7" Type="Protein" GroupRef="e6788">
+  <DataNode TextLabel="YWHAE&#10;" GraphId="fedc7" Type="Protein" GroupRef="e6788">
     <Graphics CenterX="429.28746749446327" CenterY="164.53139671361487" Width="90.0" Height="25.0" ZOrder="32781" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62258" />
   </DataNode>
@@ -100,7 +100,7 @@
     <Graphics CenterX="429.2874674944632" CenterY="188.1980633802815" Width="90.0" Height="25.0" ZOrder="32782" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P63104" />
   </DataNode>
-  <DataNode TextLabel="YWHAE&#xA;" GraphId="ee2fc" Type="Protein" GroupRef="f1536">
+  <DataNode TextLabel="YWHAE&#10;" GraphId="ee2fc" Type="Protein" GroupRef="f1536">
     <Graphics CenterX="545.6305409118024" CenterY="163.66681888095357" Width="90.0" Height="25.0" ZOrder="32784" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62258" />
   </DataNode>
@@ -460,13 +460,13 @@
   <Label TextLabel="" GraphId="de683">
     <Graphics CenterX="1151.6735785714284" CenterY="664.9122803571411" Width="90.0" Height="25.0" ZOrder="-4" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="promote dynein &#xA;motor function " GraphId="b008e">
+  <Label TextLabel="promote dynein &#10;motor function " GraphId="b008e">
     <Graphics CenterX="1215.6589223325527" CenterY="285.16326356248493" Width="97.97078308519187" Height="32.36404365694693" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend " GraphId="baf01">
     <Graphics CenterX="1106.6666666666654" CenterY="437.1428571428577" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Microtubule mediated &#xA;migration" GraphId="cde6f">
+  <Label TextLabel="Microtubule mediated &#10;migration" GraphId="cde6f">
     <Graphics CenterX="938.1444114011947" CenterY="649.604983040763" Width="159.09175829661024" Height="45.09764522760315" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Monoaminergic terminal " GraphId="fa5cb">
@@ -476,7 +476,7 @@
   <Label TextLabel="GeneProduct" GraphId="fd859">
     <Graphics CenterX="1150.1821223214283" CenterY="481.09488660714186" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" ShapeType="Rectangle" />
   </Label>
-  <Label TextLabel="nuclear movement and migration &#xA;(during neuronal development)" GraphId="feb54">
+  <Label TextLabel="nuclear movement and migration &#10;(during neuronal development)" GraphId="feb54">
     <Graphics CenterX="1215.6589223325527" CenterY="389.3584586545293" Width="188.8739484381357" Height="44.94460463967994" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Metabolite " GraphId="c50fb">
@@ -541,7 +541,7 @@
   <Group GroupId="aedf2" GraphId="f7597" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aa3">
+    <bp:PublicationXref rdf:id="aa3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21195721</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DISC1-binding proteins in neural development, signalling and schizophrenia.</bp:TITLE>
@@ -550,12 +550,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bradshaw NJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Porteous DJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb5">
+    <bp:PublicationXref rdf:id="cb5">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12796778</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">14-3-3epsilon is important for neuronal migration by binding to NUDEL: a molecular explanation for Miller-Dieker syndrome.</bp:TITLE>
@@ -574,7 +574,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hirotsune S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wynshaw-Boris A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e19">
+    <bp:PublicationXref rdf:id="e19">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29103808</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DISC1 Regulates Neurogenesis via Modulating Kinetochore Attachment of Ndel1/Nde1 during Mitosis.</bp:TITLE>
@@ -592,7 +592,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ming GL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhang M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef8">
+    <bp:PublicationXref rdf:id="ef8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24947669</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Phosphorylation dependence and stoichiometry of the complex formed by tyrosine hydroxylase and 14-3-3γ.</bp:TITLE>
@@ -608,12 +608,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Heck AJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Martinez A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Miller-Dieker lissencephaly syndrome</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060469</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Miller-Dieker lissencephaly syndrome</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:0060469</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c28">
+    <bp:PublicationXref rdf:id="c28">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">11274050</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">LIS1 and dynein motor function in neuronal migration and development.</bp:TITLE>
@@ -622,7 +622,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wynshaw-Boris A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gambello MJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c06">
+    <bp:PublicationXref rdf:id="c06">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35456994</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuromelanin in Parkinson's Disease: Tyrosine Hydroxylase and Tyrosinase.</bp:TITLE>
@@ -634,7 +634,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ito S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wakamatsu K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f84">
+    <bp:PublicationXref rdf:id="f84">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">34107979</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YWHAE as an HE4 interacting protein can influence the malignant behaviour of ovarian cancer by regulating the PI3K/AKT and MAPK pathways.</bp:TITLE>
@@ -651,7 +651,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lin B</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cdc">
+    <bp:PublicationXref rdf:id="cdc">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31001932</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YWHAE promotes proliferation, metastasis, and chemoresistance in breast cancer cells.</bp:TITLE>
@@ -664,7 +664,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hou MF</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yuan SF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b3a">
+    <bp:PublicationXref rdf:id="b3a">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35456994</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Neuromelanin in Parkinson's Disease: Tyrosine Hydroxylase and Tyrosinase.</bp:TITLE>
@@ -676,7 +676,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ito S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wakamatsu K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d4b">
+    <bp:PublicationXref rdf:id="d4b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31906250</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">L-DOPA in Parkinson's Disease: Looking at the "False" Neurotransmitters and Their Meaning.</bp:TITLE>
@@ -689,7 +689,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Barrière G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Deurwaerdère P</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e2d">
+    <bp:PublicationXref rdf:id="e2d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">26172220</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Epistatic and gene wide effects in YWHA and aromatic amino hydroxylase genes across ADHD and other common neuropsychiatric disorders: Association with YWHAE.</bp:TITLE>
@@ -701,7 +701,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zayats T</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Haavik J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f41">
+    <bp:PublicationXref rdf:id="f41">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18658164</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Identification of YWHAE, a gene encoding 14-3-3epsilon, as a possible susceptibility gene for schizophrenia.</bp:TITLE>
@@ -721,7 +721,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kaibuchi K</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Iwata N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c60">
+    <bp:PublicationXref rdf:id="c60">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">20688183</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lissencephaly: mechanistic insights from animal models and potential therapeutic strategies.</bp:TITLE>
@@ -732,14 +732,14 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Youn YH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hirotsune S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aba">
+    <bp:PublicationXref rdf:id="aba">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31901078</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
-      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:TITLE>
-      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dd6">
+    <bp:PublicationXref rdf:id="dd6">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35053800</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Responsible Genes for Neuronal Migration in the Chromosome 17p13.3: Beyond Pafah1b1(Lis1), Crk and Ywhae(14-3-3ε).</bp:TITLE>
@@ -750,7 +750,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Robinson L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Toyo-Oka K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6f">
+    <bp:PublicationXref rdf:id="e6f">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">5135722</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Proportional release of norepinephrine and dopamine- -hydroxylase from sympathetic nerves.</bp:TITLE>
@@ -764,4 +764,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

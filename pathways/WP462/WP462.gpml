@@ -1,11 +1,11 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Pantothenate and coenzyme A biosynthesis" Data-Source="WikiPathways" Version="WP462_r140640" Author="[M.Braymer, MaintBot, Ddigles, Egonw, SNorton, Eweitz, AlexanderPico, Khanspers]" Last-Modified="20250924064420" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Pantothenate and coenzyme A biosynthesis" Data-Source="WikiPathways" Version="WP462_r140640" Author="[M.Braymer, MaintBot, Ddigles, Egonw, SNorton, Eweitz, AlexanderPico, Khanspers]" Last-Modified="20250924064420" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Coenzyme A is synthesized from pantothenate, which is made from beta-alanine and pantoate deriving from spermine and 2-keto-iosvalerate, respectively.</Comment>
   <BiopaxRef>e68</BiopaxRef>
   <Graphics BoardWidth="749.2222222222225" BoardHeight="1288.4999999999995" />
   <DataNode TextLabel="2-dehydropantoate" GraphId="b08fb" Type="Metabolite">
     <Graphics CenterX="283.1481481481476" CenterY="223.24074074074082" Width="120.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="11561" />
+    <Xref Database="ChEBI" ID="CHEBI:11561" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="c4028" Type="Metabolite" GroupRef="eecd3">
     <Graphics CenterX="204.18518518518496" CenterY="142.03703703703698" Width="38.333333333333336" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -13,15 +13,15 @@
   </DataNode>
   <DataNode TextLabel="pantothenate" GraphId="cb656" Type="Metabolite">
     <Graphics CenterX="456.33333333333337" CenterY="554.3333333333334" Width="106.33333333333333" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29032" />
+    <Xref Database="ChEBI" ID="CHEBI:29032" />
   </DataNode>
   <DataNode TextLabel="beta-alanine" GraphId="cc34f" Type="Metabolite">
     <Graphics CenterX="638.8888888888891" CenterY="380.0" Width="80.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57966" />
+    <Xref Database="ChEBI" ID="CHEBI:57966" />
   </DataNode>
   <DataNode TextLabel="2-keto-isovalerate" GraphId="d157b" Type="Metabolite">
     <Graphics CenterX="283.1481481481476" CenterY="86.66666666666667" Width="120.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="11851" />
+    <Xref Database="ChEBI" ID="CHEBI:11851" />
   </DataNode>
   <DataNode TextLabel="3-aminopropanal" GraphId="d8aea" Type="Metabolite">
     <Graphics CenterX="638.8888888888891" CenterY="266.6666666666667" Width="100.0" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -29,7 +29,7 @@
   </DataNode>
   <DataNode TextLabel="pantoate" GraphId="df4d6" Type="Metabolite">
     <Graphics CenterX="283.1481481481482" CenterY="344.4907407407405" Width="72.33333333333333" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15980" />
+    <Xref Database="ChEBI" ID="CHEBI:15980" />
   </DataNode>
   <DataNode TextLabel="THF" GraphId="ef2a5" Type="Metabolite">
     <Graphics CenterX="219.51851851851828" CenterY="180.75925925925924" Width="37.333333333333336" Height="20.0" ZOrder="28672" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -54,11 +54,11 @@
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="b5d" Type="Metabolite" GroupRef="c47e7">
     <Graphics CenterX="379.88425925925947" CenterY="490.7685185185189" Width="81.5" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29888" />
+    <Xref Database="ChEBI" ID="CHEBI:29888" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="b89f8" Type="Metabolite" GroupRef="c47e7">
     <Graphics CenterX="379.88425925925947" CenterY="470.7685185185188" Width="44.75" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456215" />
+    <Xref Database="ChEBI" ID="CHEBI:456215" />
   </DataNode>
   <DataNode TextLabel="ALD3" GraphId="bef" Type="GeneProduct" GroupRef="ca195">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="ALD3" />
@@ -67,7 +67,7 @@
   </DataNode>
   <DataNode TextLabel="H₂O₂" GraphId="c5395" Type="Metabolite" GroupRef="cb4b4">
     <Graphics CenterX="566.3888888888891" CenterY="208.0" Width="53.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16240" />
+    <Xref Database="ChEBI" ID="CHEBI:16240" />
   </DataNode>
   <DataNode TextLabel="ALD2" GraphId="c6f" Type="GeneProduct" GroupRef="ca195">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="ALD2" />
@@ -80,11 +80,11 @@
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="ce81a" Type="Metabolite" GroupRef="b8c44">
     <Graphics CenterX="214.30555555555537" CenterY="270.2314814814811" Width="37.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="spermidine" GraphId="d05fa" Type="Metabolite" GroupRef="cb4b4">
     <Graphics CenterX="566.3888888888891" CenterY="228.0" Width="66.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57834" />
+    <Xref Database="ChEBI" ID="CHEBI:57834" />
   </DataNode>
   <DataNode TextLabel="PAN5" GraphId="dd2" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="PAN5" />
@@ -93,7 +93,7 @@
   </DataNode>
   <DataNode TextLabel="NADP+" GraphId="e5c88" Type="Metabolite">
     <Graphics CenterX="221.35185185185162" CenterY="310.9074074074071" Width="57.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="PAN6" GraphId="edc" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="PAN6" />
@@ -102,11 +102,11 @@
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="ef9b1" Type="Metabolite" GroupRef="e9f2f">
     <Graphics CenterX="579.2222222222226" CenterY="168.66666666666666" Width="39.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="f571e" Type="Metabolite" GroupRef="a946d">
     <Graphics CenterX="584.2222222222226" CenterY="314.66666666666663" Width="38.0" Height="20.0" ZOrder="32768" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <DataNode TextLabel="ECM31" GraphId="fc2" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="ECM31" />
@@ -127,19 +127,19 @@
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="bf8d8" Type="Metabolite" GroupRef="c47e7">
     <Graphics CenterX="379.8842592592595" CenterY="510.7685185185188" Width="37.0" Height="20.0" ZOrder="32771" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="pantetheine 4'-phosphate" GraphId="fb3df" Type="Metabolite">
     <Graphics CenterX="458.2314814814815" CenterY="988.4999999999998" Width="150.0" Height="20.0" ZOrder="32804" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61723" />
+    <Xref Database="ChEBI" ID="CHEBI:61723" />
   </DataNode>
   <DataNode TextLabel="4'-phosphopantothenate" GraphId="c4a86" Type="Metabolite">
     <Graphics CenterX="458.2314814814815" CenterY="706.6481481481483" Width="140.0" Height="20.0" ZOrder="32805" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="10986" />
+    <Xref Database="ChEBI" ID="CHEBI:10986" />
   </DataNode>
   <DataNode TextLabel="4'-phospho-N-pantothenoylcysteine" GraphId="c40ea" Type="Metabolite">
     <Graphics CenterX="458.2314814814815" CenterY="864.1666666666665" Width="180.0" Height="20.0" ZOrder="32806" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59458" />
+    <Xref Database="ChEBI" ID="CHEBI:59458" />
   </DataNode>
   <DataNode TextLabel="CAB1" GraphId="a04df" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="YDR531W" />
@@ -162,7 +162,7 @@
   </DataNode>
   <DataNode TextLabel="CMP" GraphId="e2ced" Type="Metabolite" GroupRef="faf5d">
     <Graphics CenterX="379.7222222222219" CenterY="800.5092592592589" Width="54.25925925925935" Height="20.0" ZOrder="32811" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="60377" />
+    <Xref Database="ChEBI" ID="CHEBI:60377" />
   </DataNode>
   <DataNode TextLabel="L-cysteine" GraphId="d089e" Type="Metabolite" GroupRef="f2743">
     <Graphics CenterX="387.2453703703704" CenterY="758.0092592592589" Width="70.0" Height="20.0" ZOrder="32812" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -170,7 +170,7 @@
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="e1720" Type="Metabolite">
     <Graphics CenterX="402.87037037037" CenterY="940.5555555555557" Width="54.25925925925935" Height="20.0" ZOrder="32813" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="eea3a" Type="Metabolite" GroupRef="e2e01">
     <Graphics CenterX="386.2962962962966" CenterY="1018.9814814814815" Width="37.333333333333336" Height="20.0" ZOrder="32814" FontSize="10" Valign="Middle" Color="0000ff" />
@@ -213,7 +213,7 @@
   </DataNode>
   <DataNode TextLabel="CTP" GraphId="e0873" Type="Metabolite" GroupRef="f2743">
     <Graphics CenterX="387.24537037037015" CenterY="738.0092592592589" Width="55.416666666666735" Height="20.0" ZOrder="32823" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="37563" />
+    <Xref Database="ChEBI" ID="CHEBI:37563" />
   </DataNode>
   <DataNode TextLabel="CAB2" GraphId="e72f9" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="YIL083C" />
@@ -222,27 +222,27 @@
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="bc81f" Type="Metabolite" GroupRef="b42e7">
     <Graphics CenterX="389.02777777777754" CenterY="668.8425925925926" Width="37.0" Height="20.0" ZOrder="32825" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="d94a2" Type="Metabolite" GroupRef="faf5d">
     <Graphics CenterX="379.7222222222219" CenterY="820.5092592592588" Width="81.5" Height="20.0" ZOrder="32827" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29888" />
+    <Xref Database="ChEBI" ID="CHEBI:29888" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="b292a" Type="Metabolite">
     <Graphics CenterX="404.4444444444441" CenterY="901.3425925925923" Width="37.0" Height="20.0" ZOrder="32829" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="a6fbe" Type="Metabolite" GroupRef="e2e01">
     <Graphics CenterX="386.2962962962967" CenterY="1038.9814814814818" Width="37.0" Height="20.0" ZOrder="32830" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="cbbd2" Type="Metabolite">
     <Graphics CenterX="385.0925925925923" CenterY="1080.5092592592587" Width="81.5" Height="20.0" ZOrder="32831" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="29888" />
+    <Xref Database="ChEBI" ID="CHEBI:29888" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e4afe" Type="Metabolite" GroupRef="a3a88">
     <Graphics CenterX="393.24074074074065" CenterY="1219.12037037037" Width="37.0" Height="20.0" ZOrder="32832" FontSize="10" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id1ff9a411">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -566,23 +566,22 @@
   <Group GroupId="a946d" GraphId="f4675" Style="Group" />
   <InfoBox CenterX="8.333333333333334" CenterY="441.6666666666667" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">coenzyme A biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001358</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">coenzyme A biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001358</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e68">
+    <bp:PublicationXref rdf:id="e68">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=NIL&amp;object=HOMOCYS-CYS-CONVERT</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">pantothenate and coenzyme A biosynthesis</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Aerobic glycerol catabolism" Data-Source="WikiPathways" Version="WP224_r140634" Author="[M.Braymer, MaintBot, Egonw, Mkutmon, Ariutta, Eweitz, Khanspers]" Last-Modified="20250922081531" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Aerobic glycerol catabolism" Data-Source="WikiPathways" Version="WP224_r140634" Author="[M.Braymer, MaintBot, Egonw, Mkutmon, Ariutta, Eweitz, Khanspers]" Last-Modified="20250922081531" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">Under aerobic conditions, S. cerevisiae is able to utilize glycerol as a sole carbon and energy source. Glycerol degradation is a two-step process; the first step of glycerol phosphorylation occurs in the cytosol, then glycerol-3-phosphate enters the mitochondrion where the second step of conversion to dihydroxyacetone is catalyzed. Dihydroxyacetone is then returned to the cytosol where it enters into either glycolysis or gluconeogenesis. The genes encoding the enzymes catalyzing glycerol catabolism, GUT1 and GUT2, are carbon source regulated; gene expression is repressed when cells are grown on fermentable carbon sources such as glucose and up-regulated on non-fermentable carbon sources such as glycerol or ethanol. 
 
 Description source: [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
@@ -11,7 +11,7 @@ Description source: [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="ubiquinol-6" GraphId="ab4" Type="Metabolite">
     <Graphics CenterX="456.20944972630355" CenterY="158.50734658599833" Width="77.58110054739291" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="52970" />
+    <Xref Database="ChEBI" ID="CHEBI:52970" />
   </DataNode>
   <DataNode TextLabel="GUT1" GraphId="bdd" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="GUT1" />
@@ -33,7 +33,7 @@ Description source: [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="glycerone phosphate" GraphId="caf7b" Type="Metabolite">
     <Graphics CenterX="551.5723287805686" CenterY="118.33522026033015" Width="128.85534243886286" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57642" />
+    <Xref Database="ChEBI" ID="CHEBI:57642" />
   </DataNode>
   <DataNode TextLabel="Glycolysis" GraphId="cfb8a" Type="Pathway" GroupRef="be976">
     <Graphics CenterX="768.0" CenterY="134.0" Width="90.0" Height="20.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
@@ -45,15 +45,15 @@ Description source: [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="glycerol-3-phosphate" GraphId="e5ab6" Type="Metabolite">
     <Graphics CenterX="285.01641461929614" CenterY="118.33522026033015" Width="127.96717076140771" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57597" />
+    <Xref Database="ChEBI" ID="CHEBI:57597" />
   </DataNode>
   <DataNode TextLabel="ubiquinone-6" GraphId="f5a" Type="Metabolite">
     <Graphics CenterX="369.45354364736386" CenterY="158.6430423509076" Width="82.90708729472772" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="52971" />
+    <Xref Database="ChEBI" ID="CHEBI:52971" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e492b" Type="Metabolite" GroupRef="db9af">
     <Graphics CenterX="187.62686567164204" CenterY="183.179104477612" Width="39.333333333333336" Height="20.0" ZOrder="32773" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id66225f2f">
     <Graphics ZOrder="12288" LineStyle="Broken" LineThickness="1.0">
@@ -124,18 +124,17 @@ Description source: [YeastPathways](https://pathway.yeastgenome.org/).</Comment>
   <Group GroupId="db9af" GraphId="f7d22" Style="Group" />
   <InfoBox CenterX="8.333333333333334" CenterY="28.333333333333332" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c91">
+    <bp:PublicationXref rdf:id="c91">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=AERO-GLYCEROL-CAT-PWY</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">glycerol degradation</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

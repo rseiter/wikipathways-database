@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Clear cell renal cell carcinoma pathways" Data-Source="WikiPathways" Version="WP4018_r142395" Author="[AlexanderPico, Khanspers, Egonw, Eweitz]" Last-Modified="20260204011754" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Clear cell renal cell carcinoma pathways" Data-Source="WikiPathways" Version="WP4018_r142395" Author="[AlexanderPico, Khanspers, Egonw, Eweitz]" Last-Modified="20260204011754" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Inactivation of VHL due to mutation or DNA methylation is an early event in ccRCC that leads to accumulation of the transcription factor HIF-α, which dimerizes with HIF-β and translocates to the nucleus. The resulting HIF-α–HIF-β-induced up-regulation of downstream genes promotes cell proliferation, glucose uptake, glycolysis, and angiogenesis. 
 
 Mutations in chromatin remodelers and histone modifiers including PBRM1, SETD2, BAP1 and KDM5C lead to global abnormal gene expression patterns, and deficiency in DNA repair, which contributes to genomic instability. 
@@ -29,7 +29,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
   <DataNode TextLabel="PT-2385" GraphId="a9264" Type="Metabolite" GroupRef="eb9dd">
     <BiopaxRef>b23</BiopaxRef>
     <Graphics CenterX="92.02941176470586" CenterY="313.8235294117647" Width="70.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="233314" />
+    <Xref Database="ChEBI" ID="CHEBI:233314" />
   </DataNode>
   <DataNode TextLabel="EFCAB3" GraphId="a97e6" Type="GeneProduct" GroupRef="fcb03">
     <Graphics CenterX="749.9085117918117" CenterY="459.4860395771216" Width="60.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -182,22 +182,22 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
     <Xref Database="Ensembl" ID="ENSG00000143437" />
   </DataNode>
   <DataNode TextLabel="PBRM1" GraphId="f8e16" Type="GeneProduct" GroupRef="eedb6">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="272.129207886762" CenterY="963.6980039737319" Width="70.0" Height="20.0" ZOrder="32820" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000163939" />
   </DataNode>
   <DataNode TextLabel="SETD2" GraphId="d00eb" Type="GeneProduct" GroupRef="dea19">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="272.4731449501429" CenterY="805.2997057499174" Width="70.0" Height="20.0" ZOrder="32823" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000181555" />
   </DataNode>
   <DataNode TextLabel="BAP1" GraphId="bdb1e" Type="GeneProduct" GroupRef="eedb6">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="271.54693805733285" CenterY="987.1105104699471" Width="70.0" Height="20.0" ZOrder="32826" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000163930" />
   </DataNode>
   <DataNode TextLabel="KDM5C" GraphId="c94cb" Type="GeneProduct" GroupRef="dea19">
-    <Comment></Comment>
+    <Comment />
     <Graphics CenterX="272.4731449501429" CenterY="829.2997057499172" Width="70.0" Height="20.0" ZOrder="32829" FontSize="12" Valign="Middle" />
     <Xref Database="Ensembl" ID="ENSG00000126012" />
   </DataNode>
@@ -904,7 +904,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
   <Label TextLabel="Activation of PI3K-mTOR pathway" GraphId="d6e66">
     <Graphics CenterX="348.23895582329806" CenterY="27.879518072289272" Width="266.1887550200802" Height="25.0" ZOrder="32851" FillColor="ffffff" FontWeight="Bold" FontSize="14" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cell migration&#xA;and invasion" GraphId="f0c81" GroupRef="d0a61">
+  <Label TextLabel="Cell migration&#10;and invasion" GraphId="f0c81" GroupRef="d0a61">
     <Graphics CenterX="678.3487394957982" CenterY="247.4382624017352" Width="99.0" Height="32.5" ZOrder="32868" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" LineThickness="0.5" />
   </Label>
   <Label TextLabel="Activating mutation" GraphId="f1d02" GroupRef="babc0">
@@ -922,7 +922,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
   <Label TextLabel="Interrupted interaction" GraphId="dc0c0" GroupRef="babc0">
     <Graphics CenterX="1297.0933857413938" CenterY="153.16040932502008" Width="148.27188940092165" Height="28.214285714285722" ZOrder="32963" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Genomic instability and aneuploidy&#xA;Deficiency of DNA mismatch repair system" GraphId="efb72">
+  <Label TextLabel="Genomic instability and aneuploidy&#10;Deficiency of DNA mismatch repair system" GraphId="efb72">
     <Graphics CenterX="594.3552453239354" CenterY="895.1899566278112" Width="260.7012740580119" Height="37.85538086202427" ZOrder="32967" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Shape GraphId="a4df6" GroupRef="babc0">
@@ -988,19 +988,19 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
   <Group GroupId="dea19" GraphId="fe3c7" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ec4">
+    <bp:PublicationXref rdf:id="ec4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23792563</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Comprehensive molecular characterization of clear cell renal cell carcinoma.</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Nature</bp:SOURCE>
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2013</bp:YEAR>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">kidney proximal convoluted tubule epithelial cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:1000838</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">kidney proximal convoluted tubule epithelial cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:1000838</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d25">
+    <bp:PublicationXref rdf:id="d25">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28329682</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The SWI/SNF Protein PBRM1 Restrains VHL-Loss-Driven Clear Cell Renal Cell Carcinoma.</bp:TITLE>
@@ -1032,7 +1032,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cheng EH</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hsieh JJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d06">
+    <bp:PublicationXref rdf:id="d06">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24058770</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PKM2, STAT3 and HIF-1α: The Warburg's vicious circle.</bp:TITLE>
@@ -1041,7 +1041,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Demaria M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Poli V</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aed">
+    <bp:PublicationXref rdf:id="aed">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27694978</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Precision medicine from the renal cancer genome.</bp:TITLE>
@@ -1050,7 +1050,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Riazalhosseini Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lathrop M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="be8">
+    <bp:PublicationXref rdf:id="be8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22306293</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pyruvate kinase M2 regulates gene transcription by acting as a protein kinase.</bp:TITLE>
@@ -1062,12 +1062,12 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu X</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu ZR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c39">
+    <bp:PublicationXref rdf:id="c39">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25514926</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PhosphoSitePlus, 2014: mutations, PTMs and recalibrations.</bp:TITLE>
@@ -1080,17 +1080,17 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Latham V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Skrzypek E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">kidney cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:1000497</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">kidney cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:1000497</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">renal clear cell carcinoma</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4467</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">renal clear cell carcinoma</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:4467</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ce4">
+    <bp:PublicationXref rdf:id="ce4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24979721</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Functional genomics identifies novel genes essential for clear cell renal cell carcinoma tumor cell proliferation and migration.</bp:TITLE>
@@ -1109,7 +1109,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tun HW</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Copland JA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b23">
+    <bp:PublicationXref rdf:id="b23">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">40677703</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Advances in immunotherapy and targeted therapy for advanced clear-cell renal cell carcinoma: current strategies and future directions.</bp:TITLE>
@@ -1122,7 +1122,7 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Peng L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ma J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a50">
+    <bp:PublicationXref rdf:id="a50">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">21613227</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MicroRNA-21 orchestrates high glucose-induced signals to TOR complex 1, resulting in renal cell pathology in diabetes.</bp:TITLE>
@@ -1138,4 +1138,3 @@ Phosphorylation sites were added based on information from PhosphoSitePlus (R), 
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

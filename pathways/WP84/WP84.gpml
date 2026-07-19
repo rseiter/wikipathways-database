@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="NAD biosynthesis from 2-amino-3-carboxymuconate semialdehyde" Data-Source="WikiPathways" Version="WP84_r140566" Author="[M.Braymer, MaintBot, Egonw, Ddigles, Eweitz, Khanspers]" Last-Modified="20250914073627" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="NAD biosynthesis from 2-amino-3-carboxymuconate semialdehyde" Data-Source="WikiPathways" Version="WP84_r140566" Author="[M.Braymer, MaintBot, Egonw, Ddigles, Eweitz, Khanspers]" Last-Modified="20250914073627" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">This is the later portion of the pathway used in eukaryotes for de novo biosynthesis of NAD, which starts with the amino acid L-tryptophan.
 
 Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
@@ -7,7 +7,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   <Graphics BoardWidth="906.0" BoardHeight="481.0" />
   <DataNode TextLabel="H⁺" GraphId="aac27" Type="Metabolite">
     <Graphics CenterX="588.5" CenterY="451.0" Width="33.0" Height="0.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="ab6" Type="Metabolite" GroupRef="ee070">
     <Graphics CenterX="671.0" CenterY="348.66666666666663" Width="37.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -15,15 +15,15 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="nicotinate adenine dinucleotide" GraphId="abb96" Type="Metabolite">
     <Graphics CenterX="468.5" CenterY="278.0" Width="185.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58437" />
+    <Xref Database="ChEBI" ID="CHEBI:58437" />
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="abf" Type="Metabolite" GroupRef="c2fc0">
     <Graphics CenterX="245.41666666666663" CenterY="336.33333333333337" Width="80.83333333333326" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="CAS" ID="2466-09-3" />
   </DataNode>
-  <DataNode TextLabel="2-amino-3-carboxymuconate-6-semialdehyde&#x9;" GraphId="acbc8" Type="Metabolite">
+  <DataNode TextLabel="2-amino-3-carboxymuconate-6-semialdehyde&#09;" GraphId="acbc8" Type="Metabolite">
     <Graphics CenterX="496.5" CenterY="87.0" Width="259.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="994" />
+    <Xref Database="ChEBI" ID="CHEBI:994" />
   </DataNode>
   <DataNode TextLabel="NMA2" GraphId="ad2" Type="GeneProduct" GroupRef="d55b0">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="NMA2" />
@@ -38,7 +38,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
     <Graphics CenterX="791.0" CenterY="87.0" Width="90.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="HMDB" ID="HMDB00232" />
   </DataNode>
-  <DataNode TextLabel="L-tryptophan degradation to &#xA;2-amino-3-carboxymuconate semialdehyde" GraphId="c435e" Type="Pathway">
+  <DataNode TextLabel="L-tryptophan degradation to &#10;2-amino-3-carboxymuconate semialdehyde" GraphId="c435e" Type="Pathway">
     <Graphics CenterX="173.5" CenterY="86.5" Width="277.0" Height="41.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="None" Color="14961e" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -49,11 +49,11 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="ca68d" Type="Metabolite">
     <Graphics CenterX="694.875" CenterY="136.75" Width="47.75" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="ce978" Type="Metabolite" GroupRef="c2fc0">
     <Graphics CenterX="244.0" CenterY="403.5" Width="44.0" Height="21.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="456215" />
+    <Xref Database="ChEBI" ID="CHEBI:456215" />
   </DataNode>
   <DataNode TextLabel="QNS1" GraphId="e48" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="QNS1" />
@@ -62,7 +62,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="ed09d" Type="Metabolite" GroupRef="c2fc0">
     <Graphics CenterX="244.875" CenterY="380.75" Width="47.75" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="L-glutamine" GraphId="ef5" Type="Metabolite" GroupRef="b0a2b">
     <Graphics CenterX="345.16666666666663" CenterY="335.33333333333337" Width="70.33333333333331" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -74,7 +74,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="f3bcd" Type="Metabolite">
     <Graphics CenterX="198.5" CenterY="278.0" Width="55.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="fde" Type="Metabolite" GroupRef="b0a2b">
     <Graphics CenterX="342.6666666666667" CenterY="355.33333333333337" Width="37.333333333333336" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -82,11 +82,11 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="β-nicotinate D-ribonucleotide" GraphId="ff53a" Type="Metabolite">
     <Graphics CenterX="791.0" CenterY="278.0" Width="170.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57502" />
+    <Xref Database="ChEBI" ID="CHEBI:57502" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="ec253" Type="Metabolite" GroupRef="b0a2b">
     <Graphics CenterX="342.6666666666667" CenterY="377.33333333333337" Width="37.333333333333336" Height="20.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="diphosphate" GraphId="ec1dc" Type="Metabolite">
     <Graphics CenterX="581.4166666666666" CenterY="324.33333333333337" Width="80.83333333333326" Height="20.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -94,7 +94,7 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="dd535" Type="Metabolite" GroupRef="ee070">
     <Graphics CenterX="670.875" CenterY="325.75" Width="47.75" Height="20.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id200f8546">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -200,23 +200,22 @@ Description from [yeastgenome.org](https://pathway.yeastgenome.org/).</Comment>
   <Group GroupId="b0a2b" GraphId="e4c5a" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="1.6666666666666667" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aad">
+    <bp:PublicationXref rdf:id="aad">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY-5653</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NAD biosynthesis from 2-amino-3-carboxymuconate semialdehyde</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NAD biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000219</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">NAD biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000219</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

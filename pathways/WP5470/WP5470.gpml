@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Effect of omega-3 PUFA on Huntington's disease pathways" Data-Source="WikiPathways" Version="WP5470_r141613" Author="[KimberleyBijl, Eweitz, Egonw, Ddigles]" Last-Modified="20251120024911" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Effect of omega-3 PUFA on Huntington's disease pathways" Data-Source="WikiPathways" Version="WP5470_r141613" Author="[KimberleyBijl, Eweitz, Egonw, Ddigles]" Last-Modified="20251120024911" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">These are pathways connected to both the wildtype huntingtin (HTT) gene and the mutated huntingtin (mHTT) gene related to neurodegeneration, apoptosis, cholesterol and GABA synthesis and its relation to Omega-3 polyunsaturated fatty acids. 
 The ERK pathway is implicated in Huntington's disease. The ligands BDNF, EGF, and Glu bind to their respective receptors (TrkB, EGFR, mGluR) and start a signal transduction pathway starting with RAS and RAF1, which leads to the stimulation of MEK then ERK. ERK promotes function of MSK1 (a downstream kinase), ElK1 and CREB (transcription factors), and caspases 3/7 (apoptotic molecules). These downstream targets are implicated in producing the effects of Huntington's disease at the cellular level. This pathway is based on Figure 1 from Bodai et al.
 
@@ -104,7 +104,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="PS" GraphId="f3617" Type="Metabolite">
     <Graphics CenterX="729.1865292095652" CenterY="860.2179407974835" Width="59.358037295423834" Height="15.520903293613172" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18303" />
+    <Xref Database="ChEBI" ID="CHEBI:18303" />
   </DataNode>
   <DataNode TextLabel="Rapamycin " GraphId="fc0d1" Type="Metabolite">
     <Graphics CenterX="1408.76678641655" CenterY="619.9067590621739" Width="80.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -112,7 +112,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Glutamate" GraphId="ff40d" Type="Metabolite">
     <Graphics CenterX="972.8297671244238" CenterY="316.8643739149228" Width="60.0" Height="20.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="14321" />
+    <Xref Database="ChEBI" ID="CHEBI:14321" />
   </DataNode>
   <DataNode TextLabel="RAF1" GraphId="f9846" Type="GeneProduct">
     <Graphics CenterX="972.8297671244238" CenterY="426.86437391492245" Width="60.0" Height="20.0" ZOrder="32772" FontSize="12" Valign="Middle" />
@@ -204,11 +204,11 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="EPA" GraphId="edfda" Type="Metabolite">
     <Graphics CenterX="668.5194141954654" CenterY="385.9541450807291" Width="60.0" Height="20.0" ZOrder="32818" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28364" />
+    <Xref Database="ChEBI" ID="CHEBI:28364" />
   </DataNode>
   <DataNode TextLabel="DPA" GraphId="fb0e4" Type="Metabolite">
     <Graphics CenterX="669.5742665161406" CenterY="351.88264361079064" Width="60.0" Height="20.0" ZOrder="32820" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61204" />
+    <Xref Database="ChEBI" ID="CHEBI:61204" />
   </DataNode>
   <DataNode TextLabel="NF-κB" GraphId="a12c9" Type="Protein">
     <Comment>mutant Huntingtin</Comment>
@@ -229,11 +229,11 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Glutamate" GraphId="d9cd5" Type="Metabolite">
     <Graphics CenterX="395.0210749163612" CenterY="848.1393464136469" Width="60.0" Height="20.0" ZOrder="32842" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="14321" />
+    <Xref Database="ChEBI" ID="CHEBI:14321" />
   </DataNode>
   <DataNode TextLabel="Glutamine" GraphId="da3d9" Type="Metabolite">
     <Graphics CenterX="395.0210749163612" CenterY="803.58046362117" Width="60.0" Height="20.0" ZOrder="32844" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="18050" />
+    <Xref Database="ChEBI" ID="CHEBI:18050" />
   </DataNode>
   <DataNode TextLabel="Cl⁻" GraphId="ce1df" Type="Metabolite">
     <Graphics CenterX="407.6011543279554" CenterY="493.78439208985174" Width="60.0" Height="20.0" ZOrder="32846" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -315,7 +315,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="GABA" GraphId="d0099" Type="Metabolite">
     <Graphics CenterX="395.0210749163612" CenterY="898.1393464136469" Width="60.0" Height="20.0" ZOrder="32898" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16865" />
+    <Xref Database="ChEBI" ID="CHEBI:16865" />
   </DataNode>
   <DataNode TextLabel="Cl⁻" GraphId="cddf2" Type="Metabolite">
     <Graphics CenterX="305.5013868527374" CenterY="951.0063013652583" Width="60.0" Height="20.0" ZOrder="32916" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -598,7 +598,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="EPA" GraphId="e317f" Type="Metabolite">
     <Graphics CenterX="946.9340303980827" CenterY="855.1593751955725" Width="60.0" Height="20.0" ZOrder="32997" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28364" />
+    <Xref Database="ChEBI" ID="CHEBI:28364" />
   </DataNode>
   <DataNode TextLabel="PTEN" GraphId="c2078" Type="GeneProduct">
     <Graphics CenterX="850.044898857802" CenterY="839.5160070147818" Width="60.0" Height="20.0" ZOrder="32998" FontSize="12" Valign="Middle" />
@@ -621,7 +621,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="EPA" GraphId="d58c7" Type="Metabolite">
     <Graphics CenterX="1739.8823873419822" CenterY="573.2903080924624" Width="60.0" Height="20.0" ZOrder="33004" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28364" />
+    <Xref Database="ChEBI" ID="CHEBI:28364" />
   </DataNode>
   <DataNode TextLabel="AKT1" GraphId="f8782" Type="GeneProduct" GroupRef="accdb">
     <Graphics CenterX="561.5819133609427" CenterY="1077.0075958151344" Width="60.0" Height="20.0" ZOrder="33006" FontSize="12" Valign="Middle" />
@@ -677,7 +677,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Cholesterol" GraphId="c0c36" Type="Metabolite">
     <Graphics CenterX="1727.5359211579403" CenterY="709.5085837448349" Width="80.0" Height="20.0" ZOrder="33058" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16113" />
+    <Xref Database="ChEBI" ID="CHEBI:16113" />
   </DataNode>
   <DataNode TextLabel="SREBF2" GraphId="f43d0" Type="Protein">
     <Graphics CenterX="1706.1777880504635" CenterY="898.1797307886579" Width="60.0" Height="20.0" ZOrder="33059" FontSize="12" Valign="Middle" />
@@ -689,7 +689,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="24S-HC" GraphId="bbb2b" Type="Metabolite">
     <Graphics CenterX="2084.125120980172" CenterY="867.3389860529674" Width="74.32853176607244" Height="19.85871463028184" ZOrder="33061" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="34310" />
+    <Xref Database="ChEBI" ID="CHEBI:34310" />
   </DataNode>
   <DataNode TextLabel="ABCG4" GraphId="fec59" Type="GeneProduct" GroupRef="ef810">
     <Graphics CenterX="1993.6213537282358" CenterY="838.3209799804267" Width="60.0" Height="20.0" ZOrder="33062" FontSize="12" Valign="Middle" />
@@ -721,7 +721,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Cholesterol" GraphId="beb1b" Type="Metabolite">
     <Graphics CenterX="2084.1292471274182" CenterY="680.4675450558918" Width="80.0" Height="20.0" ZOrder="33071" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16113" />
+    <Xref Database="ChEBI" ID="CHEBI:16113" />
   </DataNode>
   <DataNode TextLabel="mHTT" GraphId="f6f9e" Type="GeneProduct">
     <Graphics CenterX="2168.7616155801234" CenterY="610.3449238280473" Width="60.0" Height="20.0" ZOrder="33072" FontSize="12" Valign="Middle" />
@@ -737,15 +737,15 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   </DataNode>
   <DataNode TextLabel="Cholesterol" GraphId="a3d5e" Type="Metabolite" GroupRef="a7886">
     <Graphics CenterX="1755.0727429576182" CenterY="1063.9931872605423" Width="80.0" Height="20.0" ZOrder="33075" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16113" />
+    <Xref Database="ChEBI" ID="CHEBI:16113" />
   </DataNode>
   <DataNode TextLabel="24S-HC" GraphId="c2184" Type="Metabolite" GroupRef="a7886">
     <Graphics CenterX="1832.2370088406544" CenterY="1063.9931872605425" Width="74.32853176607244" Height="19.85871463028184" ZOrder="33076" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="34310" />
+    <Xref Database="ChEBI" ID="CHEBI:34310" />
   </DataNode>
   <DataNode TextLabel="Cholesterol" GraphId="c510d" Type="Metabolite">
     <Graphics CenterX="1935.057939061372" CenterY="917.5873851884651" Width="70.0" Height="17.679558011049696" ZOrder="33077" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16113" />
+    <Xref Database="ChEBI" ID="CHEBI:16113" />
   </DataNode>
   <DataNode TextLabel="PGC1a" GraphId="ab057" Type="Protein">
     <Graphics CenterX="1922.9249879121237" CenterY="1207.988780491319" Width="60.0" Height="20.0" ZOrder="33078" FontSize="12" Valign="Middle" />
@@ -2106,13 +2106,13 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   <Label TextLabel="Legend" GraphId="fcb26">
     <Graphics CenterX="1979.877" CenterY="46.58385093167702" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontWeight="Bold" FontSize="20" Valign="Middle" />
   </Label>
-  <Label TextLabel="Transcription &#xA;factors" GraphId="be70f">
+  <Label TextLabel="Transcription &#10;factors" GraphId="be70f">
     <Graphics CenterX="955.3297671244238" CenterY="726.8643739149227" Width="100.0" Height="30.0" ZOrder="28674" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Apoptotic &#xA;molecules" GraphId="eff52">
+  <Label TextLabel="Apoptotic &#10;molecules" GraphId="eff52">
     <Graphics CenterX="1050.8297671244231" CenterY="726.8643739149227" Width="100.0" Height="30.0" ZOrder="28676" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Downstream&#xA;kinases" GraphId="da579">
+  <Label TextLabel="Downstream&#10;kinases" GraphId="da579">
     <Graphics CenterX="859.8297671244254" CenterY="726.8643739149227" Width="100.0" Height="30.0" ZOrder="28678" FillColor="ffffff" FontWeight="Bold" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Chloride efflux" GraphId="ef9e5">
@@ -2243,7 +2243,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
   <Group GroupId="c6a0d" GraphId="fde14" Style="Complex" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c16">
+    <bp:PublicationXref rdf:id="c16">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">19262167</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntingtin associated protein 1 and its functions.</bp:TITLE>
@@ -2252,17 +2252,17 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wu LL</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zhou XF</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntington's disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:12858</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntington's disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:12858</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a02">
+    <bp:PublicationXref rdf:id="a02">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22334892</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A novel target for Huntington's disease: ERK at the crossroads of signaling. The ERK signaling pathway is implicated in Huntington's disease and its upregulation ameliorates pathology.</bp:TITLE>
@@ -2276,12 +2276,12 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Bodai L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Marsh JL</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oligodendrocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000128</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">oligodendrocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000128</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c09">
+    <bp:PublicationXref rdf:id="c09">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12881722</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntingtin interacts with REST/NRSF to modulate the transcription of NRSE-controlled neuronal genes.</bp:TITLE>
@@ -2300,27 +2300,27 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rigamonti D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cattaneo E</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">astrocyte</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000127</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">astrocyte</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000127</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntington disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000017</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Huntington disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000017</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f44">
+    <bp:PublicationXref rdf:id="f44">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">24525128</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Study of cholesterol metabolism in Huntington's disease.</bp:TITLE>
@@ -2329,7 +2329,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Leoni V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Caccia C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fcb">
+    <bp:PublicationXref rdf:id="fcb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">35740453</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular Pathophysiological Mechanisms in Huntington's Disease.</bp:TITLE>
@@ -2342,7 +2342,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2022</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jurcau A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="aa9">
+    <bp:PublicationXref rdf:id="aa9">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30518638</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Insights into GABA(A)ergic system alteration in Huntington's disease.</bp:TITLE>
@@ -2352,7 +2352,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chang YG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chern Y</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dd2">
+    <bp:PublicationXref rdf:id="dd2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27559163</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mutant Huntingtin Impairs BDNF Release from Astrocytes by Disrupting Conversion of Rab3a-GTP into Rab3a-GDP.</bp:TITLE>
@@ -2363,7 +2363,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Li XJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Li S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f00">
+    <bp:PublicationXref rdf:id="f00">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23949221</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Defining the role of the Bcl-2 family proteins in Huntington's disease.</bp:TITLE>
@@ -2375,7 +2375,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Silani V</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ciammola A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf4">
+    <bp:PublicationXref rdf:id="cf4">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">25954194</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Long-chain omega-3 fatty acids and the brain: a review of the independent and shared effects of EPA, DPA and DHA.</bp:TITLE>
@@ -2383,7 +2383,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2015</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dyall SC</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b7b">
+    <bp:PublicationXref rdf:id="b7b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PMC8066966</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The Effect of Omega-3 Fatty Acids on Thromboxane, Brain-Derived Neurotrophic Factor, Homocysteine, and Vitamin D in Depressive Children and Adolescents: Randomized Controlled Trial</bp:TITLE>
@@ -2398,7 +2398,7 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Zdenka Ďuračková</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jana Trebatická</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="fa7">
+    <bp:PublicationXref rdf:id="fa7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">29990625</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Targeting mTORs by omega-3 fatty acids: A possible novel therapeutic strategy for neurodegeneration?</bp:TITLE>
@@ -2419,4 +2419,3 @@ Proteins on this pathway have targeted assays available via the [CPTAC Assay Por
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

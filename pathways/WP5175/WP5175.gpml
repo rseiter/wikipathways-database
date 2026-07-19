@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Disorders in ketone body synthesis" Data-Source="WikiPathways" Version="WP5175_r140669" Author="[SamDrabbe, AmauryPelzer, DeSl, Egonw, Larsgw, Eweitz]" Last-Modified="20250930190622" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Disorders in ketone body synthesis" Data-Source="WikiPathways" Version="WP5175_r140669" Author="[SamDrabbe, AmauryPelzer, DeSl, Egonw, Larsgw, Eweitz]" Last-Modified="20250930190622" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Ketone bodies, acetoacetate and (beta)3-hydroxybutyric acid, are produced in times of hunger/starvation. The compounds are water-soluble (and also include the spontaneous breakdown product of acetoacetate, acetone). All ketone bodies are by-products when fatty acids are broken down for energy in the liver and kidneys, and used as energy source for the heart and brain.
 
 Ketogenesis can be impeded by inborn errors of metabolism such as Methylacetoacetyl-CoA thiolase deficiency, 3-hydroxy-3-methylglutaryl-CoA synthase deficiency and 3-hydroxy-3-methylglutaryl-CoA lyase deficiency. 
@@ -50,9 +50,9 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
   <DataNode TextLabel="3-hydroxybutyric acid" GraphId="e1ddc" Type="Metabolite">
     <Comment>aka 3HB [PMID:14769483]</Comment>
     <Graphics CenterX="688.6598639455794" CenterY="546.7823129251707" Width="139.0" Height="25.0" ZOrder="32892" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="20067" />
+    <Xref Database="ChEBI" ID="CHEBI:20067" />
   </DataNode>
-  <DataNode TextLabel="Tricarboxylic&#xA;acid cycle" GraphId="b63b3" Type="Pathway">
+  <DataNode TextLabel="Tricarboxylic&#10;acid cycle" GraphId="b63b3" Type="Pathway">
     <Graphics CenterX="128.59607793734784" CenterY="335.76688082640527" Width="101.99999999999989" Height="40.0" ZOrder="32894" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP78" />
   </DataNode>
@@ -101,7 +101,7 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
     <Graphics CenterX="328.7339716285786" CenterY="430.1528513401733" Width="252.0" Height="25.0" ZOrder="32918" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:11814" />
   </DataNode>
-  <DataNode TextLabel="Mitochondrial long chain &#xA;fatty acid beta-oxidation" GraphId="b7a4a" Type="Pathway">
+  <DataNode TextLabel="Mitochondrial long chain &#10;fatty acid beta-oxidation" GraphId="b7a4a" Type="Pathway">
     <Comment>[PMID:14769483]</Comment>
     <Graphics CenterX="190.98299319728164" CenterY="147.98464542094203" Width="170.0" Height="40.0" ZOrder="32920" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP368" />
@@ -126,7 +126,7 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
     <Graphics CenterX="598.1598639455784" CenterY="665.2823129251709" Width="127.66666666666652" Height="25.0" ZOrder="32933" FillColor="Transparent" FontSize="12" Valign="Middle" Color="0000ff" />
     <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
-  <DataNode TextLabel="Leucine, isoleucine and &#xA;valine metabolism" GraphId="c9888" Type="Pathway">
+  <DataNode TextLabel="Leucine, isoleucine and &#10;valine metabolism" GraphId="c9888" Type="Pathway">
     <Graphics CenterX="817.421407582997" CenterY="430.1528513401732" Width="160.0" Height="40.0" ZOrder="32937" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP4686" />
   </DataNode>
@@ -427,19 +427,19 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
       <Point X="1097.0597019687543" Y="313.8174177031247" ArrowHead="mim-catalysis" />
     </Graphics>
   </GraphicalLine>
-  <Label TextLabel="Connection to &#xA;pathway" GraphId="bb9ef">
+  <Label TextLabel="Connection to &#10;pathway" GraphId="bb9ef">
     <Graphics CenterX="1174.0" CenterY="388.75" Width="90.0" Height="28.5" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Cytosol " GraphId="e3694">
     <Graphics CenterX="683.1156462584997" CenterY="74.08503401360537" Width="90.0" Height="25.0" ZOrder="32878" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="3-Hydroxy-3-methylglutaryl-CoA &#xA;lyase deficiency" GraphId="d0958" Href="https://www.omim.org/entry/246450">
+  <Label TextLabel="3-Hydroxy-3-methylglutaryl-CoA &#10;lyase deficiency" GraphId="d0958" Href="https://www.omim.org/entry/246450">
     <Graphics CenterX="645.9940424743792" CenterY="474.3195544423459" Width="255.44897959184317" Height="40.0" ZOrder="32880" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="3-Hydroxy-3- methylglutaryl-CoA &#xA;synthase deficiency" GraphId="f73a9" Href="https://www.omim.org/entry/605911">
+  <Label TextLabel="3-Hydroxy-3- methylglutaryl-CoA &#10;synthase deficiency" GraphId="f73a9" Href="https://www.omim.org/entry/605911">
     <Graphics CenterX="667.6016483516464" CenterY="383.90744595158736" Width="255.8231292517088" Height="40.0" ZOrder="32882" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
-  <Label TextLabel="Methylacetoacetyl- CoA &#xA;thiolase deficiency" GraphId="f88a8" Href="https://www.omim.org/entry/203750">
+  <Label TextLabel="Methylacetoacetyl- CoA &#10;thiolase deficiency" GraphId="f88a8" Href="https://www.omim.org/entry/203750">
     <Graphics CenterX="544.7347512038517" CenterY="188.41657406264142" Width="196.1938775510202" Height="40.0" ZOrder="32884" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
   </Label>
   <Label TextLabel="Disease" GraphId="d84dc">
@@ -460,7 +460,7 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
   <Label TextLabel="Conversion" GraphId="a1bea">
     <Graphics CenterX="1171.0597019687543" CenterY="276.81703623339826" Width="90.0" Height="25.0" ZOrder="32949" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Connection &#xA;to disease&#xA;" GraphId="a6df0">
+  <Label TextLabel="Connection &#10;to disease&#10;" GraphId="a6df0">
     <Graphics CenterX="1175.0597019687543" CenterY="345.15851811669904" Width="90.0" Height="28.317036233398085" ZOrder="32950" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Legend" GraphId="bd7ea">
@@ -481,7 +481,7 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Mitochondria" />
     <Graphics CenterX="536.5544217687009" CenterY="127.58333333333326" Width="126.68027210884337" Height="58.7380952380945" ZOrder="32797" FontSize="12" Valign="Middle" ShapeType="Mitochondria" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
   </Shape>
-  <Shape TextLabel="&#xA;Mitochondrial matrix      " GraphId="a666b">
+  <Shape TextLabel="&#10;Mitochondrial matrix      " GraphId="a666b">
     <Attribute Key="org.pathvisio.CellularComponentProperty" Value="Cell" />
     <Attribute Key="org.pathvisio.DoubleLineProperty" Value="Double" />
     <Graphics CenterX="410.5" CenterY="377.2738095238096" Width="805.0" Height="573.4523809523808" ZOrder="32932" FontSize="12" Align="Right" ShapeType="RoundedRectangle" LineThickness="3.0" Color="c0c0c0" Rotation="0.0" />
@@ -492,7 +492,7 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
   </Shape>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e6c">
+    <bp:PublicationXref rdf:id="e6c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">978-3-642-15720-2</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ISBN</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Inborn metabolic diseases</bp:TITLE>
@@ -500,17 +500,17 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2012</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Morris, AMM</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3-hydroxy-3-methylglutaryl-CoA lyase deficiency pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002323</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3-hydroxy-3-methylglutaryl-CoA lyase deficiency pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0002323</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000013</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dd3">
+    <bp:PublicationXref rdf:id="dd3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10.1007/978-3-642-40337-8</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOI</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Physician's Guide to the Diagnosis, Treatment, and Follow-Up of Inherited Metabolic Diseases</bp:TITLE>
@@ -521,36 +521,35 @@ For the ketolysis pathway see: [WP5195](https://www.wikipathways.org/index.php/P
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Gibson, K. Michael</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dionisi-Vici, Carlos</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">native cell</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000003</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">native cell</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000003</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">beta-ketothiolase deficiency</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14723</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">beta-ketothiolase deficiency</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14723</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ketone bodies metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000069</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ketone bodies metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000069</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">citric acid cycle pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000026</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">citric acid cycle pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000026</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000058</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">fatty acid metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000058</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

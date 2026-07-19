@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Isoleucine degradation" Data-Source="WikiPathways" Version="WP178_r140283" Author="[J.Heckman, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250810153848" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Isoleucine degradation" Data-Source="WikiPathways" Version="WP178_r140283" Author="[J.Heckman, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250810153848" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">While Saccharomyces cerevisiae can use most amino acids as their sole nitrogen source, they can only use a few amino acids as a carbon source to support growth.  This is in contrast to most eukaryotes and some fungi, which can metabolize amino acids completely, utilizing them as sole sources of carbon and nitrogen. S. cerevisiae degrade the branched-chain amino acids (iso-leucine, leucine, and valine) and the aromatic amino acids (tryptophan, phenylalanine, and tyrosine) via the Ehrlich pathway.  This pathway is comprised of the following steps:  1) deamination of the amino acid to the corresponding alpha-keto acid; 2) decarboxylation of the resulting alpha-keto acid to the respective aldehyde; and, 3) reduction of the aldehyde to form the corresponding long chain or complex alcohol, known as a fusel alcohol or fusel oil.  Fusel alcohols are important flavor and aroma compounds in yeast-fermented food products and beverages  Each of the three steps in branched-chain amino acid degradation can be catalyzed by more than one isozyme; which enzyme is used appears to depend on the amino acid, the carbon source and the stage of growth of the culture. The initial transamination step in iso-leucine degradation can be catalyzed by either of the branched-chain amino acid transaminases BAT1 (mitochondrial) or BAT2 (cytosolic). The subsequent decarboxylation step can be catalyzed by any one of the five decarboxylases (Pdc1p, Pdc5p, Pdc6p, Thi3p, and Aro10p) and the final step can be catalyzed by any one of six alcohol dehydrogenases (Adh1p, Adh2p, Adh3p, Adh4p, Adh5p, and Sfa1p). 
 Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   <BiopaxRef>n6r</BiopaxRef>
@@ -10,7 +10,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   <Graphics BoardWidth="1041.5740740740775" BoardHeight="293.6574074074075" />
   <DataNode TextLabel="L-isoleucine" GraphId="a702d" Type="Metabolite">
     <Graphics CenterX="130.53703703703695" CenterY="189.5648148148149" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58045" />
+    <Xref Database="ChEBI" ID="CHEBI:58045" />
   </DataNode>
   <DataNode TextLabel="BAT2" GraphId="a9a" Type="GeneProduct" GroupRef="b7e42">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="branched-chain amino acid aminotransferase" />
@@ -19,11 +19,11 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   </DataNode>
   <DataNode TextLabel="2-methylbutanal" GraphId="ae17b" Type="Metabolite">
     <Graphics CenterX="693.9351851851875" CenterY="189.5648148148149" Width="114.44444444444457" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16182" />
+    <Xref Database="ChEBI" ID="CHEBI:16182" />
   </DataNode>
   <DataNode TextLabel="NAD+" GraphId="b6044" Type="Metabolite">
     <Graphics CenterX="862.199074074075" CenterY="251.15740740740748" Width="62.36111111111108" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57540" />
+    <Xref Database="ChEBI" ID="CHEBI:57540" />
   </DataNode>
   <DataNode TextLabel="BAT1" GraphId="b88" Type="GeneProduct" GroupRef="b7e42">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="branched-chain amino acid aminotransferase, mitoch" />
@@ -32,7 +32,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   </DataNode>
   <DataNode TextLabel="NADH" GraphId="bc33d" Type="Metabolite">
     <Graphics CenterX="768.0347222222229" CenterY="249.74999999999997" Width="63.84722222222196" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57945" />
+    <Xref Database="ChEBI" ID="CHEBI:57945" />
   </DataNode>
   <DataNode TextLabel="PDC1" GraphId="beb" Type="GeneProduct" GroupRef="d72ba">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="pyruvate decarboxylase isozyme 1" />
@@ -60,11 +60,11 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e284e" Type="Metabolite">
     <Graphics CenterX="530.6018518518517" CenterY="249.99999999999991" Width="49.62962962962956" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="2-oxoglutarate" GraphId="e2f2a" Type="Metabolite">
     <Graphics CenterX="182.23611111111111" CenterY="245.12037037037027" Width="96.17592592592587" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16810" />
+    <Xref Database="ChEBI" ID="CHEBI:16810" />
   </DataNode>
   <DataNode TextLabel="PDC5" GraphId="e36" Type="GeneProduct" GroupRef="d72ba">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="pyruvate decarboxylase isozyme 2" />
@@ -73,7 +73,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   </DataNode>
   <DataNode TextLabel="2-methylbutanol" GraphId="ec74f" Type="Metabolite">
     <Graphics CenterX="950.1759259259295" CenterY="189.5648148148149" Width="122.79629629629608" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="48945" />
+    <Xref Database="ChEBI" ID="CHEBI:48945" />
   </DataNode>
   <DataNode TextLabel="SFA1" GraphId="ef0ef" Type="GeneProduct" GroupRef="e5666">
     <Graphics CenterX="807.2222222222229" CenterY="77.54629629629615" Width="56.57407407407413" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -81,11 +81,11 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="f1acf" Type="Metabolite">
     <Graphics CenterX="613.935185185185" CenterY="249.9999999999999" Width="49.62962962962956" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="(S)-3-methyl-2-oxopentanoate" GraphId="f7ede" Type="Metabolite">
     <Graphics CenterX="411.9814814814814" CenterY="189.56481481481487" Width="182.98148148148152" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="35146" />
+    <Xref Database="ChEBI" ID="CHEBI:35146" />
   </DataNode>
   <DataNode TextLabel="ADH5" GraphId="afbec" Type="GeneProduct" GroupRef="e5666">
     <Graphics CenterX="807.2222222222229" CenterY="102.54629629629618" Width="56.57407407407413" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" />
@@ -187,12 +187,12 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
   <Group GroupId="e5666" GraphId="ff046" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isoleucine degradation pathway </bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001269</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isoleucine degradation pathway </bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001269</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f1r">
+    <bp:PublicationXref rdf:id="f1r">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10989445</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Branched-chain-amino-acid transaminases of yeast Saccharomyces cerevisiae.</bp:TITLE>
@@ -202,7 +202,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kispal G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lill R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="pvk">
+    <bp:PublicationXref rdf:id="pvk">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8702755</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Two yeast homologs of ECA39, a target for c-Myc regulation, code for cytosolic and mitochondrial branched-chain amino acid aminotransferases.</bp:TITLE>
@@ -212,7 +212,7 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Simchen G</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Benvenisty N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="n6r">
+    <bp:PublicationXref rdf:id="n6r">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">10753893</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">An investigation of the metabolism of isoleucine to active Amyl alcohol in Saccharomyces cerevisiae.</bp:TITLE>
@@ -223,14 +223,14 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dickinson JA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hewlins MJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b20">
+    <bp:PublicationXref rdf:id="b20">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-4109</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">isoleucine degradation</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Yeast Pathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="nf1">
+    <bp:PublicationXref rdf:id="nf1">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8798704</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Mitochondrial and cytosolic branched-chain amino acid transaminases from yeast, homologs of the myc oncogene-regulated Eca39 protein.</bp:TITLE>
@@ -242,11 +242,10 @@ Source: [SGD pathways](http://pathway.yeastgenome.org/server.html).</Comment>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Rolinski B</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lill R</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

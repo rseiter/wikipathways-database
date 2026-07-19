@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Purinergic signaling" Data-Source="WikiPathways" Version="WP4900_r139333" Author="[Fehrhart, Egonw, Eweitz, Ash iyer, Sikeda]" Last-Modified="20250603071240" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Purinergic signaling" Data-Source="WikiPathways" Version="WP4900_r139333" Author="[Fehrhart, Egonw, Eweitz, Ash iyer, Sikeda]" Last-Modified="20250603071240" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Purinergic signaling is involved in several processes including neurologic, endocrine, and immune system signaling. </Comment>
   <Graphics BoardWidth="1604.2674733748547" BoardHeight="1270.062507586281" />
   <DataNode TextLabel="PSB-603" GraphId="a1ac1" Type="Metabolite">
@@ -12,7 +12,7 @@
   </DataNode>
   <DataNode TextLabel="AMP" GraphId="a3d5d" Type="Metabolite">
     <Graphics CenterX="542.8589572192955" CenterY="407.36429747571464" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16027" />
+    <Xref Database="ChEBI" ID="CHEBI:16027" />
   </DataNode>
   <DataNode TextLabel="PSB 10" GraphId="a537b" Type="Metabolite">
     <Graphics CenterX="1424.1748039841264" CenterY="1202.562507586281" Width="95.0000000000001" Height="25.000000000000036" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -61,7 +61,7 @@
   <DataNode TextLabel="LPA" GraphId="a921b" Type="Metabolite">
     <Comment>Lysophosphatidic acid</Comment>
     <Graphics CenterX="537.0359535357162" CenterY="548.3706191166806" Width="95.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="132742" />
+    <Xref Database="ChEBI" ID="CHEBI:132742" />
   </DataNode>
   <DataNode TextLabel="N6-3-methoxyl-4-hydroxybenzyl adenine riboside" GraphId="a9774" Type="Metabolite">
     <Comment>B2</Comment>
@@ -82,7 +82,7 @@
   </DataNode>
   <DataNode TextLabel="UTP" GraphId="abb98" Type="Metabolite">
     <Graphics CenterX="537.0359535357162" CenterY="598.3706191166808" Width="95.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15713" />
+    <Xref Database="ChEBI" ID="CHEBI:15713" />
   </DataNode>
   <DataNode TextLabel="GNAT3" GraphId="adea9" Type="GeneProduct" GroupRef="d1bb2">
     <Graphics CenterX="731.1623402727843" CenterY="427.35832715763325" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -123,7 +123,7 @@
   </DataNode>
   <DataNode TextLabel="Adenosine" GraphId="bd63b" Type="Metabolite">
     <Graphics CenterX="1420.979531586889" CenterY="287.7103351012978" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16335" />
+    <Xref Database="ChEBI" ID="CHEBI:16335" />
   </DataNode>
   <DataNode TextLabel="ATL-146e" GraphId="be403" Type="Metabolite">
     <Graphics CenterX="1420.9795315868887" CenterY="312.7103351012979" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -131,11 +131,11 @@
   </DataNode>
   <DataNode TextLabel="Caffeine" GraphId="be9d8" Type="Metabolite">
     <Graphics CenterX="1424.174803984126" CenterY="627.562507586282" Width="95.0000000000001" Height="25.000000000000036" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="27732" />
+    <Xref Database="ChEBI" ID="CHEBI:27732" />
   </DataNode>
   <DataNode TextLabel="UDP-glucose" GraphId="bebf1" Type="Metabolite">
     <Graphics CenterX="537.0359535357162" CenterY="648.3706191166808" Width="95.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="46229" />
+    <Xref Database="ChEBI" ID="CHEBI:46229" />
   </DataNode>
   <DataNode TextLabel="LPAR4" GraphId="bf329" Type="GeneProduct">
     <Comment>P2RY9</Comment>
@@ -194,7 +194,7 @@
   <DataNode TextLabel="DPCPX" GraphId="cdb07" Type="Metabolite">
     <Comment>8-Cyclopentyl-1,3-dipropylxanthine</Comment>
     <Graphics CenterX="1424.1748039841257" CenterY="802.5625075862816" Width="95.0000000000001" Height="25.000000000000036" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="73282" />
+    <Xref Database="ChEBI" ID="CHEBI:73282" />
   </DataNode>
   <DataNode TextLabel="ZM-241,385" GraphId="ce7d8" Type="Metabolite">
     <Graphics CenterX="1424.1748039841257" CenterY="777.5625075862816" Width="95.0000000000001" Height="25.000000000000036" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -206,7 +206,7 @@
   </DataNode>
   <DataNode TextLabel="ATP" GraphId="cf924" Type="Metabolite">
     <Graphics CenterX="478.92061048259706" CenterY="138.63611393314224" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15422" />
+    <Xref Database="ChEBI" ID="CHEBI:15422" />
   </DataNode>
   <DataNode TextLabel="GNAT1" GraphId="d0530" Type="GeneProduct" GroupRef="d1bb2">
     <Graphics CenterX="731.1623402727843" CenterY="377.35832715763325" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -279,11 +279,11 @@
   </DataNode>
   <DataNode TextLabel="Theophylline" GraphId="e06b3" Type="Metabolite">
     <Graphics CenterX="1424.174803984126" CenterY="652.5625075862819" Width="95.0000000000001" Height="25.000000000000036" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="28177" />
+    <Xref Database="ChEBI" ID="CHEBI:28177" />
   </DataNode>
   <DataNode TextLabel="UDP" GraphId="e0b89" Type="Metabolite">
     <Graphics CenterX="537.0359535357162" CenterY="623.3706191166808" Width="95.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58223" />
+    <Xref Database="ChEBI" ID="CHEBI:58223" />
   </DataNode>
   <DataNode TextLabel="Gq/11" GraphId="e2f01" Type="GeneProduct">
     <Graphics CenterX="111.45996860282975" CenterY="471.7425431711132" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -305,7 +305,7 @@
   </DataNode>
   <DataNode TextLabel="ADP" GraphId="e7448" Type="Metabolite">
     <Graphics CenterX="537.0359535357162" CenterY="573.3706191166807" Width="95.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16761" />
+    <Xref Database="ChEBI" ID="CHEBI:16761" />
   </DataNode>
   <DataNode TextLabel="ADORA2A" GraphId="e7840" Type="GeneProduct">
     <Graphics CenterX="1009.2467296533555" CenterY="547.0026542207801" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -1260,31 +1260,31 @@
   <Label TextLabel="Physiological downstream effects in target tissue" GraphId="a5bed">
     <Graphics CenterX="667.1805817758338" CenterY="1192.5564402025757" Width="386.048079114919" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="16" Valign="Middle" Color="009900" />
   </Label>
-  <Label TextLabel="P1 or Adenosine &#xA;receptors" GraphId="aba11">
+  <Label TextLabel="P1 or Adenosine &#10;receptors" GraphId="aba11">
     <Graphics CenterX="845.8450842431788" CenterY="587.9216367603486" Width="113.83469339209822" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="009900" />
   </Label>
   <Label TextLabel="channel permeability for:" GraphId="b1f7a">
     <Graphics CenterX="109.30479049325251" CenterY="174.4672617488453" Width="157.651140134499" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Color="009900" />
   </Label>
-  <Label TextLabel="cations &#xA;in general" GraphId="b2d19">
+  <Label TextLabel="cations &#10;in general" GraphId="b2d19">
     <Graphics CenterX="117.71285130042573" CenterY="316.3532878698937" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="G protein &#xA;coupling" GraphId="bae1e">
+  <Label TextLabel="G protein &#10;coupling" GraphId="bae1e">
     <Graphics CenterX="112.24489795918392" CenterY="434.85086342229187" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="cAMP up due to ADORA2A&#xA;&#xA;-&gt;Coronary artery vasodilatation&#xA;-&gt;Decreased dopaminergic activity in CNS&#xA;-&gt;Inhibition of central neuron excitation." GraphId="bc109">
+  <Label TextLabel="cAMP up due to ADORA2A&#10;&#10;-&gt;Coronary artery vasodilatation&#10;-&gt;Decreased dopaminergic activity in CNS&#10;-&gt;Inhibition of central neuron excitation." GraphId="bc109">
     <Graphics CenterX="405.18237646887974" CenterY="1106.3630862272475" Width="259.3661377978837" Height="87.81783219925691" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Agonist binding" GraphId="bf23c">
     <Graphics CenterX="169.4172467130677" CenterY="98.0067672080429" Width="110.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" Align="Left" />
   </Label>
-  <Label TextLabel="Gi/o&#xA;protein family" GraphId="c17d5" GroupRef="d1bb2">
+  <Label TextLabel="Gi/o&#10;protein family" GraphId="c17d5" GroupRef="d1bb2">
     <Graphics CenterX="731.1623402727843" CenterY="224.79476071778197" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="cAMP up due to ADORA1&#xA;-&gt;Bronchoconstriction&#xA;-&gt;Afferent arteriolar constriction in Kidney&#xA;-&gt; decreased heart rate" GraphId="c3793">
+  <Label TextLabel="cAMP up due to ADORA1&#10;-&gt;Bronchoconstriction&#10;-&gt;Afferent arteriolar constriction in Kidney&#10;-&gt; decreased heart rate" GraphId="c3793">
     <Graphics CenterX="138.75473469197948" CenterY="1152.3794295193666" Width="241.9850995980615" Height="114.46875743899345" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="cAMP down due to ADORA3&#xA;&#xA;-&gt;Cardiac muscle relaxation&#xA;-&gt;Smooth muscle contraction&#xA;-&gt;Cardioprotective in cardiac ischemia&#xA;-&gt;Inhibition of neutrophil degranulation" GraphId="c94f6">
+  <Label TextLabel="cAMP down due to ADORA3&#10;&#10;-&gt;Cardiac muscle relaxation&#10;-&gt;Smooth muscle contraction&#10;-&gt;Cardioprotective in cardiac ischemia&#10;-&gt;Inhibition of neutrophil degranulation" GraphId="c94f6">
     <Graphics CenterX="775.0851672914953" CenterY="1093.1324029156262" Width="219.96911787827366" Height="97.08771923916638" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Pro-Inflammation" GraphId="d1cad">
@@ -1296,19 +1296,19 @@
   <Label TextLabel="via cGMP and Adenylyl cyclase" GraphId="ed923">
     <Graphics CenterX="616.5428378136974" CenterY="928.1474398708428" Width="185.20704147861628" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="ADORA1&#xA;stimulates" GraphId="fc474">
+  <Label TextLabel="ADORA1&#10;stimulates" GraphId="fc474">
     <Graphics CenterX="703.3526791530621" CenterY="669.7493386333908" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="P2Y group" GraphId="b5928">
     <Graphics CenterX="302.60713285294366" CenterY="443.6001468608067" Width="150.7382333978079" Height="25.0" ZOrder="32770" FillColor="ffffff" FontSize="12" Valign="Middle" Color="009900" />
   </Label>
-  <Label TextLabel="P2X group&#xA;ligand gated ion channels" GraphId="d5923">
+  <Label TextLabel="P2X group&#10;ligand gated ion channels" GraphId="d5923">
     <Graphics CenterX="304.25192075715165" CenterY="166.2389751709035" Width="150.7382333978079" Height="25.0" ZOrder="32772" FillColor="ffffff" FontSize="12" Valign="Middle" Color="009900" />
   </Label>
-  <Label TextLabel="cAMP up due to ADORA2B &#xA;&#xA;-&gt;Bronchoconstriction&#xA;-&gt;Bronchospasm" GraphId="bf51a">
+  <Label TextLabel="cAMP up due to ADORA2B &#10;&#10;-&gt;Bronchoconstriction&#10;-&gt;Bronchospasm" GraphId="bf51a">
     <Graphics CenterX="599.865787991547" CenterY="1078.2995197874027" Width="232.17579891761585" Height="87.81783219925691" ZOrder="32910" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="ADORA3&#xA;inhibits" GraphId="ad58d">
+  <Label TextLabel="ADORA3&#10;inhibits" GraphId="ad58d">
     <Graphics CenterX="786.3530395923395" CenterY="669.3207157134942" Width="90.0" Height="25.0" ZOrder="32911" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Antagonist binding" GraphId="af16d">
@@ -1335,7 +1335,7 @@
   <Group GroupId="de71f" GraphId="e5134" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cae">
+    <bp:PublicationXref rdf:id="cae">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">22886028</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cognitive enhancers (nootropics). Part 1: drugs interacting with receptors.</bp:TITLE>
@@ -1345,7 +1345,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Muhs A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pfeifer A</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b24">
+    <bp:PublicationXref rdf:id="b24">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30902655</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">BLU-5937: A selective P2X3 antagonist with potent anti-tussive effect and no taste alteration.</bp:TITLE>
@@ -1354,7 +1354,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Garceau D</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Chauret N</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ef3">
+    <bp:PublicationXref rdf:id="ef3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15261132</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The future of pharmacologic stress: selective A2A adenosine receptor agonists.</bp:TITLE>
@@ -1362,7 +1362,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2004</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cerqueira MD</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d8b">
+    <bp:PublicationXref rdf:id="d8b">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12919933</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Novel N6-substituted adenosine 5'-N-methyluronamides with high selectivity for human adenosine A3 receptors reduce ischemic myocardial injury.</bp:TITLE>
@@ -1376,7 +1376,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Flynn DM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Knight DR</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="c75">
+    <bp:PublicationXref rdf:id="c75">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31726893</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Update on novel purinergic P2X3 and P2X2/3 receptor antagonists and their potential therapeutic applications.</bp:TITLE>
@@ -1390,7 +1390,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Volpini R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Lambertucci C</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cf8">
+    <bp:PublicationXref rdf:id="cf8">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3588607</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adenosine receptors: development of selective agonists and antagonists.</bp:TITLE>
@@ -1400,7 +1400,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Jacobson KA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ukena D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ff2">
+    <bp:PublicationXref rdf:id="ff2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28229088</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glutathione induces GABA release through P2X&lt;sub&gt;7&lt;/sub&gt;R activation on Müller glia.</bp:TITLE>
@@ -1409,7 +1409,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Freitas HR</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reis RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f9d">
+    <bp:PublicationXref rdf:id="f9d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">27078878</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Glutathione-Induced Calcium Shifts in Chick Retinal Glial Cells.</bp:TITLE>
@@ -1429,7 +1429,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Herculano AM</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Reis RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ed7">
+    <bp:PublicationXref rdf:id="ed7">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15078215</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Partial A(1) adenosine receptor agonists from a molecular perspective and their potential use as chronic ventricular rate control agents during atrial fibrillation (AF).</bp:TITLE>
@@ -1440,7 +1440,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Shryock J</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Belardinelli L</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="dea">
+    <bp:PublicationXref rdf:id="dea">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">30927255</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Action of MK-7264 (gefapixant) at human P2X3 and P2X2/3 receptors and in vivo efficacy in models of sensitisation.</bp:TITLE>
@@ -1451,7 +1451,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ford AP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fountain SJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e91">
+    <bp:PublicationXref rdf:id="e91">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">12270951</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Molecular physiology of P2X receptors.</bp:TITLE>
@@ -1459,7 +1459,7 @@
       <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2002</bp:YEAR>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">North RA</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a22">
+    <bp:PublicationXref rdf:id="a22">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15279543</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">A(1) adenosine receptor agonists: medicinal chemistry and therapeutic potential.</bp:TITLE>
@@ -1468,7 +1468,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Hutchinson SA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Scammells PJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="f29">
+    <bp:PublicationXref rdf:id="f29">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">16141383</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Adenosine A2A receptors mediate GABAergic inhibition of respiration in immature rats.</bp:TITLE>
@@ -1479,12 +1479,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Martin RJ</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wilson CG</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleoside and nucleotide mediated signaling pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000997</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleoside and nucleotide mediated signaling pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000997</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e2c">
+    <bp:PublicationXref rdf:id="e2c">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3561384</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Potent adenosine receptor antagonists that are selective for the A1 receptor subtype.</bp:TITLE>
@@ -1494,7 +1494,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Johnson RA</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Wells JN</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="bbf">
+    <bp:PublicationXref rdf:id="bbf">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">18443746</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Recent improvements in the development of A(2B) adenosine receptor agonists.</bp:TITLE>
@@ -1506,7 +1506,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Romagnoli R</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Preti D</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="eec">
+    <bp:PublicationXref rdf:id="eec">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">15549298</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">In vivo imaging of adenosine A2A receptors in rat and primate brain using [11C]SCH442416.</bp:TITLE>
@@ -1521,7 +1521,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Galli-Kienle M</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Fazio F</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="b75">
+    <bp:PublicationXref rdf:id="b75">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">8632302</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">The non-xanthine heterocyclic compound SCH 58261 is a new potent and selective A2a adenosine receptor antagonist.</bp:TITLE>
@@ -1535,7 +1535,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Baraldi PG</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Dionisotti S</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="ecb">
+    <bp:PublicationXref rdf:id="ecb">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">17077318</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ZM241385, DPCPX, MRS1706 are inverse agonists with different relative intrinsic efficacies on constitutively active mutants of the human adenosine A2B receptor.</bp:TITLE>
@@ -1549,7 +1549,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ijzerman AP</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Beukers MW</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="d65">
+    <bp:PublicationXref rdf:id="d65">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2615857</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2-Chloro-N6-[3H]cyclopentyladenosine ([3H]CCPA)--a high affinity agonist radioligand for A1 adenosine receptors.</bp:TITLE>
@@ -1562,7 +1562,7 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Vittori S</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grifantini M</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a01">
+    <bp:PublicationXref rdf:id="a01">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3703020</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Evaluation of the binding of the A-1 selective adenosine radioligand, cyclopentyladenosine (CPA), to rat brain tissue.</bp:TITLE>
@@ -1572,12 +1572,12 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Braunwalder A</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Erickson TJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide signaling via the purinergic P2Y receptors.</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001000</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">nucleotide signaling via the purinergic P2Y receptors.</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001000</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e50">
+    <bp:PublicationXref rdf:id="e50">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">3479638</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Enhancement of esophageal carcinogenesis induced in rats by N-amyl-N-methylnitrosamine in the presence of 12-O-tetradecanoylphorbol-13-acetate.</bp:TITLE>
@@ -1591,4 +1591,3 @@
     </bp:PublicationXref>
   </Biopax>
 </Pathway>
-

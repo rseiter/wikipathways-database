@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Aspirin and miRNAs" Data-Source="WikiPathways" Version="WP4707_r142423" Author="[Aminkhazeei, Fehrhart, L Dupuis, Egonw, Khanspers, Eweitz]" Last-Modified="20260207091402" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Aspirin and miRNAs" Data-Source="WikiPathways" Version="WP4707_r142423" Author="[Aminkhazeei, Fehrhart, L Dupuis, Egonw, Khanspers, Eweitz]" Last-Modified="20260207091402" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">The effects of aspirin on various miRNAs and the downstream impacts on various processes.</Comment>
   <Graphics BoardWidth="852.4001354096141" BoardHeight="471.2122545700747" />
   <DataNode TextLabel="PPARA" GraphId="b4864" Type="GeneProduct">
@@ -54,14 +54,14 @@
     <Graphics CenterX="409.08598510494255" CenterY="348.1435341909283" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP254" />
   </DataNode>
-  <DataNode TextLabel="Glycolysis &#xA;" GraphId="f9485" Type="Pathway">
+  <DataNode TextLabel="Glycolysis &#10;" GraphId="f9485" Type="Pathway">
     <Graphics CenterX="776.0460392687883" CenterY="192.42247799593764" Width="90.0" Height="25.0" ZOrder="32768" FontWeight="Bold" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="14961e" />
     <Xref Database="WikiPathways" ID="WP534" />
   </DataNode>
   <DataNode TextLabel="Acetylsalicylic acid" GraphId="ffab3" Type="Metabolite">
     <Comment>Aspirin</Comment>
     <Graphics CenterX="341.988272921109" CenterY="230.22601279317712" Width="109.67661691542335" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15365" />
+    <Xref Database="ChEBI" ID="CHEBI:15365" />
   </DataNode>
   <DataNode TextLabel="hsa-miR-26b" GraphId="c75a7" Type="Rna">
     <Graphics CenterX="126.92895016489831" CenterY="170.32544654456376" Width="90.0" Height="25.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="990099" />
@@ -344,35 +344,35 @@
   <Label TextLabel="Proliferation" GraphId="a2808">
     <Graphics CenterX="287.00169262017613" CenterY="367.4163845633039" Width="71.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cancer&#xA;cell stability" GraphId="b7658">
+  <Label TextLabel="Cancer&#10;cell stability" GraphId="b7658">
     <Graphics CenterX="116.56052169753815" CenterY="324.37590988860666" Width="76.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Label" GraphId="d36e8">
     <Graphics CenterX="333.0" CenterY="-178.0" Width="90.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cancer &#xA;cell concentration" GraphId="d79a2">
+  <Label TextLabel="Cancer &#10;cell concentration" GraphId="d79a2">
     <Graphics CenterX="117.4662789640156" CenterY="373.77384910249003" Width="109.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Metastasis" GraphId="ed6ef">
     <Graphics CenterX="534.1858379059329" CenterY="327.78063979358456" Width="66.0" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cell growth &#xA;and proliferation" GraphId="d7c02">
+  <Label TextLabel="Cell growth &#10;and proliferation" GraphId="d7c02">
     <Graphics CenterX="465.9331911869224" CenterY="80.77487562189054" Width="106.0" Height="37.5" ZOrder="28675" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cardiac hypertrophy &#xA;and fibrosis" GraphId="f8c66">
+  <Label TextLabel="Cardiac hypertrophy &#10;and fibrosis" GraphId="f8c66">
     <Graphics CenterX="431.0" CenterY="387.0" Width="112.0" Height="25.0" ZOrder="28676" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Esteradiol&#xA;and ERB" GraphId="a9808">
+  <Label TextLabel="Esteradiol&#10;and ERB" GraphId="a9808">
     <Graphics CenterX="662.5549587876433" CenterY="70.76336580469365" Width="57.0" Height="39.5" ZOrder="28722" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">acetylsalicylic acid drug pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001613</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">acetylsalicylic acid drug pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0001613</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="e4d">
+    <bp:PublicationXref rdf:id="e4d">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">28760335</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">MicroRNA-21 regulates peroxisome proliferator-activated receptor alpha, a molecular mechanism of cardiac pathology in Cardiorenal Syndrome Type 4.</bp:TITLE>
@@ -387,11 +387,10 @@
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Patullo L</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Kriegel AJ</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">microRNA pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000808</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">microRNA pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000808</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

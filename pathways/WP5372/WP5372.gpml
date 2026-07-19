@@ -1,15 +1,15 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Involvement of δ-secretase in neurodegenerative diseases" Data-Source="WikiPathways" Version="WP5372_r129533" Author="[Pat hofer, Tamara Fitzinger, Marlenef97, DeSl, Eweitz]" Last-Modified="20240509012836" Organism="Homo sapiens">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Involvement of δ-secretase in neurodegenerative diseases" Data-Source="WikiPathways" Version="WP5372_r129533" Author="[Pat hofer, Tamara Fitzinger, Marlenef97, DeSl, Eweitz]" Last-Modified="20240509012836" Organism="Homo sapiens">
   <Comment Source="WikiPathways-description">Mammalian asparagine endopeptidase, also known as δ-secretase, is a key player in a number of neurodegenerative illnesses, including Alzheimer's, Parkinson's or ALS. The enzyme can get activated in the aging brain and starts to cleave amyloid precursor protein (APP) and promotes the production of amyloid-β (Aβ). δ-secretase also breaks down tau, alpha-synuclein, SET, and TAR DNA-binding protein 43, generating neurotoxic fragments and impairing their physiological processes. Each fragment has either been identified in patient samples with the relevant disease or has undergone testing to determine whether it can cause the disease pathology.
 This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerative diseases: mechanisms, regulators and therapeutic opportunities. Published by Zhang Z, Tian Y, Ye K.</Comment>
   <BiopaxRef>cb3</BiopaxRef>
   <BiopaxRef>a15</BiopaxRef>
   <Graphics BoardWidth="1261.5873015873012" BoardHeight="1016.6666666666665" />
-  <DataNode TextLabel="AKT 2&#xA;" GraphId="a0160" Type="Protein" GroupRef="f4fda">
+  <DataNode TextLabel="AKT 2&#10;" GraphId="a0160" Type="Protein" GroupRef="f4fda">
     <Graphics CenterX="439.1666666666668" CenterY="502.5595238095238" Width="60.71428571428555" Height="31.07142857142867" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P31751" />
   </DataNode>
-  <DataNode TextLabel="Tau (1-368) fragment&#xA;" GraphId="a0b29" Type="Protein">
+  <DataNode TextLabel="Tau (1-368) fragment&#10;" GraphId="a0b29" Type="Protein">
     <Graphics CenterX="876.5630952380947" CenterY="723.6678571428575" Width="122.15000000000009" Height="34.75" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="" ID="" />
   </DataNode>
@@ -45,7 +45,7 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Graphics CenterX="396.6666666666654" CenterY="603.8095238095239" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P62714" />
   </DataNode>
-  <DataNode TextLabel="STAT1&#xA;" GraphId="b7c44" Type="Protein">
+  <DataNode TextLabel="STAT1&#10;" GraphId="b7c44" Type="Protein">
     <Graphics CenterX="571.1526433064302" CenterY="788.9297062188025" Width="90.0" Height="31.6486087899255" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P42224" />
   </DataNode>
@@ -61,7 +61,7 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Graphics CenterX="109.2133699633703" CenterY="553.9893162393157" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P23560" />
   </DataNode>
-  <DataNode TextLabel="BACE1&#xA;" GraphId="c1260" Type="GeneProduct">
+  <DataNode TextLabel="BACE1&#10;" GraphId="c1260" Type="GeneProduct">
     <Graphics CenterX="571.1526433064302" CenterY="845.703043443347" Width="90.0" Height="29.669651586588998" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P56817" />
   </DataNode>
@@ -107,13 +107,13 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Graphics CenterX="1092.371184371183" CenterY="462.48840048839895" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="Q13148" />
   </DataNode>
-  <DataNode TextLabel="MAO B&#xA;" GraphId="ed350" Type="Protein">
+  <DataNode TextLabel="MAO B&#10;" GraphId="ed350" Type="Protein">
     <Graphics CenterX="768.5509768009763" CenterY="133.0" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P27338" />
   </DataNode>
   <DataNode TextLabel="DOPAL" GraphId="ed7de" Type="Metabolite">
     <Graphics CenterX="946.8095238095236" CenterY="211.74358974358967" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="27978" />
+    <Xref Database="ChEBI" ID="CHEBI:27978" />
   </DataNode>
   <DataNode TextLabel="α-synuclein" GraphId="f14b9" Type="Protein">
     <Graphics CenterX="766.459096459096" CenterY="282.1282051282053" Width="90.0" Height="25.0" ZOrder="32768" FontSize="12" Valign="Middle" />
@@ -140,7 +140,7 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Graphics CenterX="594.1666666666663" CenterY="474.5238095238095" Width="59.28571428571466" Height="24.285714285714263" ZOrder="32774" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P31749" />
   </DataNode>
-  <DataNode TextLabel="AKT 2&#xA;" GraphId="ecf39" Type="Protein" GroupRef="de11c">
+  <DataNode TextLabel="AKT 2&#10;" GraphId="ecf39" Type="Protein" GroupRef="de11c">
     <Comment>Phosphorylated</Comment>
     <Graphics CenterX="594.1666666666664" CenterY="502.55952380952357" Width="59.28571428571434" Height="31.071428571428893" ZOrder="32776" FontSize="12" Valign="Middle" />
     <Xref Database="Uniprot-TrEMBL" ID="P31751" />
@@ -154,7 +154,7 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Graphics CenterX="1092.371184371183" CenterY="601.0" Width="150.0" Height="25.0" ZOrder="32782" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q18592" />
   </DataNode>
-  <DataNode TextLabel="Amyotrophic lateral &#xA;sclerosis" GraphId="f22e6" GroupRef="e4562">
+  <DataNode TextLabel="Amyotrophic lateral &#10;sclerosis" GraphId="f22e6" GroupRef="e4562">
     <Graphics CenterX="1092.371184371183" CenterY="635.0" Width="120.0" Height="35.0" ZOrder="32783" FillColor="ffdddd" FontSize="12" Valign="Middle" ShapeType="RoundedRectangle" Color="0000ff" />
     <Xref Database="Wikidata" ID="Q206901" />
   </DataNode>
@@ -178,7 +178,7 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     <Xref Database="" ID="" />
   </State>
   <State GraphRef="c5066" TextLabel="P" GraphId="e3ed1">
-    <Comment></Comment>
+    <Comment />
     <Graphics RelX="-1.0" RelY="-0.9999999999999977" Width="15.0" Height="15.0" ShapeType="Oval" />
     <Xref Database="" ID="" />
   </State>
@@ -507,31 +507,31 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
     </Graphics>
     <Xref Database="" ID="" />
   </Interaction>
-  <Label TextLabel="SET fragment: &#xA;hyperphosphorylation -&gt; tau aggregation&#xA;via PP2A inhibition" GraphId="a61a9">
+  <Label TextLabel="SET fragment: &#10;hyperphosphorylation -&gt; tau aggregation&#10;via PP2A inhibition" GraphId="a61a9">
     <Graphics CenterX="840.5830769800672" CenterY="545.1002770515593" Width="180.95182756083184" Height="46.099999999998175" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="More prone to aggregation&#xA;-&gt; neurotoxic effect" GraphId="a9df1">
+  <Label TextLabel="More prone to aggregation&#10;-&gt; neurotoxic effect" GraphId="a9df1">
     <Graphics CenterX="856.376742010144" CenterY="162.4474319200275" Width="168.06101344364023" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Tau (1-368) fragment:&#xA;more prone to phosphorylation" GraphId="b4ffc">
+  <Label TextLabel="Tau (1-368) fragment:&#10;more prone to phosphorylation" GraphId="b4ffc">
     <Graphics CenterX="787.7659695200318" CenterY="616.5355522655632" Width="163.64999999999998" Height="45.0500000000001" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Phosphorylated by SRPK2:&#xA;promote enzymatic activity" GraphId="b7314">
+  <Label TextLabel="Phosphorylated by SRPK2:&#10;promote enzymatic activity" GraphId="b7314">
     <Graphics CenterX="366.5873015873003" CenterY="235.44444444444446" Width="185.7" Height="42.000000000000114" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Cleaved SRPK2 increases&#xA;nuclear translocation&#xA;and kinase activity -&gt; &#xA;promoting tau aggregation" GraphId="ccd09">
+  <Label TextLabel="Cleaved SRPK2 increases&#10;nuclear translocation&#10;and kinase activity -&gt; &#10;promoting tau aggregation" GraphId="ccd09">
     <Graphics CenterX="542.060426114376" CenterY="374.33334489135405" Width="149.99999999999991" Height="57.649999999999814" ZOrder="28672" FillColor="ffffff" FontSize="10" Valign="Middle" />
   </Label>
-  <Label TextLabel="Amyloid-beta promotes &#xA;δ-secretase expression" GraphId="d4b19">
+  <Label TextLabel="Amyloid-beta promotes &#10;δ-secretase expression" GraphId="d4b19">
     <Graphics CenterX="770.490060101711" CenterY="897.0879565418418" Width="142.85714285714306" Height="44.400138696255205" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Blocked TrkB -&gt; increased &#xA;delta-secretase expression,&#xA;fragmentation of APP and tau,&#xA;blockage of neuronal signals -&gt;&#xA;neuronal cell death&#xA;" GraphId="d8315">
+  <Label TextLabel="Blocked TrkB -&gt; increased &#10;delta-secretase expression,&#10;fragmentation of APP and tau,&#10;blockage of neuronal signals -&gt;&#10;neuronal cell death&#10;" GraphId="d8315">
     <Graphics CenterX="102.66836184311902" CenterY="424.3381106487904" Width="181.11111111111097" Height="71.11111111111086" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="TDP-43: aggregation&#xA;in inclusion bodies" GraphId="e2546">
+  <Label TextLabel="TDP-43: aggregation&#10;in inclusion bodies" GraphId="e2546">
     <Graphics CenterX="1105.4432539682532" CenterY="430.73095238095186" Width="114.82777777777895" Height="63.299999999999955" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
-  <Label TextLabel="Phosphorylated by AKT:&#xA;inhibit enzymatic activation" GraphId="e3206">
+  <Label TextLabel="Phosphorylated by AKT:&#10;inhibit enzymatic activation" GraphId="e3206">
     <Graphics CenterX="344.984662505779" CenterY="331.16077207582043" Width="155.24999999999997" Height="25.0" ZOrder="28672" FillColor="ffffff" FontSize="12" Valign="Middle" />
   </Label>
   <Label TextLabel="Aggregation" GraphId="f3785">
@@ -553,37 +553,37 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
   <Group GroupId="de11c" GraphId="f979e" Style="Group" />
   <InfoBox CenterX="0.0" CenterY="0.0" />
   <Biopax>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amyotrophic lateral sclerosis pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000016</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amyotrophic lateral sclerosis pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000016</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parkinson's disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14330</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parkinson's disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:14330</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amyotrophic lateral sclerosis</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:332</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">amyotrophic lateral sclerosis</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:332</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodegenerative disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1289</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodegenerative disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:1289</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alzheimer's disease</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:10652</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alzheimer's disease</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:10652</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alzheimer's disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000015</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Alzheimer's disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000015</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="a15">
+    <bp:PublicationXref rdf:id="a15">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">23948891</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">How it all started: tau and protein phosphatase 2A.</bp:TITLE>
@@ -592,12 +592,12 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Liu C</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Götz J</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodegenerative pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000014</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neurodegenerative pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000014</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="cb3">
+    <bp:PublicationXref rdf:id="cb3">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">31911834</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PubMed</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">δ-secretase in neurodegenerative diseases: mechanisms, regulators and therapeutic opportunities.</bp:TITLE>
@@ -607,21 +607,20 @@ This pathway is based on Figure 1 from the paper:"δ-secretase in neurodegenerat
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Tian Y</bp:AUTHORS>
       <bp:AUTHORS rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Ye K</bp:AUTHORS>
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">frontotemporal dementia</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9255</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">frontotemporal dementia</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">DOID:9255</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Disease</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parkinson's disease pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000018</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Parkinson's disease pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000018</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">neuron</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">CL:0000540</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Cell Type</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-

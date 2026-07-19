@@ -1,5 +1,5 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<Pathway xmlns="http://pathvisio.org/GPML/2013a" Name="Ubiquinol-6 biosynthesis from 4-hydroxybenzoate" Data-Source="WikiPathways" Version="WP287_r140431" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250822113923" Organism="Saccharomyces cerevisiae">
+<?xml version='1.0' encoding='utf-8'?>
+<Pathway xmlns="http://pathvisio.org/GPML/2013a" xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" Name="Ubiquinol-6 biosynthesis from 4-hydroxybenzoate" Data-Source="WikiPathways" Version="WP287_r140431" Author="[M.Braymer, MaintBot, Ddigles, Egonw, Eweitz, Khanspers]" Last-Modified="20250822113923" Organism="Saccharomyces cerevisiae">
   <Comment Source="WikiPathways-description">The main ubiquinone in Saccharomyces cerevisiae and other Saccharomycetes species is ubiquinone-6. Biosynthesis of 4-hydroxybenzoate, one of the precursors, can occur in yeast by two different paths - it may be produced directly from chorismate by the chorismate pyruvate-lyase reaction (similar to the common pathway in prokaryotes), or it can be synthesized from L-tyrosine, similar to higher eukaryotes (see 4-hydroxybenzoate biosynthesis I (eukaryotes)). At least 10 genes (COQ1-COQ10) have been shown to be required for synthesis of ubiquinone in Saccharomyces cerevisiae.
 
 At least six of these proteins (COQ3, COQ4, COQ5, COQ6, COQ7 and COQ9) were shown to form a complex, which may be attached to the mitochindria inner membrane by the product of COQ2, an integral membrane protein.
@@ -17,13 +17,13 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
     <Graphics CenterX="443.6666666666667" CenterY="184.33333333333334" Width="46.666666666666664" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" />
     <Xref Database="SGD" ID="S000005456" />
   </DataNode>
-  <DataNode TextLabel="3,4-dihydroxy-5-all-trans-hexaprenylbenzoate&#x9;" GraphId="b725a" Type="Metabolite">
+  <DataNode TextLabel="3,4-dihydroxy-5-all-trans-hexaprenylbenzoate&#09;" GraphId="b725a" Type="Metabolite">
     <Graphics CenterX="671.5" CenterY="227.0" Width="250.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58373" />
+    <Xref Database="ChEBI" ID="CHEBI:58373" />
   </DataNode>
   <DataNode TextLabel="ubiquinol-6" GraphId="c6f" Type="Metabolite">
     <Graphics CenterX="200.10000000000002" CenterY="729.3666666666667" Width="79.79999999999995" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="52970" />
+    <Xref Database="ChEBI" ID="CHEBI:52970" />
   </DataNode>
   <DataNode TextLabel="COQ2" GraphId="c77" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="COQ2" />
@@ -32,7 +32,7 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="3-methoxy-4-hydroxy-5-all-trans-hexaprenylbenzoate" GraphId="ca84f" Type="Metabolite">
     <Graphics CenterX="201.5" CenterY="226.0" Width="290.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57916" />
+    <Xref Database="ChEBI" ID="CHEBI:57916" />
   </DataNode>
   <DataNode TextLabel="pyrophosphate" GraphId="d77" Type="Metabolite">
     <Graphics CenterX="531.75" CenterY="133.0" Width="90.5" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
@@ -45,7 +45,7 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="a reduced electron acceptor" GraphId="daca3" Type="Metabolite" GroupRef="f4d6a">
     <Graphics CenterX="552.5" CenterY="590.0" Width="165.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="17499" />
+    <Xref Database="ChEBI" ID="CHEBI:17499" />
   </DataNode>
   <DataNode TextLabel="COQ5" GraphId="de1" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="COQ5" />
@@ -54,7 +54,7 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="e06c8" Type="Metabolite">
     <Graphics CenterX="539.0" CenterY="265.0" Width="150.0" Height="20.0" ZOrder="32768" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="COQ3" GraphId="f94" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="COQ3" />
@@ -63,15 +63,15 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="4-hydroxybenzoate" GraphId="b9cc2" Type="Metabolite">
     <Graphics CenterX="284.0" CenterY="97.0" Width="116.0" Height="20.0" ZOrder="32769" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="30763" />
+    <Xref Database="ChEBI" ID="CHEBI:30763" />
   </DataNode>
-  <DataNode TextLabel="3-hexaprenyl-4-hydroxybenzoate&#x9;" GraphId="f13a3" Type="Metabolite">
+  <DataNode TextLabel="3-hexaprenyl-4-hydroxybenzoate&#09;" GraphId="f13a3" Type="Metabolite">
     <Graphics CenterX="671.5" CenterY="97.0" Width="190.0" Height="20.0" ZOrder="32770" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="84492" />
+    <Xref Database="ChEBI" ID="CHEBI:84492" />
   </DataNode>
   <DataNode TextLabel="all-trans-hexaprenyl diphosphate" GraphId="ac7c1" Type="Metabolite">
     <Graphics CenterX="359.5" CenterY="136.0" Width="187.0" Height="20.0" ZOrder="32771" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58179" />
+    <Xref Database="ChEBI" ID="CHEBI:58179" />
   </DataNode>
   <DataNode TextLabel="COQ6" GraphId="f061c" Type="GeneProduct">
     <Attribute Key="org.pathvisio.model.BackpageHead" Value="COQ6" />
@@ -80,103 +80,103 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="fa6af" Type="Metabolite" GroupRef="bc1ee">
     <Graphics CenterX="756.0" CenterY="148.0" Width="46.0" Height="20.0" ZOrder="32774" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="e5334" Type="Metabolite" GroupRef="bc1ee">
     <Graphics CenterX="756.0" CenterY="127.0" Width="46.0" Height="20.0" ZOrder="32775" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="f6167" Type="Metabolite">
     <Graphics CenterX="756.0" CenterY="189.0" Width="46.0" Height="20.0" ZOrder="32776" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="NADP+" GraphId="f5dc0" Type="Metabolite" GroupRef="ae517">
     <Graphics CenterX="424.0" CenterY="461.0" Width="57.0" Height="20.0" ZOrder="32777" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="58349" />
+    <Xref Database="ChEBI" ID="CHEBI:58349" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-homocysteine" GraphId="e120c" Type="Metabolite" GroupRef="fb86c">
     <Graphics CenterX="363.5" CenterY="273.0" Width="169.0" Height="20.0" ZOrder="32778" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="d056a" Type="Metabolite" GroupRef="fb86c">
     <Graphics CenterX="385.0" CenterY="296.0" Width="46.0" Height="20.0" ZOrder="32779" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="2-hexaprenyl-6-methoxyphenol" GraphId="aff04" Type="Metabolite">
     <Graphics CenterX="201.5" CenterY="397.0" Width="175.0" Height="20.0" ZOrder="32780" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="1109" />
+    <Xref Database="ChEBI" ID="CHEBI:1109" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="b03a6" Type="Metabolite">
     <Graphics CenterX="140.0" CenterY="272.0" Width="46.0" Height="20.0" ZOrder="32781" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="CO₂" GraphId="fef77" Type="Metabolite">
     <Graphics CenterX="138.5" CenterY="324.0" Width="45.0" Height="20.0" ZOrder="32782" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="16526" />
+    <Xref Database="ChEBI" ID="CHEBI:16526" />
   </DataNode>
   <DataNode TextLabel="2-methoxy-6-all trans-hexaprenyl-1,4-benzoquinol" GraphId="f8109" Type="Metabolite">
     <Graphics CenterX="661.5" CenterY="395.0" Width="275.0" Height="20.0" ZOrder="32783" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61472" />
+    <Xref Database="ChEBI" ID="CHEBI:61472" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="c99ad" Type="Metabolite" GroupRef="b590e">
     <Graphics CenterX="339.5" CenterY="459.0" Width="29.5" Height="20.0" ZOrder="32784" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="a40ba" Type="Metabolite" GroupRef="ae517">
     <Graphics CenterX="424.0" CenterY="438.0" Width="46.0" Height="20.0" ZOrder="32785" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="NADPH" GraphId="c718e" Type="Metabolite" GroupRef="b590e">
     <Graphics CenterX="339.5" CenterY="481.0" Width="47.0" Height="20.0" ZOrder="32786" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57783" />
+    <Xref Database="ChEBI" ID="CHEBI:57783" />
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="c2a0a" Type="Metabolite" GroupRef="b590e">
     <Graphics CenterX="339.5" CenterY="437.0" Width="37.0" Height="20.0" ZOrder="32787" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="3-demethylubiquinol-6" GraphId="e611b" Type="Metabolite">
     <Graphics CenterX="200.10000000000002" CenterY="544.0" Width="130.0" Height="20.0" ZOrder="32788" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="64253" />
+    <Xref Database="ChEBI" ID="CHEBI:64253" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="ebc42" Type="Metabolite">
     <Graphics CenterX="556.0" CenterY="436.0" Width="148.0" Height="20.0" ZOrder="32789" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-homocysteine" GraphId="bc043" Type="Metabolite" GroupRef="a2d3a">
     <Graphics CenterX="546.0" CenterY="480.0" Width="160.0" Height="20.0" ZOrder="32790" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <DataNode TextLabel="6-methoxy-3-methyl-2-all-trans-hexaprenyl-1,4-benzoquinol" GraphId="ae06e" Type="Metabolite">
     <Graphics CenterX="661.5" CenterY="542.0" Width="320.0" Height="20.0" ZOrder="32791" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="61473" />
+    <Xref Database="ChEBI" ID="CHEBI:61473" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="b4452" Type="Metabolite" GroupRef="a2d3a">
     <Graphics CenterX="559.5" CenterY="500.0" Width="46.0" Height="20.0" ZOrder="32792" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <DataNode TextLabel="O₂" GraphId="e9b89" Type="Metabolite" GroupRef="f4d6a">
     <Graphics CenterX="541.0" CenterY="611.0" Width="37.0" Height="20.0" ZOrder="32793" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15379" />
+    <Xref Database="ChEBI" ID="CHEBI:15379" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-homocysteine" GraphId="e5d57" Type="Metabolite" GroupRef="dcf4e">
     <Graphics CenterX="80.25" CenterY="663.0" Width="154.5" Height="20.0" ZOrder="32794" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="57856" />
+    <Xref Database="ChEBI" ID="CHEBI:57856" />
   </DataNode>
   <DataNode TextLabel="an oxidized electron acceptor" GraphId="fc22f" Type="Metabolite" GroupRef="f6469">
     <Graphics CenterX="351.5" CenterY="586.0" Width="173.0" Height="20.0" ZOrder="32795" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15339" />
+    <Xref Database="ChEBI" ID="CHEBI:15339" />
   </DataNode>
   <DataNode TextLabel="H₂O" GraphId="e7e6e" Type="Metabolite" GroupRef="f6469">
     <Graphics CenterX="367.0" CenterY="607.0" Width="46.0" Height="20.0" ZOrder="32796" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15377" />
+    <Xref Database="ChEBI" ID="CHEBI:15377" />
   </DataNode>
   <DataNode TextLabel="S-adenosyl-L-methionine" GraphId="a9290" Type="Metabolite">
     <Graphics CenterX="87.0" CenterY="596.0" Width="142.0" Height="20.0" ZOrder="32797" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="59789" />
+    <Xref Database="ChEBI" ID="CHEBI:59789" />
   </DataNode>
   <DataNode TextLabel="H⁺" GraphId="f7037" Type="Metabolite" GroupRef="dcf4e">
     <Graphics CenterX="86.5" CenterY="685.0" Width="46.0" Height="20.0" ZOrder="32798" FontSize="12" Valign="Middle" Color="0000ff" />
-    <Xref Database="ChEBI" ID="15378" />
+    <Xref Database="ChEBI" ID="CHEBI:15378" />
   </DataNode>
   <Interaction GraphId="id1105b8d9">
     <Graphics ZOrder="12288" LineThickness="1.0">
@@ -413,28 +413,27 @@ Description adapted [yeastgenome.org](from https://pathway.yeastgenome.org/).</C
   <Group GroupId="f4d6a" GraphId="f7a39" Style="Group" />
   <InfoBox CenterX="675.0" CenterY="638.3333333333334" />
   <Biopax>
-    <bp:PublicationXref xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:id="de2">
+    <bp:PublicationXref rdf:id="de2">
       <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">https://pathway.yeastgenome.org/YEAST/NEW-IMAGE?type=PATHWAY&amp;object=PWY3O-19</bp:ID>
       <bp:DB rdf:datatype="http://www.w3.org/2001/XMLSchema#string">URL</bp:DB>
       <bp:TITLE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ubiquinol-6 biosynthesis from 4-hydroxybenzoate (eukaryotic)</bp:TITLE>
       <bp:SOURCE rdf:datatype="http://www.w3.org/2001/XMLSchema#string">YeastPathways</bp:SOURCE>
-      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string"></bp:YEAR>
+      <bp:YEAR rdf:datatype="http://www.w3.org/2001/XMLSchema#string" />
     </bp:PublicationXref>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">metabolic pathway of cofactors, vitamins, nutrients</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000135</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">metabolic pathway of cofactors, vitamins, nutrients</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000135</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ubiquinone biosynthetic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000142</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">ubiquinone biosynthetic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000142</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
-    <bp:openControlledVocabulary xmlns:bp="http://www.biopax.org/release/biopax-level3.owl#">
-      <bp:TERM xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
-      <bp:ID xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
-      <bp:Ontology xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
+    <bp:openControlledVocabulary>
+      <bp:TERM rdf:datatype="http://www.w3.org/2001/XMLSchema#string">classic metabolic pathway</bp:TERM>
+      <bp:ID rdf:datatype="http://www.w3.org/2001/XMLSchema#string">PW:0000002</bp:ID>
+      <bp:Ontology rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Pathway Ontology</bp:Ontology>
     </bp:openControlledVocabulary>
   </Biopax>
 </Pathway>
-
